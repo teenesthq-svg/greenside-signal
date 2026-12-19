@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Greenside Signal icon">
+  <title>Greenside Signal</title>
+  <rect width="120" height="120" rx="22" fill="#0F3D2E"/>
+  <g transform="translate(10,10)">
+  <ellipse cx="40" cy="86" rx="34" ry="8" fill="#F7F5EF"/>
+  <line x1="40" y1="86" x2="40" y2="12" stroke="#F7F5EF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 12 A12 12 0 0 1 40 24" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M66 12 A26 26 0 0 1 40 38" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 12 A40 40 0 0 1 40 52" fill="none" stroke="#C8A24B" stroke-width="6" stroke-linecap="round"/></g>
+</svg>
