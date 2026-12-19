@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Greenside Signal | Golf course project leads for vendors, from $5/month</title>
-<meta name="description" content="A weekly plain-text email of verified golf course bids, RFPs, renovations, irrigation and bunker projects, and superintendent/GM hires across the U.S. Every lead links to its public source. $5/month, or Pro at $15/month.">
+<meta name="description" content="A weekly plain-text email of verified golf course bids, RFPs, renovations, irrigation and bunker projects, superintendent and GM changes, and new course builds across the U.S. Every lead links to its public source. $5/month, Pro at $15/month, or All-Access with worldwide new course construction at $20/month.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -50,7 +50,7 @@
   .email .src{color:var(--slate);font-size:12px;word-break:break-all}
 
   .stats{background:var(--pine);color:var(--sand)}
-  .stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding-top:22px;padding-bottom:22px;text-align:center}
+  .stats .wrap{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding-top:22px;padding-bottom:22px;text-align:center}
   .stat .n{font-family:Georgia,serif;font-size:32px;color:var(--gold);line-height:1.1}
   .stat .l{font-size:13px;color:#D9D2BE}
   .stats-note{background:var(--pine);color:#B9B29F;font-size:12px;text-align:center;padding:0 20px 16px;margin:0}
@@ -84,7 +84,9 @@
   .lead .src-link{font-weight:bold;font-size:14px}
   .lead-foot{margin-top:18px;color:var(--slate);font-size:14px}
 
-  .prices{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:860px;margin:0 auto}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1080px;margin:0 auto;align-items:stretch}
+  .price.global{border:2px solid var(--green)}
+  .price .badge.alt{background:var(--green);color:var(--gold)}
   .price{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 26px;display:flex;flex-direction:column;position:relative}
   .price.best{border:2px solid var(--gold);box-shadow:0 10px 30px rgba(15,61,46,.10)}
   .price .badge{position:absolute;top:-13px;left:24px;background:var(--gold);color:var(--green);font-size:12px;font-weight:bold;letter-spacing:.5px;text-transform:uppercase;padding:4px 10px;border-radius:12px}
@@ -117,6 +119,9 @@
   footer .cols{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   footer .fine{margin-top:14px;color:#A9A28F;font-size:12.5px}
 
+  @media (max-width:960px){
+    .prices{grid-template-columns:1fr;max-width:520px}
+  }
   @media (max-width:900px){
     .hero .wrap{grid-template-columns:1fr}
     .stats .wrap{grid-template-columns:repeat(3,1fr)}
@@ -152,15 +157,16 @@
 <main id="top">
 <div class="hero"><div class="wrap">
   <div>
-    <span class="eyebrow">For golf course vendors &middot; Nationwide</span>
+    <span class="eyebrow">For golf course vendors &middot; U.S. &amp; worldwide</span>
     <h1>Golf course projects, before everyone else hears about them.</h1>
-    <p class="sub">Greenside Signal is a weekly plain-text email of verified open golf course bids, RFPs, renovations, irrigation and bunker projects, and superintendent and GM hires across the U.S. Every lead links directly to its public source.</p>
-    <p class="price-line">Weekly Feed <strong>$5/month</strong> &middot; Pro with the live leads database <strong>$15/month</strong> &middot; Cancel anytime</p>
+    <p class="sub">Greenside Signal is a weekly plain-text email of verified open golf course bids, RFPs, renovations, irrigation and bunker projects, superintendent and GM hires and retirements, and new course builds across the U.S. Every lead links directly to its public source. All-Access adds new golf course construction from around the world.</p>
+    <p class="price-line">Weekly Feed <strong>$5/month</strong> &middot; Pro with the live U.S. database <strong>$15/month</strong> &middot; All-Access with worldwide new course builds <strong>$20/month</strong> &middot; Cancel anytime</p>
     <div class="cta-row">
       <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace the mailto href below with the Stripe Payment Link URL once it is created. Keep data-plan="weekly-5". -->
       <a class="btn" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Get the Weekly Feed &mdash; $5/mo</a>
       <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace the mailto href below with the Stripe Payment Link URL once it is created. Keep data-plan="pro-15". -->
       <a class="btn alt" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Go Pro &mdash; $15/mo</a>
+      <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
     </div>
     <ul class="trust">
       <li>Public sources only</li>
@@ -185,23 +191,24 @@
 
 <div class="stats" aria-label="Leads database statistics">
   <div class="wrap">
-    <div class="stat"><div class="n">113</div><div class="l">verified projects in the database</div></div>
+    <div class="stat"><div class="n">153</div><div class="l">verified leads in the database</div></div>
+    <div class="stat"><div class="n">142</div><div class="l">U.S. leads</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">international new course builds</div></div>
     <div class="stat"><div class="n">34</div><div class="l">open bids</div></div>
-    <div class="stat"><div class="n">70</div><div class="l">active projects</div></div>
-    <div class="stat"><div class="n">34</div><div class="l">states covered</div></div>
-    <div class="stat"><div class="n">17</div><div class="l">West Coast projects</div></div>
+    <div class="stat"><div class="n">25</div><div class="l">superintendent &amp; GM changes</div></div>
+    <div class="stat"><div class="n">35</div><div class="l">new course builds, U.S. &amp; worldwide</div></div>
   </div>
-  <p class="stats-note">Counts from the Greenside Signal master leads database as of Dec 19, 2026: 40 Southeast, 21 Northeast, 21 Midwest, 17 West Coast and 14 Mountain/Plains projects. 9 closed bids are kept for history.</p>
+  <p class="stats-note">Counts from the Greenside Signal master leads database as of Dec 19, 2026: 142 U.S. leads (55 Southeast, 28 Midwest, 22 Northeast, 19 West Coast and 18 Mountain/Plains, across 38 states) and 11 international new course builds in 10 countries. The 25 superintendent &amp; GM changes include hires, promotions, open searches and retirements. The 35 new course builds are 24 in the U.S. and 11 worldwide. 9 closed bids are kept for history.</p>
 </div>
 
 <section id="who"><div class="wrap">
   <div class="sec-head">
     <h2>Built for the vendors who chase golf course work</h2>
-    <p>Bids and renovation plans are posted on hundreds of city, county and university sites and in local news. We read them so you don't have to.</p>
+    <p>Bids, renovation plans, staff changes and new course announcements are posted on hundreds of city, county and university sites and in local and industry news. We read them so you don't have to.</p>
   </div>
   <div class="grid g3">
     <div class="card"><h3>Irrigation dealers &amp; pump stations</h3><p>Find irrigation replacements, pump station projects and design-build irrigation work while bids are still open.</p></div>
-    <div class="card"><h3>Builders, architects &amp; bunker liner companies</h3><p>Spot renovations, greens and bunker rebuilds, and new course plans early, from council discussions to open bids.</p></div>
+    <div class="card"><h3>Builders, architects &amp; bunker liner companies</h3><p>Spot renovations, greens and bunker rebuilds, and new course construction early, from council discussions and groundbreaking to open bids, in the U.S. and, with All-Access, around the world.</p></div>
     <div class="card"><h3>Equipment reps &amp; seed, sod and chemical distributors</h3><p>See new superintendent and GM hires, renovation starts, and course projects that lead to equipment and product purchases.</p></div>
   </div>
 </div></section>
@@ -215,8 +222,10 @@
       <li>Irrigation replacements and pump station projects</li>
       <li>Clubhouse builds and renovations</li>
       <li>Bond votes and funding approvals</li>
-      <li>New superintendent and GM hires</li>
-      <li>Course sales and new courses</li>
+      <li>Superintendent and GM hires, promotions and retirements</li>
+      <li>New golf course construction in the U.S.</li>
+      <li>Course sales</li>
+      <li>Worldwide new course builds and international developments (All-Access)</li>
     </ul>
   </div>
   <div>
@@ -235,8 +244,8 @@
 
 <section id="leads"><div class="wrap">
   <div class="sec-head">
-    <h2>Six real leads from the database</h2>
-    <p>Open bids and active projects from New Jersey, Utah, Arizona, Oregon, Florida and Virginia. Details are shown exactly as recorded from each public source.</p>
+    <h2>Eight real leads from the database</h2>
+    <p>Open bids and active projects from New Jersey, Utah, Arizona, Oregon, Florida, Virginia, Ohio and South Carolina, including a superintendent change and a new course build. Details are shown exactly as recorded from each public source.</p>
   </div>
   <div class="grid g3">
 
@@ -324,87 +333,117 @@
   <a class="src-link" href="https://projects.constructconnect.com/details/7812245-kaplan-golf-suite-renovations&amp;find_loc=virginia-23185" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
 
+<article class="lead">
+  <div class="top"><span class="tag">Superintendent change</span><span class="pill">Active project</span></div>
+  <h3>Ohio State University Golf Club</h3>
+  <div class="loc">Columbus, OH &middot; Midwest</div>
+  <p class="sum">Noah Pier named Golf Course Superintendent, replacing retiring Dennis Bowsher; starts January 2027; oversees capital projects across the 36-hole facility.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 7, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://ohiostatebuckeyes.com/news/2026/12/7/ohio-state-university-golf-club-noah-pier-named-superintendent-at-osu-golf-club" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
+<article class="lead">
+  <div class="top"><span class="tag">New course (construction)</span><span class="pill">Active project</span></div>
+  <h3>Candyroot Lodge (new Koprowski course)</h3>
+  <div class="loc">Jefferson, SC &middot; Southeast</div>
+  <p class="sum">New public golf retreat; Mike Koprowski design built by Total Turf Golf Construction with Leibold Irrigation; construction and grow-in planned to finish by end of 2026 for early preview play; full opening anticipated spring 2027. Fescue lists Milkstone course in Preview.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>2026 (Fescue project page; tracker updated Oct 28, 2026)</dd>
+  </dl>
+  <a class="src-link" href="https://fescue.github.io/Candyroot-Golf/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
   </div>
-  <p class="lead-foot">Pro subscribers get view-only access to the full database, including all 34 open bids sorted by deadline.</p>
+  <p class="lead-foot">Pro subscribers get view-only access to the full U.S. database, including all 34 open bids sorted by deadline. All-Access adds the 11 international new course builds.</p>
 </div></section>
 
 <section id="pricing" class="white"><div class="wrap">
   <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
     <h2>Simple pricing</h2>
-    <p>Two plans, both monthly, both cancel anytime.</p>
+    <p>Three monthly plans. Cancel anytime.</p>
   </div>
 
-  <!--
-    ============================================================
-    STRIPE PAYMENT LINKS GO HERE
-    Once the two recurring Stripe Payment Links are created:
-      1. Weekly Feed ($5/month):  replace the href of every element with
-         data-plan="weekly-5"  with the Weekly Feed Payment Link URL.
-      2. Pro ($15/month):         replace the href of every element with
-         data-plan="pro-15"     with the Pro Payment Link URL.
-    Until then, every subscribe button opens an email to
-    greensidesignal@gmail.com with the plan in the subject line.
-    ============================================================
-  -->
   <div class="prices">
     <div class="price">
       <h3>Weekly Feed</h3>
       <div class="amt">$5<small>/month</small></div>
       <div class="cancel">Cancel anytime</div>
       <ul>
-        <li>Weekly plain-text email of verified open golf course bids, RFPs, renovations, irrigation and bunker projects, and superintendent and GM hires across the U.S.</li>
+        <li>Weekly U.S. email of verified golf course RFPs, renovations, irrigation, bunker and clubhouse leads, plus superintendent and GM changes and new course builds</li>
         <li>Every lead links directly to its public source</li>
         <li>Budget, deadline and public contact when posted</li>
       </ul>
-      <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace this mailto href with the Stripe Payment Link URL. -->
       <a class="btn outline" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Subscribe to Weekly Feed</a>
-      <p class="mail-note">Opens an email to subscribe until online checkout is live.</p>
+      <p class="mail-note">Secure checkout through Stripe.</p>
     </div>
 
     <div class="price best">
-      <span class="badge">Best Value</span>
+      <span class="badge">Most Popular &middot; Best Value</span>
       <h3>Pro</h3>
       <div class="amt">$15<small>/month</small></div>
       <div class="cancel">Cancel anytime</div>
       <ul>
         <li>Everything in Weekly Feed</li>
-        <li>View-only access to the <strong>Live Master Leads Database</strong>: 113+ verified projects and growing weekly, filterable by state, region, project type, budget and deadline</li>
-        <li><strong>Same-day RFP alerts</strong> when new municipal bids drop</li>
+        <li>Live access to the full <strong>U.S. Master Database</strong>: 142 U.S. leads covering projects, RFPs, new builds, and superintendent changes and retirements, filterable by state, region, project type, budget and deadline</li>
+        <li><strong>Same-day RFP deadline alerts</strong> when new municipal bids drop</li>
       </ul>
-      <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace this mailto href with the Stripe Payment Link URL. -->
       <a class="btn" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Subscribe to Pro</a>
-      <p class="mail-note">Opens an email to subscribe until online checkout is live.</p>
+      <p class="mail-note">Secure checkout through Stripe.</p>
+    </div>
+
+    <div class="price global">
+      <span class="badge alt">Global</span>
+      <h3>All-Access</h3>
+      <div class="amt">$20<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div>
+      <ul>
+        <li>Everything in Pro</li>
+        <li>Worldwide new golf course construction and international developments: 11 new course builds in 10 countries right now</li>
+        <li>Full <strong>U.S. + Global database</strong> access: all 153 verified leads</li>
+      </ul>
+      <a class="btn" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">Subscribe to All-Access</a>
+      <p class="mail-note">Secure checkout through Stripe.</p>
     </div>
   </div>
-  <p class="pricing-note">Questions about either plan? Email <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p>
+  <p class="pricing-note">Questions about any plan? Email <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p>
 </div></section>
 
 <section id="how"><div class="wrap">
   <div class="sec-head"><h2>How it works</h2></div>
   <div class="grid g3 steps">
-    <div class="card step"><h3>Pick a plan</h3><p>Email us to subscribe to the Weekly Feed ($5/month) or Pro ($15/month).</p></div>
+    <div class="card step"><h3>Pick a plan</h3><p>Check out securely with Stripe: Weekly Feed ($5/month), Pro ($15/month) or All-Access ($20/month).</p></div>
     <div class="card step"><h3>Get the weekly email</h3><p>A plain-text email with that week's verified projects, each linked to its public source.</p></div>
-    <div class="card step"><h3>Go after the work</h3><p>Open the source, check the deadline and contact the agency directly. Pro adds the live database and same-day RFP alerts.</p></div>
+    <div class="card step"><h3>Go after the work</h3><p>Open the source, check the deadline and contact the agency directly. Pro adds the live U.S. database and same-day RFP alerts; All-Access adds worldwide new course builds.</p></div>
   </div>
 </div></section>
 
 <section id="faq" class="white"><div class="wrap">
   <h2>FAQ</h2>
   <details><summary>Where do the leads come from?</summary><p>Public sources only: city, county, state and university bid listings, council and park board records, and golf industry and local news. Every lead links to its source.</p></details>
-  <details><summary>Which areas do you cover?</summary><p>The whole U.S. The current database includes projects in 34 states across the Southeast, Northeast, Midwest, West Coast and Mountain/Plains.</p></details>
-  <details><summary>What does Pro add?</summary><p>Pro includes everything in the Weekly Feed, plus view-only access to the Live Master Leads Database (113+ verified projects, growing weekly, filterable by state, region, project type, budget and deadline) and same-day RFP alerts when new municipal bids drop.</p></details>
-  <details><summary>Can I cancel?</summary><p>Yes. Both plans are month to month. Cancel anytime by replying to any email or writing to <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p></details>
+  <details><summary>Which areas do you cover?</summary><p>The Weekly Feed and Pro cover the whole U.S. The current database includes 142 U.S. leads in 38 states across the Southeast, Northeast, Midwest, West Coast and Mountain/Plains. All-Access also covers worldwide new course construction: 11 international new course builds in 10 countries today.</p></details>
+  <details><summary>What does Pro add?</summary><p>Pro includes everything in the Weekly Feed, plus live access to the full U.S. Master Database (142 U.S. leads covering projects, RFPs, new builds, and superintendent changes and retirements, growing weekly and filterable by state, region, project type, budget and deadline) and same-day RFP deadline alerts when new municipal bids drop.</p></details>
+  <details><summary>What does All-Access add?</summary><p>All-Access includes everything in Pro, plus worldwide new golf course construction and international developments, giving you full U.S. + Global database access to all 153 verified leads.</p></details>
+  <details><summary>Can I cancel?</summary><p>Yes. All three plans are month to month. Cancel anytime by replying to any email or writing to <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p></details>
   <details><summary>Do you guarantee I'll win work?</summary><p>No. We find and organize public project leads so you can decide which ones to pursue. Bidding and sales are up to you. Always confirm deadlines and requirements with the issuing agency.</p></details>
 </div></section>
 
 <section class="final"><div class="wrap">
   <h2>Find your next golf course project this week</h2>
-  <p>Start with the Weekly Feed at $5/month, or get the live database and same-day alerts with Pro at $15/month.</p>
+  <p>Start with the Weekly Feed at $5/month, get the live U.S. database and same-day alerts with Pro at $15/month, or add worldwide new course builds with All-Access at $20/month.</p>
   <div class="cta-row">
     <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace the mailto href below with the Stripe Payment Link URL once it is created. -->
     <a class="btn" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Weekly Feed &mdash; $5/mo</a>
     <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace the mailto href below with the Stripe Payment Link URL once it is created. -->
     <a class="btn alt" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Pro &mdash; $15/mo</a>
+    <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
   </div>
 </div></section>
 </main>
