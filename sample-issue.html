@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenside Signal Sample Issue | National Edition, December 19, 2026</title>
+<meta name="description" content="A free sample of Greenside Signal: real U.S. golf course bids, renovations, superintendent and GM changes, new course builds, and worldwide new course builds, each linked to its public source.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{--green:#0F3D2E;--pine:#0A2A20;--gold:#C8A24B;--sand:#F7F5EF;--ink:#1E2421;--slate:#5B6660;--line:#E3DFD3;--clay:#B4472F;}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55;-webkit-text-size-adjust:100%}
+  h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:var(--green);margin:0 0 .5em;line-height:1.2}
+  a{color:var(--green)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:var(--green);color:var(--sand);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(247,245,239,.12)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:12px}
+  .brand{font-family:Georgia,serif;font-size:24px;color:var(--sand);display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+  .brand span{color:var(--gold);font-style:italic}
+  nav a{color:var(--sand);margin-left:20px;text-decoration:none;font-size:15px}
+  nav a.navbtn{background:var(--gold);color:var(--green);font-weight:bold;padding:8px 14px;border-radius:6px}
+  .btn{display:inline-block;background:var(--gold);color:var(--green);font-weight:bold;padding:13px 22px;border-radius:6px;text-decoration:none;border:2px solid var(--gold);font-size:16px;cursor:pointer;text-align:center}
+  .btn.alt{background:transparent;color:var(--sand);border:2px solid var(--gold)}
+  .btn.outline{background:transparent;color:var(--green);border:2px solid var(--green)}
+  .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+  .page-head{background:var(--green);color:var(--sand);padding:40px 0 44px}
+  .page-head h1{color:var(--sand);font-size:38px;margin-bottom:10px}
+  .page-head p{color:#E6E1D3;font-size:17px;margin:0;max-width:760px}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:bold;margin-bottom:12px}
+  main.legal{padding:40px 0 56px}
+  main.legal .wrap{max-width:820px}
+  main.legal h2{font-size:22px;margin-top:30px}
+  main.legal p,main.legal li{font-size:16px}
+  main.legal .updated{color:var(--slate);font-size:14px}
+  footer{background:var(--pine);color:#D9D2BE;padding:30px 0;font-size:14px}
+  footer a{color:#D9D2BE}
+  footer .cols{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer .foot-links{display:flex;flex-wrap:wrap;gap:8px 18px}
+  footer .foot-links a{text-decoration:none}
+  footer .foot-links a:hover{text-decoration:underline}
+  footer .fine{margin-top:14px;color:#A9A28F;font-size:12.5px}
+  @media (max-width:760px){
+    header nav a:not(.navbtn):not(.keep){display:none}
+    header nav a{margin-left:12px}
+    header nav a.keep{font-size:14px}
+    .brand{font-size:21px}
+    .page-head h1{font-size:30px}
+  }
+  @media (max-width:420px){
+    .brand{font-size:19px}
+    .brand svg{width:32px;height:32px}
+    .cta-row .btn{width:100%}
+  }
+
+  section{padding:48px 0}
+  section.alt{background:#fff}
+  .sec-head{max-width:760px;margin-bottom:24px}
+  .sec-head h2{font-size:30px}
+  .sec-head p{color:var(--slate);font-size:16px;margin:0}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .toc{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:20px}
+  .toc a{color:var(--sand);border:1px solid rgba(247,245,239,.4);border-radius:16px;padding:4px 12px;font-size:14px;text-decoration:none}
+  .lead{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column}
+  .alt .lead{background:var(--sand)}
+  .lead .top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+  .lead .tag{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A6D22;font-weight:bold}
+  .pill{font-size:11px;font-weight:bold;letter-spacing:.5px;text-transform:uppercase;padding:2px 8px;border-radius:10px;border:1px solid var(--line);color:var(--slate);white-space:nowrap}
+  .pill.open{background:#F3E9CF;border-color:#E4D3A3;color:#6B5316}
+  .lead h3{margin:8px 0 2px;font-size:20px}
+  .lead .loc{color:var(--slate);font-size:14px;margin-bottom:8px}
+  .lead p.sum{margin:0 0 10px;font-size:15px}
+  .lead dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px;margin:auto 0 12px;padding-top:10px;border-top:1px solid var(--line)}
+  .lead dt{color:var(--slate)} .lead dd{margin:0;overflow-wrap:anywhere}
+  .lead dd.ns{color:var(--slate);font-style:italic}
+  .lead .src-link{font-weight:bold;font-size:14px}
+  .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px;padding:14px 18px;margin-top:18px;font-size:15px}
+  .locked{background:var(--pine);color:var(--sand);border-radius:8px;padding:22px 24px;margin-top:18px}
+  .locked h3{color:var(--gold)}
+  .locked p{margin:0 0 6px;color:#E6E1D3}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+  .price{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 26px;display:flex;flex-direction:column;position:relative}
+  .price.best{border:2px solid var(--gold)}
+  .price.global{border:2px solid var(--green)}
+  .price .badge{position:absolute;top:-13px;left:24px;background:var(--gold);color:var(--green);font-size:12px;font-weight:bold;letter-spacing:.5px;text-transform:uppercase;padding:4px 10px;border-radius:12px}
+  .price .badge.alt{background:var(--green);color:var(--gold)}
+  .price h3{font-size:24px;margin-bottom:4px}
+  .price .amt{font-family:Georgia,serif;font-size:44px;color:var(--green);line-height:1.1}
+  .price .amt small{font-size:17px;color:var(--slate)}
+  .price .cancel{color:var(--slate);font-size:14px;margin:4px 0 14px}
+  .price ul{list-style:none;padding:0;margin:0 0 22px}
+  .price li{padding:7px 0 7px 26px;position:relative;border-top:1px solid var(--line)}
+  .price li::before{content:"\2713";position:absolute;left:2px;color:var(--green);font-weight:bold}
+  .price .btn{margin-top:auto}
+  .old{font-size:15px;color:var(--slate);margin-top:22px}
+  @media (max-width:960px){.prices{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+  @media (max-width:760px){.g2{grid-template-columns:1fr} .sec-head h2{font-size:26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Greenside Signal home"><svg width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(10,10)">
+  <ellipse cx="40" cy="86" rx="34" ry="8" fill="#F7F5EF"/>
+  <line x1="40" y1="86" x2="40" y2="12" stroke="#F7F5EF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 12 A12 12 0 0 1 40 24" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M66 12 A26 26 0 0 1 40 38" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 12 A40 40 0 0 1 40 52" fill="none" stroke="#C8A24B" stroke-width="6" stroke-linecap="round"/></g></svg>Greenside <span>Signal</span></a>
+  <nav aria-label="Main"><a class="keep" href="sample-issue.html">Sample issue</a><a href="index.html#leads">Sample leads</a><a href="index.html#pricing">Pricing</a><a href="index.html#faq">FAQ</a><a class="navbtn" href="index.html#pricing">Subscribe</a></nav>
+</div></header>
+<div class="page-head"><div class="wrap">
+  <span class="eyebrow">Free sample &middot; National Edition &middot; December 19, 2026</span>
+  <h1>Greenside Signal Sample Issue</h1>
+  <p>24 real leads from our database: open bids from Wisconsin, Florida, Massachusetts and Colorado, renovation and irrigation projects, superintendent and GM changes and retirements, new U.S. course builds, and a preview of worldwide new course builds. Every lead links to the public source it came from. Budgets, deadlines and contacts appear only when the source states them; otherwise the field says "not stated".</p>
+  <div class="toc"><a href="#s1">Open bids &amp; RFPs</a> <a href="#s2">Renovations &amp; course projects</a> <a href="#s3">Superintendent &amp; GM changes and retirements</a> <a href="#s4">New course builds &middot; U.S.</a> <a href="#s5">Worldwide new course builds</a> <a href="#subscribe">Subscribe</a></div>
+</div></div>
+
+<main>
+<section id="s1"><div class="wrap">
+  <div class="sec-head"><h2>Open bids &amp; RFPs</h2><p>Municipal and club solicitations that were open as of this sample's publication. Deadlines can change by addendum.</p></div>
+  <div class="grid g2">
+<article class="lead">
+  <div class="top"><span class="tag">Lead 1 &middot; Irrigation bid</span><span class="pill open">Open bid</span></div>
+  <h3>Rolling Meadows Golf Course</h3>
+  <div class="loc">Fond du Lac, WI &middot; Midwest &middot; Irrigation</div>
+  <p class="sum">Fond du Lac County bids for a new irrigation control system at Rolling Meadows Golf Course.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Dec 22, 2026</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 13, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://starbridge.ai/rfp/fond-du-lac-county-rolling-meadows-irrigation-control" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 2 &middot; Irrigation &amp; pump system bid</span><span class="pill open">Open bid</span></div>
+  <h3>Colony West Golf Club - Champs Course</h3>
+  <div class="loc">Tamarac, FL &middot; Southeast &middot; Irrigation</div>
+  <p class="sum">ITB 26-41RB (rebid): new irrigation system, new pump system (230HP/2200GPM) and enclosure, wet well, canal intake liner replacement, electrical service.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 6, 2027, 3:00 PM ET</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    
+  </dl>
+  <a class="src-link" href="https://tamarac.bidsandtenders.net/Module/Tenders/en/Tender/Detail/1d96cb20-05f9-4634-a0ee-ab77f2b0ecbd" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 3 &middot; Irrigation &amp; pump station bid</span><span class="pill open">Open bid</span></div>
+  <h3>Widow&#x27;s Walk Golf Course</h3>
+  <div class="loc">Scituate, MA &middot; Northeast &middot; Irrigation</div>
+  <p class="sum">Town of Scituate IFB BD-27-1492: installation of a new irrigation system and pump station.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 14, 2027, 11:00 AM (bid opening)</dd>
+    <dt>Contact</dt><dd>Nancy Holt, 600 Chief Justice Cushing Highway, Scituate MA 02066, nholt@scituatema.gov, (781) 545-8710</dd>
+    <dt>Source date</dt><dd>Dec 3, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1492-FA135-FA135-135903&amp;external=true" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 4 &middot; Bunker renovation bid</span><span class="pill open">Open bid</span></div>
+  <h3>Ocala Golf Club (Ocala Municipal Golf Course)</h3>
+  <div class="loc">Ocala, FL &middot; Southeast &middot; Bunkers/greens</div>
+  <p class="sum">ITB REC/270115: bunker renovations (demolition, reshaping to original 2008 designs, drainage, liners, sodding surrounds per BidNet summary).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 19, 2027, 2:00 PM EST</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 9, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.bidnetdirect.com/florida/solicitations/open-bids/statewide/Ocala-Golf-Club-Bunker-Renovations/444261388808" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 5 &middot; New clubhouse design RFQ</span><span class="pill open">Open bid</span></div>
+  <h3>Kennedy Golf Course</h3>
+  <div class="loc">Denver, CO &middot; Mountain/Plains &middot; Clubhouse</div>
+  <p class="sum">RFQ 202686851: architectural &amp; engineering design services for a new clubhouse with restaurant and pro shop, plus sitework.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 29, 2027, 2:00 PM</dd>
+    <dt>Contact</dt><dd>Contract Administrator: Tricia Ortega, DOTI.Procurement@denvergov.org</dd>
+    <dt>Source date</dt><dd>Dec 8, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://denvergov.org/Business/Contract-Administration/Bids/202686851" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+  </div>
+</div></section>
+<section class="alt" id="s2"><div class="wrap">
+  <div class="sec-head"><h2>Renovations &amp; course projects</h2><p>Funded or approved projects that point to upcoming construction, turf and equipment work.</p></div>
+  <div class="grid g2">
+<article class="lead">
+  <div class="top"><span class="tag">Lead 6 &middot; Renovation</span><span class="pill">Active project</span></div>
+  <h3>The Broadmoor (East &amp; West courses)</h3>
+  <div class="loc">Colorado Springs, CO &middot; Mountain/Plains &middot; Renovation</div>
+  <p class="sum">Landscapes Unlimited halfway through 36-hole renovation: greens, bunkers, ponds, turf conversion, cart paths, practice areas, new Toro Lynx irrigation and Watertronics pump stations; new 12-hole par-3 course under construction.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 10, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/landscapes-unlimited-halfway-through-36-hole-renovation-at-the-broadmoor-in-colorado" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 7 &middot; Irrigation storage</span><span class="pill">Active project</span></div>
+  <h3>Raymond Memorial Golf Course (and Wilson Road GC)</h3>
+  <div class="loc">Columbus, OH &middot; Midwest &middot; Irrigation</div>
+  <p class="sum">City Council authorized emergency contract with Ironsite, Inc. to build an irrigation storage pond near hole 13 to supply a future replacement irrigation system for both courses.</p>
+  <dl>
+    <dt>Budget</dt><dd>$894,830.60 contract</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 8, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://piquemedia.co/stories/pique-package-e3b8d66a-4fd1-431e-b7fc-fbef1c6bb641" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 8 &middot; Greens resodding</span><span class="pill">Active project</span></div>
+  <h3>Hog Neck Golf Course</h3>
+  <div class="loc">Talbot County (Easton area), MD &middot; Southeast &middot; Bunkers/greens</div>
+  <p class="sum">County Council voted 5-0 to award Growing Solutions LLC the resodding of the back nine championship greens.</p>
+  <dl>
+    <dt>Budget</dt><dd>$300,111 award; $320,000 project budget (article)</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 10, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://talbotpatriot.com/story/talbot-council-hog-neck-greens-5-0-sewer-hearing-jan-12" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 9 &middot; Hole renovation</span><span class="pill">Active project</span></div>
+  <h3>Ballantrae Golf Club</h3>
+  <div class="loc">Pelham, AL &middot; Southeast &middot; Other</div>
+  <p class="sum">Council approved Professional Turfgrass Services proposal to renovate Hole No. 4: underground runoff pipe, fill open ditch, restore turf.</p>
+  <dl>
+    <dt>Budget</dt><dd>Up to $64,350</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 7, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://pelhamalabama.gov/m/newsflash" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+  </div>
+</div></section>
+<section id="s3"><div class="wrap">
+  <div class="sec-head"><h2>Superintendent &amp; GM changes and retirements</h2><p>New decision-makers, open leadership searches and retirements at courses and clubs.</p></div>
+  <div class="grid g2">
+<article class="lead">
+  <div class="top"><span class="tag">Lead 10 &middot; New GM/COO</span><span class="pill">Active project</span></div>
+  <h3>The Dunes Club</h3>
+  <div class="loc">Narragansett, RI &middot; Northeast &middot; New superintendent/GM hire</div>
+  <p class="sum">Named Eric Bradley as General Manager/COO; previously GM/COO of Country Club of Peoria (Illinois).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 16, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://clubandresortbusiness.com/people-on-the-move-10-hires-6-promotions/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 11 &middot; Head superintendent change</span><span class="pill">Active project</span></div>
+  <h3>Shinnecock Hills Golf Club</h3>
+  <div class="loc">Southampton, NY &middot; Northeast &middot; New superintendent/GM hire</div>
+  <p class="sum">Peter Barnaby named next Head Superintendent, replacing retiring Jonathan Jennings.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Oct 27, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.27east.com/southampton-press/community/community-news/article_3ef70291-d895-432a-8eda-2b8b7edf0b78.html" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 12 &middot; Director of Agronomy search</span><span class="pill">Active project</span></div>
+  <h3>Horseshoe Bay Resort</h3>
+  <div class="loc">Horseshoe Bay, TX &middot; Mountain/Plains &middot; New superintendent/GM hire</div>
+  <p class="sum">Recruiting a Director of Agronomy via GSI Executive Search to oversee four championship golf courses (Slick Rock, Apple Rock, Ram Rock, Summit Rock) and an 18-hole natural-grass putting course.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd>Mark Woodward, CGCS, GSI Executive Search, (480) 381-8831</dd>
+    <dt>Source date</dt><dd>2026-12-18</dd>
+  </dl>
+  <a class="src-link" href="https://turfnet.com/directory/jobs/director-of-agronomy-horseshoe-bay-resort/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 13 &middot; GM/COO promotion</span><span class="pill">Active project</span></div>
+  <h3>Ames Golf and Country Club</h3>
+  <div class="loc">Ames, IA &middot; Midwest &middot; New superintendent/GM hire</div>
+  <p class="sum">Promoted Matthew Nelson from interim GM to General Manager/COO overseeing club operations, hospitality, and culinary leadership.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd>Matthew Nelson, GM/COO</dd>
+    <dt>Source date</dt><dd>2026-11-12</dd>
+  </dl>
+  <a class="src-link" href="https://www.boardroommagazine.com/matthew-nelson-promoted-to-general-manager-coo-at-ames-golf-and-country-club/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 14 &middot; Golf &amp; grounds retirement</span><span class="pill">Active project</span></div>
+  <h3>Grand Traverse Resort and Spa</h3>
+  <div class="loc">Acme (Traverse City area), MI &middot; Midwest &middot; Golf &amp; grounds leadership retirement</div>
+  <p class="sum">Paul Galligan, the resort&#x27;s director of golf and grounds, retired the week of Dec 12, 2026 after 43.5 years of full-time service.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 12, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.traverseticker.com/news/this-was-the-place-two-long-time-grand-traverse-resort-leaders-retiring-after-decades" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 15 &middot; Superintendent retirement</span><span class="pill">Active project</span></div>
+  <h3>Oak Hills Golf Center (Jefferson City Parks)</h3>
+  <div class="loc">Jefferson City, MO &middot; Midwest &middot; Superintendent retirement</div>
+  <p class="sum">Superintendent Kenny (Ken) Brauner retired after 15 years with Jefferson City Parks, Recreation and Forestry; superintendent since March 2024, nearly 50 years in the golf business. Course recently added a new green on the 18th hole.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd>Bryan Braun, JC Parks assistant director of parks and golf (quoted)</dd>
+    <dt>Source date</dt><dd>Aug 7, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.newstribune.com/news/2026/aug/07/oak-hills-golf-center-superintendent-retires/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+  </div>
+</div></section>
+<section class="alt" id="s4"><div class="wrap">
+  <div class="sec-head"><h2>New course builds &middot; U.S.</h2><p>New courses under construction or recently started across the U.S.</p></div>
+  <div class="grid g2">
+<article class="lead">
+  <div class="top"><span class="tag">Lead 16 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+  <h3>Pine Ranch (new course, Chet Williams / Scottie Scheffler)</h3>
+  <div class="loc">Lindale, TX &middot; Mountain/Plains &middot; New course (construction)</div>
+  <p class="sum">New golf course at Pine Ranch east of Dallas, designed by Chet Williams with PGA Tour player Scottie Scheffler; construction firm Sanders Golf; clubhouse design by firm &#x27;three&#x27;. Fescue tracker lists status Construction, target 2028 (updated Dec 19, 2026).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 19, 2026 (Fescue tracker update)</dd>
+  </dl>
+  <a class="src-link" href="https://fescue.github.io/Pine-Ranch-Golf/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 17 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+  <h3>French Lick Resort — The Monon Ridge Course</h3>
+  <div class="loc">French Lick, IN &middot; Midwest &middot; New course (construction)</div>
+  <p class="sum">Third championship course at French Lick Resort (Chris Lutzke design) progressing toward debut of its first nine holes in August 2027 and full 18-hole opening in August 2028.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>2026-12-07</dd>
+  </dl>
+  <a class="src-link" href="https://www.golfcourseindustry.com/news/french-lick-resort-new-golf-course/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 18 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+  <h3>Grand Teton Club (new 18-hole course)</h3>
+  <div class="loc">Tetonia, ID &middot; Mountain/Plains &middot; New course (construction)</div>
+  <p class="sum">New limited-membership gated golf community on 1,700 acres with 325 homesites and an 18-hole course, officially under construction; golf construction overseen by Oliphant Golf Course Management; course completion estimated spring or summer 2028.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Aug 12, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.tetonvalleynews.net/news/new-grand-teton-club-to-combine-luxury-and-human-longevity/article_f9ecf7f4-76bd-4caa-802f-440df528d1e2.html" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 19 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+  <h3>River Ranch Golf &amp; Resort (new course)</h3>
+  <div class="loc">Franklin County (Snake River near Levey Park), WA &middot; West Coast &middot; New course (construction)</div>
+  <p class="sum">New 18-hole course on former farmland above the Snake River; developers began growing grass on the front nine earlier in 2026 and planned the back nine for late August/September; interseeding with fescues and bluegrasses in fall and next spring; preview play tentatively summer 2027. Land bought for $9.2 million (300+ acres).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Sep 10, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.tricitiesbusinessnews.com/articles/8327-golf-course-on-former-farmland-targets-summer-2027-opening" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 20 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+  <h3>Salt Lick Golf and Hunting Resort (new 45-hole development)</h3>
+  <div class="loc">Hutchinson (east of), KS &middot; Midwest &middot; New course (construction)</div>
+  <p class="sum">620-acre, 45-hole golf and resort destination on the former Cottonwood Hills site: two 18-hole courses and a nine-hole short layout by CE Golf Design (Todd Clark, Brent Hugo) with consultant Ron Whitten. Pearson Golf Construction built the Dunes course and grassing is complete; Fescue lists the Prairie course under construction for 2028.</p>
+  <dl>
+    <dt>Budget</dt><dd>$80M (per Fescue tracker)</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Nov 12, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/grassing-complete-on-first-course-at-the-new-45-hole-salt-lick-club-in-kansas" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+  </div>
+</div></section>
+
+<section id="s5"><div class="wrap">
+  <div class="sec-head"><h2>Worldwide new course builds <span class="pill" style="vertical-align:middle">All-Access preview</span></h2><p>A look at international new course construction, which is included in the All-Access plan.</p></div>
+  <div class="grid g2">
+<article class="lead">
+  <div class="top"><span class="tag">Lead 21 &middot; New course build</span><span class="pill">Active project</span></div>
+  <h3>Camiral (new 2031 Ryder Cup course, McIlroy / Hanse)</h3>
+  <div class="loc">International &middot; Costa Brava, Spain &middot; International &middot; New Course Build</div>
+  <p class="sum">International (Spain): Rory McIlroy and Gil Hanse to design Camiral&#x27;s new championship course for the 2031 Ryder Cup; routing and design work underway; scheduled to open late 2029.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 16, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/rory-mcilroy-and-gil-hanse-to-design-2031-ryder-cup-course-at-camiral" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 22 &middot; New course build</span><span class="pill">Active project</span></div>
+  <h3>Jumeirah Golf Estates (new third course, Peter Harradine)</h3>
+  <div class="loc">International &middot; Dubai, United Arab Emirates &middot; International &middot; New Course Build</div>
+  <p class="sum">International (UAE): construction started on a new 18-hole Peter Harradine course at Jumeirah Golf Estates, part of Wasl Group&#x27;s &#x27;The Next Chapter&#x27; expansion alongside the Earth and Fire courses.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Nov 26, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/construction-begins-on-new-peter-harradine-course-at-jumeirah-golf-estates" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 23 &middot; New course build</span><span class="pill">Active project</span></div>
+  <h3>Cabot Wilds (new Jeff Mingay course)</h3>
+  <div class="loc">International &middot; Nova Scotia (Cobequid Mountains foothills), Canada &middot; International &middot; New Course Build</div>
+  <p class="sum">International (Canada): Cabot unveiled plans for Cabot Wilds, a 2,500-acre resort and residential destination with an 18-hole Jeff Mingay course; Fescue lists status Construction, target 2028.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Sep 16, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/cabot-wilds-in-nova-scotia-will-debut-in-late-2027" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead">
+  <div class="top"><span class="tag">Lead 24 &middot; New course build</span><span class="pill">Active project</span></div>
+  <h3>FLC Golf Club Pleiku (new Brian Curley course)</h3>
+  <div class="loc">International &middot; Pleiku (Gia Lai), Vietnam &middot; International &middot; New Course Build</div>
+  <p class="sum">International (Vietnam): construction started on the first 18 holes of FLC Golf Club Pleiku, a Brian Curley design through pine forest; holes being cleared, construction overseen by Flagstick Golf Course Construction Management.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Jun 4, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/brian-curley-breaks-ground-on-new-flc-pleiku-course-in-vietnam" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+  </div>
+  <div class="locked">
+    <h3>This is a sample, not the full database</h3>
+    <p>Our master leads database holds 153 verified leads: 142 in the U.S. and 11 international new course builds. Pro subscribers get the full U.S. database with same-day RFP alerts, and All-Access adds the worldwide new course builds.</p>
+  </div>
+  <p class="old">Looking for our earlier regional edition? See <a href="issue.html">Sample Issue #1 &middot; Southeast Edition</a> (week of December 14, 2026) or download the <a href="issue.pdf">PDF</a>.</p>
+</div></section>
+
+<section id="subscribe" class="alt"><div class="wrap">
+  <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center"><h2>Get next week's leads</h2><p>Three monthly plans. Cancel anytime.</p></div>
+  <div class="prices">
+    <div class="price">
+      <h3>Weekly Feed</h3>
+      <div class="amt">$5<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div>
+      <ul><li>Weekly U.S. email of verified golf course project leads</li><li>Every lead links to its public source</li></ul>
+      <a class="btn outline" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Subscribe to Weekly Feed</a>
+    </div>
+    <div class="price best">
+      <span class="badge">Most Popular &middot; Best Value</span>
+      <h3>Pro</h3>
+      <div class="amt">$15<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div>
+      <ul><li>Everything in Weekly Feed</li><li>Full U.S. Master Database</li><li>Same-day RFP deadline alerts</li></ul>
+      <a class="btn" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Subscribe to Pro</a>
+    </div>
+    <div class="price global">
+      <span class="badge alt">Global</span>
+      <h3>All-Access</h3>
+      <div class="amt">$20<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div>
+      <ul><li>Everything in Pro</li><li>Worldwide new golf course construction</li><li>Full U.S. + Global database</li></ul>
+      <a class="btn" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">Subscribe to All-Access</a>
+    </div>
+  </div>
+  <p class="old" style="text-align:center">Secure checkout through Stripe. Questions? Email <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div>Greenside Signal<br><a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a></div>
+    <nav class="foot-links" aria-label="Footer"><a href="index.html#pricing">Pricing</a><a href="sample-issue.html">Sample issue</a><a href="issue.html">Southeast sample</a><a href="index.html#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of service</a><a href="cancellation.html">Cancellation &amp; refunds</a></nav>
+  </div>
+  <div class="fine">&copy; 2026 Greenside Signal. An independent publication. Project details are summarized from public sources; confirm deadlines with the issuing agency.</div>
+</div></footer>
+</body>
+</html>

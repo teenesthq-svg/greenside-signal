@@ -35,6 +35,10 @@
   .btn{display:inline-block;background:var(--gold);color:var(--green);font-weight:bold;padding:13px 22px;border-radius:6px;text-decoration:none;border:2px solid var(--gold);font-size:16px;cursor:pointer;text-align:center}
   .btn.alt{background:transparent;color:var(--sand);border:2px solid var(--gold)}
   .btn.outline{background:transparent;color:var(--green);border:2px solid var(--green)}
+  .btn.ghost{background:transparent;color:var(--sand);border:2px solid rgba(247,245,239,.45);text-decoration:underline;text-underline-offset:3px}
+  footer .foot-links{display:flex;flex-wrap:wrap;gap:8px 18px}
+  footer .foot-links a{text-decoration:none}
+  footer .foot-links a:hover{text-decoration:underline}
   .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
   .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px;font-size:14px;color:#D9D2BE;padding:0;list-style:none}
@@ -131,13 +135,17 @@
     .hero{padding:36px 0 44px}
     .hero h1{font-size:32px}
     .hero p.sub{font-size:17px}
-    nav a:not(.navbtn){display:none}
+    header nav a:not(.navbtn):not(.keep){display:none}
+    header nav a{margin-left:12px}
+    header nav a.keep{font-size:14px}
     .brand{font-size:21px}
     section{padding:42px 0}
     .sec-head h2,.final h2{font-size:27px}
     .price{padding:26px 20px}
   }
   @media (max-width:420px){
+    .brand{font-size:19px}
+    .brand svg{width:32px;height:32px}
     .stats .wrap{grid-template-columns:repeat(2,1fr)}
     .cta-row .btn{width:100%}
   }
@@ -151,7 +159,7 @@
   <path d="M52 12 A12 12 0 0 1 40 24" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
   <path d="M66 12 A26 26 0 0 1 40 38" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
   <path d="M80 12 A40 40 0 0 1 40 52" fill="none" stroke="#C8A24B" stroke-width="6" stroke-linecap="round"/></g></svg>Greenside <span>Signal</span></a>
-  <nav aria-label="Main"><a href="#leads">Sample leads</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="navbtn" href="#pricing">Subscribe</a></nav>
+  <nav aria-label="Main"><a class="keep" href="sample-issue.html">Sample issue</a><a href="#leads">Sample leads</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="navbtn" href="#pricing">Subscribe</a></nav>
 </div></header>
 
 <main id="top">
@@ -162,11 +170,10 @@
     <p class="sub">Greenside Signal is a weekly plain-text email of verified open golf course bids, RFPs, renovations, irrigation and bunker projects, superintendent and GM hires and retirements, and new course builds across the U.S. Every lead links directly to its public source. All-Access adds new golf course construction from around the world.</p>
     <p class="price-line">Weekly Feed <strong>$5/month</strong> &middot; Pro with the live U.S. database <strong>$15/month</strong> &middot; All-Access with worldwide new course builds <strong>$20/month</strong> &middot; Cancel anytime</p>
     <div class="cta-row">
-      <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace the mailto href below with the Stripe Payment Link URL once it is created. Keep data-plan="weekly-5". -->
       <a class="btn" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Get the Weekly Feed &mdash; $5/mo</a>
-      <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace the mailto href below with the Stripe Payment Link URL once it is created. Keep data-plan="pro-15". -->
       <a class="btn alt" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Go Pro &mdash; $15/mo</a>
       <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
+      <a class="btn ghost" href="sample-issue.html">Read a free sample issue &rarr;</a>
     </div>
     <ul class="trust">
       <li>Public sources only</li>
@@ -175,7 +182,7 @@
     </ul>
   </div>
   <div class="email" aria-label="Example of the weekly plain-text email">
-    <div class="bar">From: <strong>Paige Holloway &lt;greensidesignal@gmail.com&gt;</strong><br>Subject: <strong>Golf course projects this week (NJ, UT, AZ)</strong></div>
+    <div class="bar">From: <strong>Greenside Signal &lt;greensidesignal@gmail.com&gt;</strong><br>Subject: <strong>Golf course projects this week (NJ, UT, AZ)</strong></div>
     <div class="body">
       <p>Hi there,</p>
       <p>Three projects from this week's feed:</p>
@@ -184,7 +191,7 @@
         <li><strong>Park City Golf Club (Park City, UT)</strong> &mdash; City Council directed staff to keep studying renovation and financing options; irrigation system last updated in the 1990s.<br><span class="src">Source: parkrecord.com</span></li>
         <li><strong>Phoenix Country Club (Phoenix, AZ)</strong> &mdash; Comprehensive renovation beginning February 2027, reconstructing all greens, bunkers, tees, fairways, and practice facilities. Budget $15,000,000.<br><span class="src">Source: golfcoursetrades.com</span></li>
       </ol>
-      <p>Paige Holloway<br>Greenside Signal</p>
+      <p>The Greenside Signal team</p>
     </div>
   </div>
 </div></div>
@@ -362,7 +369,7 @@
 </article>
 
   </div>
-  <p class="lead-foot">Pro subscribers get view-only access to the full U.S. database, including all 34 open bids sorted by deadline. All-Access adds the 11 international new course builds.</p>
+  <p class="lead-foot"><a class="src-link" href="sample-issue.html">See the full sample issue &rarr;</a> It adds superintendent and GM changes and retirements, U.S. new course builds, and a look at worldwide new course builds. &middot; Pro subscribers get view-only access to the full U.S. database, including all 34 open bids sorted by deadline. All-Access adds the 11 international new course builds.</p>
 </div></section>
 
 <section id="pricing" class="white"><div class="wrap">
@@ -431,7 +438,9 @@
   <details><summary>Which areas do you cover?</summary><p>The Weekly Feed and Pro cover the whole U.S. The current database includes 142 U.S. leads in 38 states across the Southeast, Northeast, Midwest, West Coast and Mountain/Plains. All-Access also covers worldwide new course construction: 11 international new course builds in 10 countries today.</p></details>
   <details><summary>What does Pro add?</summary><p>Pro includes everything in the Weekly Feed, plus live access to the full U.S. Master Database (142 U.S. leads covering projects, RFPs, new builds, and superintendent changes and retirements, growing weekly and filterable by state, region, project type, budget and deadline) and same-day RFP deadline alerts when new municipal bids drop.</p></details>
   <details><summary>What does All-Access add?</summary><p>All-Access includes everything in Pro, plus worldwide new golf course construction and international developments, giving you full U.S. + Global database access to all 153 verified leads.</p></details>
-  <details><summary>Can I cancel?</summary><p>Yes. All three plans are month to month. Cancel anytime by replying to any email or writing to <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p></details>
+  <details><summary>Can I cancel?</summary><p>Yes. All three plans are month to month. Cancel anytime by replying to any issue or writing to <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p></details>
+  <details><summary>Can I see an issue before I subscribe?</summary><p>Yes. Read the free <a href="sample-issue.html">sample issue</a>, which shows real leads from our database with their public source links. Our earlier <a href="issue.html">Southeast sample issue</a> is also available.</p></details>
+  <details><summary>How do I cancel or ask for help?</summary><p>Email <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a> and we'll take care of it. See our <a href="cancellation.html">cancellation policy</a> for details.</p></details>
   <details><summary>Do you guarantee I'll win work?</summary><p>No. We find and organize public project leads so you can decide which ones to pursue. Bidding and sales are up to you. Always confirm deadlines and requirements with the issuing agency.</p></details>
 </div></section>
 
@@ -439,9 +448,7 @@
   <h2>Find your next golf course project this week</h2>
   <p>Start with the Weekly Feed at $5/month, get the live U.S. database and same-day alerts with Pro at $15/month, or add worldwide new course builds with All-Access at $20/month.</p>
   <div class="cta-row">
-    <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace the mailto href below with the Stripe Payment Link URL once it is created. -->
     <a class="btn" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Weekly Feed &mdash; $5/mo</a>
-    <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace the mailto href below with the Stripe Payment Link URL once it is created. -->
     <a class="btn alt" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Pro &mdash; $15/mo</a>
     <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
   </div>
@@ -450,8 +457,8 @@
 
 <footer><div class="wrap">
   <div class="cols">
-    <div>Greenside Signal<br>Paige Holloway &middot; <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a><br>218 Flat Rock Trace, Bluffton, SC 29910</div>
-    <div><a href="#pricing">Pricing</a> &middot; <a href="#leads">Sample leads</a> &middot; <a href="#faq">FAQ</a></div>
+    <div>Greenside Signal<br><a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a></div>
+    <nav class="foot-links" aria-label="Footer"><a href="#pricing">Pricing</a><a href="sample-issue.html">Sample issue</a><a href="issue.html">Southeast sample</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of service</a><a href="cancellation.html">Cancellation &amp; refunds</a></nav>
   </div>
   <div class="fine">&copy; 2026 Greenside Signal. An independent publication. Project details are summarized from public sources; confirm deadlines with the issuing agency.</div>
 </div></footer>
