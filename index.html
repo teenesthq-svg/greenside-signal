@@ -149,6 +149,19 @@
     .stats .wrap{grid-template-columns:repeat(2,1fr)}
     .cta-row .btn{width:100%}
   }
+  /* conversion update Dec 22, 2026 */
+  .sub-cta{margin-top:20px}
+  .sub-note{font-size:14px;margin:10px 0 0;color:#E6E1D3}
+  .sub-note a{color:var(--gold)}
+  .topbar-cta{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;background:var(--pine);color:var(--sand);padding:10px 16px;font-size:15px;border-bottom:1px solid rgba(247,245,239,.12)}
+  .topbar-cta .btn{padding:8px 14px;font-size:14px}
+  .topbar-cta .btn.alt{color:var(--sand)}
+  .lead.featured{border-top:4px solid var(--gold)}
+  @media (max-width:760px){
+    .topbar-cta{font-size:14px;padding:8px 12px}
+    .topbar-cta span.lbl{width:100%;text-align:center}
+    .topbar-cta .btn{flex:1 1 30%;padding:8px 6px}
+  }
 </style>
 </head>
 <body>
@@ -175,6 +188,7 @@
       <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
       <a class="btn ghost" href="sample-issue.html">Read a free sample issue &rarr;</a>
     </div>
+    <p class="sub-note">Secure checkout through Stripe &middot; Month to month, <a href="cancellation.html">cancel anytime</a></p>
     <ul class="trust">
       <li>Public sources only</li>
       <li>Source link on every lead</li>
