@@ -236,6 +236,26 @@
   @media (max-width:900px){.stats .wrap{grid-template-columns:repeat(3,1fr)}.wf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.roi-card{grid-template-columns:1fr;padding:22px 20px}}
   @media (max-width:520px){.wf-grid{grid-template-columns:1fr}}
   @media (max-width:420px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+  /* v7 trust strip + buyer FAQ */
+  .buyer-sec{background:var(--cream,#f8f7f3);padding:46px 0 40px;border-top:1px solid var(--line,#e3dfd3)}
+  .trust-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 0;list-style:none;margin:0 0 30px;padding:12px 14px;background:#0f2d21;border-radius:10px;color:#fff}
+  .trust-strip li{font-size:14px;font-weight:bold;letter-spacing:.3px;padding:2px 16px;white-space:nowrap}
+  .trust-strip li+li{border-left:1px solid #3d6b55}
+  .trust-strip li:before{content:"\2713";color:#8fe0b5;margin-right:7px}
+  .buyer-sec h2{text-align:center;margin:0 0 6px}
+  .buyer-sec .buyer-sub{text-align:center;color:var(--slate,#5d6b62);margin:0 0 20px;font-size:15.5px}
+  .buyer-faq{max-width:860px;margin:0 auto;display:grid;gap:10px}
+  .buyer-faq details{background:#fff;border:1px solid var(--line,#e3dfd3);border-radius:10px;overflow:hidden}
+  .buyer-faq details[open]{border-color:#1f6f4a;box-shadow:0 2px 10px rgba(15,45,33,.07)}
+  .buyer-faq summary{cursor:pointer;list-style:none;padding:15px 48px 15px 18px;font-weight:bold;font-size:16.5px;color:var(--forest,#143624);position:relative}
+  .buyer-faq summary::-webkit-details-marker{display:none}
+  .buyer-faq summary:after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;line-height:1;color:#1f6f4a;font-weight:normal}
+  .buyer-faq details[open] summary:after{content:"\2212"}
+  .buyer-faq summary:focus-visible{outline:2px solid #c8a24a;outline-offset:-2px}
+  .buyer-faq .bf-a{padding:0 18px 16px;font-size:15px;line-height:1.55;color:#2f3b34}
+  .buyer-faq .bf-a p{margin:0 0 6px}
+  .buyer-faq .bf-a p:last-child{margin:0}
+  @media (max-width:640px){.trust-strip{flex-direction:column;align-items:flex-start;gap:6px}.trust-strip li{padding:2px 4px;white-space:normal}.trust-strip li+li{border-left:0}.buyer-faq summary{font-size:15.5px;padding-right:42px}}
 </style>
 </head>
 <body>
@@ -637,6 +657,23 @@
   <details><summary>Do you guarantee I'll win work?</summary><p>No. We find and organize public project leads so you can decide which ones to pursue. Bidding and sales are up to you. Always confirm deadlines and requirements with the issuing agency.</p></details>
 </div></section>
 
+<!-- v7-buyer-faq -->
+<section class="buyer-sec" id="buyer-faq" aria-labelledby="buyer-faq-title"><div class="wrap">
+  <ul class="trust-strip" aria-label="Why vendors trust Greenside Signal">
+    <li>Verified Public Sources</li><li>Updated Every Monday</li><li>Cancel Anytime</li><li>Zero Contracts</li>
+  </ul>
+  <h2 id="buyer-faq-title">Questions vendors ask before subscribing</h2>
+  <p class="buyer-sub">Straight answers for irrigation dealers, builders, equipment reps, architects and agronomy suppliers.</p>
+  <div class="buyer-faq">
+    <details class="bf-item"><summary>Where do the leads come from?</summary><div class="bf-a"><p>From public records only: municipal bid portals, city and county RFPs, public board and council minutes, and verified trade and industry filings.</p><p>Every lead links to its direct public source URL. Nothing is scraped from private data or invented, and budgets, deadlines and contacts appear only when the source states them.</p></div></details>
+    <details class="bf-item"><summary>How fast do I get access after subscribing?</summary><div class="bf-a"><p>Right away. Your welcome email arrives with your access code and, on Pro and All-Access, your database CSV.</p><p>After that, a new weekly issue lands every Monday morning.</p></div></details>
+    <details class="bf-item"><summary>Can I filter to just my 2&ndash;5 state territory and export to HubSpot or Salesforce?</summary><div class="bf-a"><p>Yes. Pro and All-Access let you save a multi-state territory and filter to it in one click.</p><p>You also get a 15-column HubSpot/Salesforce CRM export, .ics bid calendars, and Call Prep scripts for every lead.</p></div></details>
+    <details class="bf-item"><summary>What&#8217;s the difference between Weekly ($5/mo), Pro ($15/mo), and All-Access ($20/mo)?</summary><div class="bf-a"><p><b>Weekly ($5/mo):</b> the weekly email issue of verified U.S. leads. <b>Pro ($15/mo):</b> everything in Weekly plus the live searchable U.S. database (221 active U.S. leads across 49 states), the sales workspace, and same-day RFP alerts.</p><p><b>All-Access ($20/mo):</b> everything in Pro plus worldwide new golf course builds (232 active leads in total).</p></div></details>
+    <details class="bf-item"><summary>Can I cancel anytime with no contract?</summary><div class="bf-a"><p>Yes. Every plan is month to month through Stripe, with 1-click cancellation and zero lock-in.</p><p>See our <a href="cancellation.html">cancellation &amp; refunds</a> page for details.</p></div></details>
+    <details class="bf-item"><summary>Do you cover niche agronomy, pond/water, washpads, and new superintendent hires?</summary><div class="bf-a"><p>Yes. Pond dredging and water management, fertilizer and chemical supply bids, bunker sand, washpads, and new superintendent, GM and agronomy hires are tracked every week.</p><p>They sit alongside municipal bids and major renovations, each with its public source link.</p></div></details>
+  </div>
+</div></section>
+
 <section class="final"><div class="wrap">
   <h2>Find your next golf course project this week</h2>
   <p>Start with the Weekly Feed at $5/month, get the live U.S. database and same-day alerts with Pro at $15/month, or add worldwide new course builds with All-Access at $20/month.</p>
@@ -681,7 +718,7 @@
   </div>
   <div class="fine">&copy; 2026 Greenside Signal. An independent publication. Project details are summarized from public sources; confirm deadlines with the issuing agency.</div>
 </div><!-- trade-strip:start -->
-  <nav class="foot-links foottrade" aria-label="Browse by trade" style="margin-top:10px"><span style="color:var(--gold,#C8A24B);font-weight:bold">Browse by Trade:</span><a href="irrigation-golf-projects.html">Irrigation (44)</a><a href="golf-course-renovation-bids.html">Renovations (151)</a><a href="golf-equipment-fleet-bids.html">Equipment &amp; Fleet (52)</a><a href="new-golf-superintendents.html">New Superintendents (58)</a><a href="golf-pond-agronomy-projects.html">Ponds &amp; Agronomy (90)</a></nav>
+  <nav class="foot-links foottrade" aria-label="Browse by trade" style="margin-top:10px"><span style="color:var(--gold,#C8A24B);font-weight:bold">Browse by Trade:</span><a href="irrigation-golf-projects.html">Irrigation (44)</a><a href="golf-course-renovation-bids.html">Renovations (100)</a><a href="golf-equipment-fleet-bids.html">Equipment &amp; Fleet (53)</a><a href="new-golf-superintendents.html">New Superintendents (58)</a><a href="golf-pond-agronomy-projects.html">Ponds &amp; Agronomy (90)</a></nav>
 <!-- trade-strip:end -->
 </footer>
 <script>
