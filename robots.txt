@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teenesthq-svg.github.io/greenside-signal/sitemap.xml
