@@ -236,6 +236,31 @@
   @media (max-width:900px){.stats .wrap{grid-template-columns:repeat(3,1fr)}.wf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.roi-card{grid-template-columns:1fr;padding:22px 20px}}
   @media (max-width:520px){.wf-grid{grid-template-columns:1fr}}
   @media (max-width:420px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+  /* v9 value comparison table */
+  .cmp-sec{background:#fff;padding:46px 0 44px;border-top:1px solid var(--line,#e3dfd3)}
+  .cmp-sec h2{text-align:center;margin:0 0 6px}
+  .cmp-sec .cmp-sub{text-align:center;color:var(--slate,#5d6b62);margin:0 0 22px;font-size:15.5px}
+  .cmp-wrap{max-width:1040px;margin:0 auto}
+  table.cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line,#e3dfd3);border-radius:12px;overflow:hidden;font-size:15px}
+  table.cmp th,table.cmp td{padding:13px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line,#e3dfd3)}
+  table.cmp thead th{background:#0f2d21;color:#fff;font-size:14.5px;line-height:1.35}
+  table.cmp thead th.cmp-gs{background:#1f6f4a;border-top:4px solid #c8a24a}
+  table.cmp tbody th{font-weight:bold;color:var(--forest,#143624);width:24%}
+  table.cmp td.cmp-gs{background:#EDF4F0;font-weight:600;color:#143624}
+  table.cmp td.cmp-gs:before{content:"¹3 ";color:#1f6f4a;font-weight:bold}
+  table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
+  table.cmp .cmp-price{font-size:17px}
+  .cmp-cta{text-align:center;margin:20px 0 0}
+  @media (max-width:760px){
+    table.cmp,table.cmp tbody,table.cmp tr,table.cmp th,table.cmp td{display:block;width:auto}
+    table.cmp{border:0;background:transparent;overflow:visible}
+    table.cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    table.cmp tr{background:#fff;border:1px solid var(--line,#e3dfd3);border-radius:10px;margin:0 0 12px;overflow:hidden}
+    table.cmp tbody th{width:auto;background:#0f2d21;color:#fff;padding:10px 14px}
+    table.cmp td{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:10px;padding:9px 14px;font-size:14.5px}
+    table.cmp td:before{content:attr(data-label);font-weight:bold;color:var(--slate,#5d6b62);font-size:12.5px}
+    table.cmp td.cmp-gs:before{content:attr(data-label);color:#1f6f4a}
+  }
   /* v7 trust strip + buyer FAQ */
   .buyer-sec{background:var(--cream,#f8f7f3);padding:46px 0 40px;border-top:1px solid var(--line,#e3dfd3)}
   .trust-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 0;list-style:none;margin:0 0 30px;padding:12px 14px;background:#0f2d21;border-radius:10px;color:#fff}
@@ -550,6 +575,26 @@
       </div>
     </div>
   </div>
+</div></section>
+
+<!-- v9-compare -->
+<section class="cmp-sec" id="compare" aria-labelledby="compare-title"><div class="wrap">
+  <h2 id="compare-title">Greenside Signal vs. generic bid portals</h2>
+  <p class="cmp-sub">Purpose-built for golf course vendors, at a fraction of the cost of a general construction bid service.</p>
+  <div class="cmp-wrap">
+    <table class="cmp">
+      <thead><tr><th scope="col">Feature</th><th scope="col" class="cmp-gs">Greenside Signal Pro ($15/mo)</th><th scope="col">Generic Construction Bid Portals ($300&ndash;$700/mo)</th><th scope="col">Manual Googling (5+ hrs/wk)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Golf-Course-Only Focus</th><td class="cmp-gs" data-label="Greenside Signal Pro ($15/mo)">100% golf RFPs, renovations, supers &amp; agronomy</td><td class="cmp-alt" data-label="Generic Construction Bid Portals ($300&ndash;$700/mo)">Mixed commercial/highway noise</td><td class="cmp-alt" data-label="Manual Googling (5+ hrs/wk)">Scattered across 500+ city sites</td></tr>
+        <tr><th scope="row">Superintendent, GM &amp; Ownership Triggers</th><td class="cmp-gs" data-label="Greenside Signal Pro ($15/mo)">Included weekly</td><td class="cmp-alt" data-label="Generic Construction Bid Portals ($300&ndash;$700/mo)">Not tracked</td><td class="cmp-alt" data-label="Manual Googling (5+ hrs/wk)">Rarely caught early</td></tr>
+        <tr><th scope="row">Niche Agronomy, Pond &amp; Washpad Projects</th><td class="cmp-gs" data-label="Greenside Signal Pro ($15/mo)">Included weekly</td><td class="cmp-alt" data-label="Generic Construction Bid Portals ($300&ndash;$700/mo)">Rarely listed</td><td class="cmp-alt" data-label="Manual Googling (5+ hrs/wk)">Almost never found</td></tr>
+        <tr><th scope="row">1-Click Call Prep, Trip Planner &amp; HubSpot/SF Export</th><td class="cmp-gs" data-label="Greenside Signal Pro ($15/mo)">Built in</td><td class="cmp-alt" data-label="Generic Construction Bid Portals ($300&ndash;$700/mo)">Extra CRM add-on or manual</td><td class="cmp-alt" data-label="Manual Googling (5+ hrs/wk)">None</td></tr>
+        <tr><th scope="row">Contract Lock-In</th><td class="cmp-gs" data-label="Greenside Signal Pro ($15/mo)">Month-to-month, cancel anytime</td><td class="cmp-alt" data-label="Generic Construction Bid Portals ($300&ndash;$700/mo)">12-month annual contract</td><td class="cmp-alt" data-label="Manual Googling (5+ hrs/wk)">Your own time</td></tr>
+        <tr><th scope="row">Typical Cost</th><td class="cmp-gs" data-label="Greenside Signal Pro ($15/mo)"><span class="cmp-price"><b>$15/mo</b></span> ($5 Weekly / $20 All-Access)</td><td class="cmp-alt" data-label="Generic Construction Bid Portals ($300&ndash;$700/mo)">$3,600&ndash;$8,400/yr</td><td class="cmp-alt" data-label="Manual Googling (5+ hrs/wk)">$1,000+/mo in lost rep selling time</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cmp-cta"><a href="#pricing">See plans &amp; pricing &darr;</a></p>
 </div></section>
 
 <section id="pricing" class="white"><div class="wrap">
