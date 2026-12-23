@@ -162,6 +162,42 @@
     .topbar-cta span.lbl{width:100%;text-align:center}
     .topbar-cta .btn{flex:1 1 30%;padding:8px 6px}
   }
+  /* ---- v4 homepage interactive redacted workspace preview (Dec 23, 2026) ---- */
+  .wp-sec{background:#f1efe8}
+  .wp-card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(20,54,36,.08);overflow:hidden}
+  .wp-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#143624;color:#fff;padding:12px 18px}
+  .wp-top .wp-brand{font-family:Georgia,serif;font-size:17px;font-weight:bold}
+  .wp-top .wp-brand span{color:#c8a24a;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.8px;text-transform:uppercase;margin-left:8px}
+  .wp-redacted{background:rgba(200,162,75,.18);border:1px solid rgba(200,162,75,.6);color:#f3e6bf;border-radius:12px;padding:3px 10px;font-size:12px;font-weight:bold;letter-spacing:.4px}
+  .wp-controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line);background:#fbfaf6}
+  .wp-controls label{display:block;font-size:12px;font-weight:bold;letter-spacing:.5px;text-transform:uppercase;color:#5d6b62;margin-bottom:5px}
+  .wp-controls input,.wp-controls select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid #cfd8d1;border-radius:6px;font-size:14.5px;background:#fff;color:#1f2a24}
+  .wp-status{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 18px;font-size:14px;color:#3d4a42;border-bottom:1px solid var(--line)}
+  .wp-status b{color:#143624}
+  .wp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:16px 18px}
+  .wp-lead{border:1px solid #e3e0d6;border-left:4px solid #143624;border-radius:8px;padding:13px 14px;background:#fff;display:flex;flex-direction:column;gap:7px}
+  .wp-lead.is-open{border-left-color:#c96d59}
+  .wp-lead .wp-tags{display:flex;gap:6px;flex-wrap:wrap}
+  .wp-tag{font-size:11px;font-weight:bold;letter-spacing:.5px;text-transform:uppercase;padding:2px 7px;border-radius:10px;background:#eef2ee;color:#143624}
+  .wp-tag.open{background:#FDF2EF;color:#9a341e}
+  .wp-tag.prio-hot{background:#e0483a;color:#fff}
+  .wp-tag.prio-a{background:#047857;color:#fff}
+  .wp-tag.prio-b{background:#e0e7f5;color:#1e3a6e}
+  .wp-tag.prio-c{background:#eef0f2;color:#5b6470}
+  .wp-lead h3{margin:0;font-size:16px;line-height:1.3;color:#143624}
+  .wp-lead .wp-scope{margin:0;font-size:14px;color:#1f2a24}
+  .wp-lead dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;font-size:13px}
+  .wp-lead dt{color:#6b756e}
+  .wp-lead dd{margin:0;color:#1f2a24}
+  .wp-lock{color:#8a6d1f;font-style:italic}
+  .wp-stage{display:flex;align-items:center;gap:6px;font-size:12.5px;color:#5d6b62;margin-top:auto;padding-top:4px}
+  .wp-stage select{padding:4px 6px;border:1px solid #cfd8d1;border-radius:5px;font-size:12.5px;background:#fff}
+  .wp-none{padding:26px 18px;text-align:center;color:#5d6b62}
+  .wp-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 18px;background:#fbfaf6;border-top:1px solid var(--line)}
+  .wp-foot p{margin:0;font-size:14px;color:#3d4a42;max-width:560px}
+  .wp-cta{display:flex;gap:10px;flex-wrap:wrap}
+  @media (max-width:980px){.wp-controls{grid-template-columns:1fr 1fr}.wp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:620px){.wp-controls{grid-template-columns:1fr}.wp-grid{grid-template-columns:1fr}.wp-foot .wp-cta{width:100%}.wp-foot .wp-cta .btn{width:100%;text-align:center;box-sizing:border-box}}
   /* conversion upgrade Dec 23, 2026 */
   .hero h1 em{color:var(--gold);font-style:italic}
   .roi-line{font-size:17px;color:#E6E1D3;margin:14px 0 0;padding:10px 14px;border-left:3px solid var(--gold);background:rgba(247,245,239,.06)}
@@ -461,6 +497,72 @@
   </div>
 </div></section>
 
+<section id="workspace-preview" class="wp-sec"><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow" style="color:#876618">Try It Before You Subscribe</span>
+    <h2>Test-Drive the Searchable Workspace (Redacted Preview)</h2>
+    <p>Search, filter by trade and state, and move leads through a pipeline, just like a territory rep does inside the Pro workspace. Course names, contacts and source links are redacted here; subscribers see every verified detail with its public source.</p>
+  </div>
+  <div class="wp-card" id="wp-card">
+    <div class="wp-top">
+      <div class="wp-brand">Greenside Signal <span>Pro Sales Workspace &middot; Preview</span></div>
+      <span class="wp-redacted">Redacted preview &middot; 6 example rows</span>
+    </div>
+    <div class="wp-controls" role="search" aria-label="Preview workspace filters">
+      <div>
+        <label for="wp-kw">Search</label>
+        <input type="search" id="wp-kw" placeholder="Try irrigation, cart path, superintendent..." autocomplete="off">
+      </div>
+      <div>
+        <label for="wp-trade">Trade</label>
+        <select id="wp-trade">
+          <option value="all">All trades</option>
+          <option value="irrigation">Irrigation &amp; Pumps</option>
+          <option value="builders">Builders &amp; Bunkers</option>
+          <option value="water">Pond, Lake &amp; Water</option>
+          <option value="paths">Cart Paths &amp; Paving</option>
+          <option value="staff">Superintendent &amp; Staff Changes</option>
+        </select>
+      </div>
+      <div>
+        <label for="wp-state">State</label>
+        <select id="wp-state">
+          <option value="all">All states</option>
+          <option value="FL">FL</option>
+          <option value="IL">IL</option>
+          <option value="NC">NC</option>
+          <option value="NE">NE</option>
+          <option value="PA">PA</option>
+          <option value="VT">VT</option>
+        </select>
+      </div>
+      <div>
+        <label for="wp-stage">Pipeline Stage</label>
+        <select id="wp-stage">
+          <option value="all">All stages</option>
+          <option value="New">New</option>
+          <option value="Watchlist">Watchlist</option>
+          <option value="Contacted">Contacted</option>
+          <option value="Bidding">Bidding</option>
+        </select>
+      </div>
+    </div>
+    <div class="wp-status" aria-live="polite">
+      <span id="wp-count">Showing <b>6</b> of <b>6</b> preview leads</span>
+      <span id="wp-pipe">Pipeline: New 6 &middot; Watchlist 0 &middot; Contacted 0 &middot; Bidding 0</span>
+    </div>
+    <div class="wp-grid" id="wp-grid"></div>
+    <div class="wp-none" id="wp-none" hidden>No preview leads match those filters. Clear a filter to see more.</div>
+    <div class="wp-foot">
+      <p>This preview uses anonymized example rows. The full workspace unlocks every active verified lead with budgets, deadlines, public contacts, source links, priority scores, territory reports and CRM export.</p>
+      <div class="wp-cta">
+        <a class="btn" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Unlock the Full Workspace &mdash; Pro $15/mo</a>
+        <a class="btn outline" href="sample-issue.html">Preview Sample Issue (Access Code Required) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
 <section id="pricing" class="white"><div class="wrap">
   <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
     <h2>Simple pricing</h2>
@@ -643,6 +745,65 @@
     });
   });
   update();
+})();
+</script>
+<script>
+(function(){
+  var grid=document.getElementById('wp-grid');
+  if(!grid) return;
+  /* Anonymized example rows only: no real course names, contacts or source links. */
+  var ROWS=[
+    {id:'wp1',name:'Municipal 18-Hole Course \u2014 Wake County, NC',state:'NC',trades:['irrigation'],trade:'Irrigation Replacement',budget:'$2.1M',status:'Open Bid \u00b7 11d left',open:true,prio:'HOT',contact:'Procurement Officer',extra:'Source link'},
+    {id:'wp2',name:'County Park Golf Facility \u2014 Palm Beach County, FL',state:'FL',trades:['water','builders'],trade:'Pond Dredging & Reclaimed Water',budget:'$4.8M',status:'Active Project',open:false,prio:'Tier A',contact:'County project manager',extra:'Source link'},
+    {id:'wp3',name:'Private Country Club \u2014 Montgomery County, PA',state:'PA',trades:['staff'],trade:'New Superintendent Search',budget:'Not disclosed',status:'Active Project \u00b7 Retiring after 40+ yrs',open:false,prio:'Tier B',contact:'General manager / search firm',extra:'Source link'},
+    {id:'wp4',name:'Municipal 36-Hole Complex \u2014 Lancaster County, NE',state:'NE',trades:['paths','builders'],trade:'Cart Path & Paving',budget:'$1.9M',status:'Active Project',open:false,prio:'Tier A',contact:'Parks & recreation buyer',extra:'Source link'},
+    {id:'wp5',name:'Resort Golf Destination \u2014 Bennington County, VT',state:'VT',trades:['builders'],trade:'Ownership Acquisition & Renovation',budget:'Not disclosed',status:'Active Project',open:false,prio:'Tier C',contact:'New ownership group',extra:'Source link'},
+    {id:'wp6',name:'City Golf Course \u2014 Cook County, IL',state:'IL',trades:['irrigation'],trade:'Well Pump & Irrigation Controls',budget:'Not disclosed',status:'Open Bid \u00b7 12d left',open:true,prio:'Tier B',contact:'City purchasing office',extra:'Source link'}
+  ];
+  var STAGES=['New','Watchlist','Contacted','Bidding'];
+  var stages={}; ROWS.forEach(function(r){stages[r.id]='New';});
+  var kw=document.getElementById('wp-kw'), trade=document.getElementById('wp-trade'), state=document.getElementById('wp-state'), stageF=document.getElementById('wp-stage');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function prioCls(p){return p==='HOT'?'prio-hot':(p==='Tier A'?'prio-a':(p==='Tier B'?'prio-b':'prio-c'));}
+  function cardHtml(r){
+    var opts=STAGES.map(function(s){return '<option value="'+s+'"'+(stages[r.id]===s?' selected':'')+'>'+s+'</option>';}).join('');
+    return '<article class="wp-lead'+(r.open?' is-open':'')+'" data-id="'+r.id+'">'+
+      '<div class="wp-tags"><span class="wp-tag '+prioCls(r.prio)+'">'+esc(r.prio)+'</span><span class="wp-tag'+(r.open?' open':'')+'">'+esc(r.status)+'</span></div>'+
+      '<h3>'+esc(r.name)+'</h3>'+
+      '<p class="wp-scope">'+esc(r.trade)+'</p>'+
+      '<dl><dt>Budget</dt><dd>'+esc(r.budget)+'</dd>'+
+      '<dt>Contact</dt><dd>'+esc(r.contact)+' <span class="wp-lock">[Unlocked in Pro]</span></dd>'+
+      '<dt>Source</dt><dd><span class="wp-lock">Public '+esc(r.extra)+' [Unlocked in Pro]</span></dd></dl>'+
+      '<div class="wp-stage"><label for="wp-st-'+r.id+'">My stage</label><select id="wp-st-'+r.id+'" class="wp-stage-sel" data-id="'+r.id+'">'+opts+'</select></div>'+
+    '</article>';
+  }
+  function render(){
+    var q=kw.value.trim().toLowerCase(), terms=q?q.split(/\s+/):[];
+    var list=ROWS.filter(function(r){
+      if(trade.value!=='all'&&r.trades.indexOf(trade.value)<0) return false;
+      if(state.value!=='all'&&r.state!==state.value) return false;
+      if(stageF.value!=='all'&&stages[r.id]!==stageF.value) return false;
+      if(terms.length){
+        var hay=[r.name,r.state,r.trade,r.budget,r.status,r.prio,stages[r.id]].join(' ').toLowerCase();
+        for(var i=0;i<terms.length;i++) if(hay.indexOf(terms[i])<0) return false;
+      }
+      return true;
+    });
+    grid.innerHTML=list.map(cardHtml).join('');
+    document.getElementById('wp-none').hidden=list.length!==0;
+    document.getElementById('wp-count').innerHTML='Showing <b>'+list.length+'</b> of <b>'+ROWS.length+'</b> preview leads';
+    var c={New:0,Watchlist:0,Contacted:0,Bidding:0};
+    ROWS.forEach(function(r){c[stages[r.id]]++;});
+    document.getElementById('wp-pipe').innerHTML='Pipeline: '+STAGES.map(function(s){return s+' '+c[s];}).join(' &middot; ');
+  }
+  kw.addEventListener('input',render);
+  [trade,state,stageF].forEach(function(el){el.addEventListener('change',render);});
+  grid.addEventListener('change',function(ev){
+    var sel=ev.target.closest('.wp-stage-sel'); if(!sel) return;
+    stages[sel.getAttribute('data-id')]=sel.value;
+    render();
+  });
+  render();
 })();
 </script>
 </body>
