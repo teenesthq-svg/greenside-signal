@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Greenside Signal Sample Issue | National Edition, updated December 22, 2026</title>
+<title>Greenside Signal Sample Issue | Filterable national sample, updated December 23, 2026</title>
 <meta name="description" content="A free sample of Greenside Signal: real U.S. golf course bids, renovations, superintendent and GM changes, new course builds, and worldwide new course builds, each linked to its public source.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -112,6 +112,31 @@
     .topbar-cta span.lbl{width:100%;text-align:center}
     .topbar-cta .btn{flex:1 1 30%;padding:8px 6px}
   }
+  /* interactive sample issue, Dec 23, 2026 */
+  .filters{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 22px;position:sticky;top:69px;z-index:5;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .filters .fgroup{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+  .filters .flabel{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--slate);font-weight:bold;min-width:74px}
+  .fpill{font:inherit;font-size:14px;padding:6px 12px;border-radius:18px;border:1px solid var(--green);background:#fff;color:var(--green);cursor:pointer}
+  .fpill:hover{background:var(--sand)}
+  .fpill[aria-pressed="true"]{background:var(--green);color:var(--sand)}
+  .fpill:focus-visible,#kw:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .searchrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  #kw{font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;flex:1 1 240px;min-width:0}
+  .matchcount{font-weight:bold;color:var(--green);font-size:15px}
+  .clearbtn{font:inherit;font-size:14px;background:none;border:none;color:var(--green);text-decoration:underline;cursor:pointer;padding:4px}
+  .lead[hidden]{display:none}
+  .noresults{background:#fff;border:1px dashed var(--line);border-radius:8px;padding:22px;text-align:center;color:var(--slate)}
+  .checkout-strip{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;margin:26px 0 0;padding:18px;background:var(--pine);border-radius:8px;color:var(--sand)}
+  .checkout-strip .btn.alt{color:var(--sand)}
+  .checkout-strip p{margin:0;width:100%;text-align:center;font-size:15px;color:#E6E1D3}
+  .checkout-strip p a{color:var(--gold)}
+  @media (max-width:760px){
+    .filters{position:static;padding:12px}
+    .filters .fgroup{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+    .filters .flabel{min-width:auto;flex:0 0 auto}
+    .fpill{flex:0 0 auto;white-space:nowrap}
+    .checkout-strip .btn{flex:1 1 30%}
+  }
 </style>
 </head>
 <body>
@@ -125,122 +150,245 @@
   <nav aria-label="Main"><a class="keep" href="sample-issue.html">Sample issue</a><a href="index.html#leads">Sample leads</a><a href="index.html#pricing">Pricing</a><a href="index.html#faq">FAQ</a><a class="navbtn" href="index.html#pricing">Subscribe</a></nav>
 </div></header>
 <div class="page-head"><div class="wrap">
-  <span class="eyebrow">Free sample &middot; National Edition &middot; Updated December 22, 2026</span>
+  <span class="eyebrow">Free sample &middot; Interactive &middot; Updated December 23, 2026</span>
   <h1>Greenside Signal Sample Issue</h1>
-  <p>29 real leads from our database of 153 verified leads: featured open bids and major renovation projects, open bids from Florida, Massachusetts, New Jersey and Colorado, renovation and irrigation projects, superintendent and GM changes and retirements, new U.S. course builds, and a preview of worldwide new course builds. Every lead links to the public source it came from. Budgets, deadlines and contacts appear only when the source states them; otherwise the field says "not stated".</p>
-    <div class="cta-row sub-cta">
-      <a class="btn" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Weekly Feed &mdash; $5/mo</a>
-      <a class="btn alt" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Pro &mdash; $15/mo</a>
-      <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
-    </div>
-    <p class="sub-note">Secure checkout through Stripe &middot; Month to month, <a href="cancellation.html">cancel anytime</a> &middot; <a href="#subscribe">Compare plans</a></p>
-  <div class="toc"><a href="#featured">Featured</a> <a href="#s1">Open bids &amp; RFPs</a> <a href="#s2">Renovations &amp; course projects</a> <a href="#s3">Superintendent &amp; GM changes and retirements</a> <a href="#s4">New course builds &middot; U.S.</a> <a href="#s5">Worldwide new course builds</a> <a href="#subscribe">Subscribe</a></div>
+  <p>47 real, active leads from our database of 140 verified leads (30 open bids right now), including 21 open bids. Filter by your trade and region, or search by keyword, to see the leads that matter to you. Every lead links to the public source it came from. Budgets, deadlines and contacts appear only when the source states them; otherwise the field says "not stated". Closed and expired bids are left out.</p>
+  <div class="checkout-strip">
+    <span>Get every new lead each week:</span>
+    <a class="btn" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Weekly Feed &mdash; $5/mo</a>
+    <a class="btn alt" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Pro &mdash; $15/mo</a>
+    <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
+    <p>Secure checkout through Stripe &middot; <a href="cancellation.html">Cancel anytime</a> &middot; Want a free 3-lead preview for your trade? Email <a href="mailto:greensidesignal@gmail.com?subject=Free%203-lead%20preview%20for%20my%20trade">greensidesignal@gmail.com</a></p>
+  </div>
 </div></div>
 
 <main>
-<section id="featured"><div class="wrap">
-  <div class="sec-head"><h2>Featured: open bids and major projects</h2><p>The strongest current opportunities in our database: two open irrigation bids due in January 2027 and three major renovation projects. Every lead links to its public source.</p></div>
-  <div class="grid g2">
-<article class="lead featured">
-  <div class="top"><span class="tag">Lead 1 &middot; Irrigation, tees &amp;amp; pump station bid</span><span class="pill open">Open bid</span></div>
-  <h3>Forge Pond Golf Course (Ocean County Parks)</h3>
-  <div class="loc">Brick Township, NJ &middot; Northeast &middot; Irrigation/tees</div>
-  <p class="sum">Ocean County bid OCPKS12627: new golf course irrigation system and pumping station, rebuild tees, plus bunker, drainage, earthwork and paving work; bidder must be a professional golf course builder; Project Labor Agreement applies.</p>
-  <dl>
-    <dt>Budget</dt><dd class="ns">not stated</dd>
-    <dt>Deadline</dt><dd>Jan 26, 2027, 11:00 AM EST</dd>
-    <dt>Contact</dt><dd>Point of contact: Evan Johnson, ejohnson@oceancountynj.gov, (732) 929-2101</dd>
-    <dt>Source date</dt><dd>Dec 16, 2026</dd>
-  </dl>
-  <a class="src-link" href="https://govtribe.com/opportunity/state-local-contract-opportunity/forge-pond-golf-course-new-irrigation-and-rebuild-tees-ocpks12627" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
-<article class="lead featured">
-  <div class="top"><span class="tag">Lead 2 &middot; Irrigation bid</span><span class="pill open">Open bid</span></div>
-  <h3>Fort Walton Beach Golf Course (range tee)</h3>
-  <div class="loc">Fort Walton Beach, FL &middot; Southeast &middot; Irrigation</div>
-  <p class="sum">ITB 27-001: renovate irrigation at the golf course range tee, incl. earthwork/shaping, laser leveling, drainage and tee sod.</p>
-  <dl>
-    <dt>Budget</dt><dd class="ns">not stated</dd>
-    <dt>Deadline</dt><dd>Jan 7, 2027, 2:00 PM CST</dd>
-    <dt>Contact</dt><dd>Diana Reimer, (850) 833-9925, dreimer@fwb.org; Jeffrey A. Hyde, Purchasing Manager</dd>
-    <dt>Source date</dt><dd>Nov 24, 2026</dd>
-  </dl>
-  <a class="src-link" href="https://www.dms.myflorida.com/content/download/610802/14219849/Advertisement;%20Final;%202026%2012-03.pdf" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
-<article class="lead featured">
-  <div class="top"><span class="tag">Lead 3 &middot; $13M renovation &amp;amp; irrigation</span><span class="pill">Active project</span></div>
-  <h3>Quail Creek Country Club — Quail Course</h3>
-  <div class="loc">Naples, FL &middot; Southeast &middot; Renovation/irrigation</div>
-  <p class="sum">Preparing for a $13M Quail Course renovation designed by Ron Forse beginning April 1, 2027 (redesigned greens, tees, bunkers, new Toro irrigation system, water/land features) while hiring a Golf Course Superintendent.</p>
-  <dl>
-    <dt>Budget</dt><dd>$13,000,000</dd>
-    <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd>Ryan McNally, Bloom Golf Partners, (717) 304-1945</dd>
-    <dt>Source date</dt><dd>2026-12-04</dd>
-  </dl>
-  <a class="src-link" href="https://turfnet.com/directory/jobs/golf-course-superintendent-97/" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
-<article class="lead featured">
-  <div class="top"><span class="tag">Lead 4 &middot; Irrigation &amp;amp; renovation planning</span><span class="pill">Active project</span></div>
-  <h3>Park City Golf Club (municipal)</h3>
-  <div class="loc">Park City, UT &middot; Mountain/Plains &middot; Irrigation/renovation (planning)</div>
-  <p class="sum">City Council directed staff to keep studying renovation and financing options; irrigation system last updated in the 1990s. Estimates: irrigation only about $5.4M; with greens, tees and drainage about $15M; with nationally known architect about $16.5M.</p>
-  <dl>
-    <dt>Budget</dt><dd>Estimated about $5.4M (irrigation only) to about $16.5M (full renovation)</dd>
-    <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Dec 14, 2026</dd>
-  </dl>
-  <a class="src-link" href="https://www.parkrecord.com/2026/12/14/park-city-considers-renovation-options-for-golf-course/" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
-<article class="lead featured">
-  <div class="top"><span class="tag">Lead 5 &middot; 2027 bunker &amp;amp; greens renovation</span><span class="pill">Active project</span></div>
-  <h3>Grants Pass Golf Club</h3>
-  <div class="loc">Grants Pass, OR &middot; West Coast &middot; Bunkers/greens/clubhouse</div>
-  <p class="sum">Club plans 2027 project to renovate every sand bunker on its 18-hole course (redesigned bunkers, new liners and sand), reconstruct three green complexes and improve clubhouse facilities; bunker work financed by a shareholder contribution.</p>
-  <dl>
-    <dt>Budget</dt><dd class="ns">not stated</dd>
-    <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Dec 6, 2026</dd>
-  </dl>
-  <a class="src-link" href="https://dailywise.com/city/medford-or/grants-pass-golf-club-looks-ahead-to-2027-with-major-course-renovations-and-growing-public-play/" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
+<section id="sample"><div class="wrap">
+  <div class="filters" role="search" aria-label="Filter sample leads">
+    <div class="fgroup" role="group" aria-label="Category"><span class="flabel">Category</span><button type="button" class="fpill" data-filter="cat" data-value="all" aria-pressed="true">All</button><button type="button" class="fpill" data-filter="cat" data-value="irrigation" aria-pressed="false">Irrigation &amp; Drainage</button><button type="button" class="fpill" data-filter="cat" data-value="builders" aria-pressed="false">Builders / Bunkers / Greens</button><button type="button" class="fpill" data-filter="cat" data-value="equipment" aria-pressed="false">Equipment &amp; Turf Supply</button><button type="button" class="fpill" data-filter="cat" data-value="architects" aria-pressed="false">Architects &amp; Clubhouse</button><button type="button" class="fpill" data-filter="cat" data-value="staff" aria-pressed="false">Superintendent / GM Changes</button><button type="button" class="fpill" data-filter="cat" data-value="intl" aria-pressed="false">International New Builds</button></div>
+    <div class="fgroup" role="group" aria-label="Region"><span class="flabel">Region</span><button type="button" class="fpill" data-filter="region" data-value="all" aria-pressed="true">All</button><button type="button" class="fpill" data-filter="region" data-value="southeast" aria-pressed="false">Southeast</button><button type="button" class="fpill" data-filter="region" data-value="northeast" aria-pressed="false">Northeast</button><button type="button" class="fpill" data-filter="region" data-value="midwest" aria-pressed="false">Midwest</button><button type="button" class="fpill" data-filter="region" data-value="west-coast" aria-pressed="false">West Coast</button><button type="button" class="fpill" data-filter="region" data-value="mountain-plains" aria-pressed="false">Mountain/Plains</button><button type="button" class="fpill" data-filter="region" data-value="international" aria-pressed="false">International</button></div>
+    <div class="searchrow">
+      <label for="kw" class="flabel">Search</label>
+      <input id="kw" type="search" placeholder="Keyword, e.g. irrigation, bunker, Florida, superintendent" autocomplete="off">
+      <span class="matchcount" id="matchcount" aria-live="polite">Showing 47 of 47 leads</span>
+      <button type="button" class="clearbtn" id="clearfilters">Clear filters</button>
+    </div>
   </div>
-</div></section>
-<section class="alt" id="s1"><div class="wrap">
-  <div class="sec-head"><h2>Open bids &amp; RFPs</h2><p>More municipal and club solicitations that are open now, listed with the featured bids above. Deadlines can change by addendum; confirm with the issuing agency.</p></div>
-  <div class="grid g2">
-<article class="lead">
-  <div class="top"><span class="tag">Lead 6 &middot; Irrigation &amp; pump system bid</span><span class="pill open">Open bid</span></div>
+  <div class="grid g2" id="leadgrid">
+<article class="lead" data-cats="builders equipment" data-region="midwest" data-search="belmont golf club downers grove il midwest other downers grove park district sealed bids: belmont golf club practice facility improvements (driving range targets, expanded putting green and short game area per nov 25 patch report). ">
+  <div class="top"><span class="tag">Other</span><span class="pill open">Open bid</span></div>
+  <h3>Belmont Golf Club</h3>
+  <div class="loc">Downers Grove, IL &middot; Midwest</div>
+  <p class="sum">Downers Grove Park District sealed bids: Belmont Golf Club Practice Facility Improvements (driving range targets, expanded putting green and short game area per Nov 25 Patch report).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Dec 29, 2026, 2:00 p.m.</dd>
+    <dt>Contact</dt><dd>Digital copies: (630) 960-5451 or <a href="mailto:paulfyle@dgparks.org">paulfyle@dgparks.org</a></dd>
+    <dt>Source date</dt><dd>Dec 3, 2026 (documents available)</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://www.dgparks.org/bids-proposals" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment" data-region="northeast" data-search="green hill municipal golf course worcester ma northeast other bid 8886-w7: labor, materials and equipment to install a driving range tee line system. ">
+  <div class="top"><span class="tag">Other</span><span class="pill open">Open bid</span></div>
+  <h3>Green Hill Municipal Golf Course</h3>
+  <div class="loc">Worcester, MA &middot; Northeast</div>
+  <p class="sum">Bid 8886-W7: labor, materials and equipment to install a driving range tee line system.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Dec 29, 2026, 04:00 PM</dd>
+    <dt>Contact</dt><dd>Christopher Gagliastro, Purchasing Director, <a href="mailto:gagliastroc@worcesterma.gov">gagliastroc@worcesterma.gov</a>, 508-799-1224</dd>
+    <dt>Source date</dt><dd>Dec 11, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://www.worcesterma.gov/finance/purchasing-bids/bids/8886-w7" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment architects" data-region="mountain-plains" data-search="bayou golf course (city of texas city) texas city tx mountain/plains renovation/irrigation rfp id# 2027-004 design-build services for bayou golf course improvements: replace several damaged fairways, replace a drainage culvert, improve drainage as needed, and replace irrigation in all disturbed areas. ">
+  <div class="top"><span class="tag">Renovation/irrigation</span><span class="pill open">Open bid</span></div>
+  <h3>Bayou Golf Course (City of Texas City)</h3>
+  <div class="loc">Texas City, TX &middot; Mountain/Plains</div>
+  <p class="sum">RFP ID# 2027-004 design-build services for Bayou Golf Course Improvements: replace several damaged fairways, replace a drainage culvert, improve drainage as needed, and replace irrigation in all disturbed areas.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Dec 30, 2026, 11:00 a.m. local time</dd>
+    <dt>Contact</dt><dd>RFP documents: Mike McClung, <a href="mailto:mike.mcclung@tetratech.com">mike.mcclung@tetratech.com</a> (as printed in notice)</dd>
+    <dt>Source date</dt><dd class="ns">not stated</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://www.galvnews.com/classifieds/announcements/bids_proposals/rfp/pdfdisplayad_6f1cdc87-07e5-5f09-88ec-788ac3ac7876.html" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment" data-region="west-coast" data-search="chula vista municipal golf course chula vista ca west coast rfp/bid golf course consultant rfp: independent assessment of course operations, management model, facilities and property use, with recommendation on operating model. ">
+  <div class="top"><span class="tag">RFP/bid</span><span class="pill open">Open bid</span></div>
+  <h3>Chula Vista Municipal Golf Course</h3>
+  <div class="loc">Chula Vista, CA &middot; West Coast</div>
+  <p class="sum">Golf Course Consultant RFP: independent assessment of course operations, management model, facilities and property use, with recommendation on operating model.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 4, 2027</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Nov 20, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://starbridge.ai/rfp/golf-course-consultant-rfp-0" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="architects" data-region="southeast" data-search="miami beach golf course &amp; clubhouse miami beach fl southeast rfp/bid rfq 2027-005-wg: architectural design services for the miami beach golf course and clubhouse renovation; responses via bidnet direct. ">
+  <div class="top"><span class="tag">RFP/bid</span><span class="pill open">Open bid</span></div>
+  <h3>Miami Beach Golf Course &amp; Clubhouse</h3>
+  <div class="loc">Miami Beach, FL &middot; Southeast</div>
+  <p class="sum">RFQ 2027-005-WG: architectural design services for the Miami Beach Golf Course and Clubhouse Renovation; responses via BidNet Direct.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 4, 2027, 3:00 PM ET</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd class="ns">not stated</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://events.miamibeachfl.gov/event/proposal-due-date-rfq-2027-005-wg-architectural-design-services-for-the-miami-beach-golf-course-renovation/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment" data-region="midwest" data-search="l.a. nickell golf course / lake of the woods golf course columbia mo midwest irrigation city bid for construction of irrigation improvements at both municipal courses; council public hearing on the project set for dec 21, 2026. (bid due date per govdirections listing; city notice page now returns http 500.) $255,000 estimated cost (city hearing notice)">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill open">Open bid</span></div>
+  <h3>L.A. Nickell Golf Course / Lake of the Woods Golf Course</h3>
+  <div class="loc">Columbia, MO &middot; Midwest</div>
+  <p class="sum">City bid for construction of irrigation improvements at both municipal courses; council public hearing on the project set for Dec 21, 2026. (Bid due date per GovDirections listing; city notice page now returns HTTP 500.)</p>
+  <dl>
+    <dt>Budget</dt><dd>$255,000 estimated cost (city hearing notice)</dd>
+    <dt>Deadline</dt><dd>Jan 4, 2027</dd>
+    <dt>Contact</dt><dd>Sheela Amin, City Clerk (named on hearing notice)</dd>
+    <dt>Source date</dt><dd>Dec 5, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://govdirections.com/rfp/columbia-missouri-irrigation-improvements-construction-at-two-golf-courses-1067953647" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="architects" data-region="southeast" data-search="david middleton golf center (seminole legacy golf club, florida state university)  fl southeast clubhouse/golf center (construction management rfq) fsu rfq 6874-j: statements of qualifications from general contractors for construction management at risk (cmr) services for the david middleton golf center at seminole legacy golf club; qualifications via fsu public procurement portal. ">
+  <div class="top"><span class="tag">Clubhouse/golf center (construction management RFQ)</span><span class="pill open">Open bid</span></div>
+  <h3>David Middleton Golf Center (Seminole Legacy Golf Club, Florida State University)</h3>
+  <div class="loc">, FL &middot; Southeast</div>
+  <p class="sum">FSU RFQ 6874-J: statements of qualifications from general contractors for Construction Management at Risk (CMR) services for the David Middleton Golf Center at Seminole Legacy Golf Club; qualifications via FSU Public Procurement Portal.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 4, 2027, 3:00 PM EST</dd>
+    <dt>Contact</dt><dd>Primary procurement contact: Mitchell Jermyn (named on listing)</dd>
+    <dt>Source date</dt><dd>Dec 4, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://www.cleat.ai/government/contracts/construction-management-services-for-middleton-golf-center-c5gu" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment" data-region="southeast" data-search="lake of the woods golf club (18-hole) locust grove va southeast rfp/bid lake of the woods association rfp: 3-year golf course maintenance contract (two 1-year options), start apr 30, 2027; mandatory site inspection. ">
+  <div class="top"><span class="tag">RFP/bid</span><span class="pill open">Open bid</span></div>
+  <h3>Lake of the Woods Golf Club (18-hole)</h3>
+  <div class="loc">Locust Grove, VA &middot; Southeast</div>
+  <p class="sum">Lake of the Woods Association RFP: 3-year golf course maintenance contract (two 1-year options), start Apr 30, 2027; mandatory site inspection.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 6, 2027, 2:00 p.m.</dd>
+    <dt>Contact</dt><dd>Carolyn Brodeur, Director of Operations, <a href="mailto:CBrodeur@Lowa.org">CBrodeur@Lowa.org</a> (page shows a spam-protected address), 540-972-2214</dd>
+    <dt>Source date</dt><dd>Nov 2, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://www.lowa.org/Administration/LOWA_Requests_for_Proposals/November_2026/Request_for_Proposals%C2%A0Golf_Maintenance_Contract" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment" data-region="southeast" data-search="colony west golf club - champs course tamarac fl southeast irrigation itb 26-41rb (rebid): new irrigation system, new pump system (230hp/2200gpm) and enclosure, wet well, canal intake liner replacement, electrical service. ">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill open">Open bid</span></div>
   <h3>Colony West Golf Club - Champs Course</h3>
-  <div class="loc">Tamarac, FL &middot; Southeast &middot; Irrigation</div>
+  <div class="loc">Tamarac, FL &middot; Southeast</div>
   <p class="sum">ITB 26-41RB (rebid): new irrigation system, new pump system (230HP/2200GPM) and enclosure, wet well, canal intake liner replacement, electrical service.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
     <dt>Deadline</dt><dd>Jan 6, 2027, 3:00 PM ET</dd>
     <dt>Contact</dt><dd class="ns">not stated</dd>
-    
+    <dt>Source date</dt><dd class="ns">not stated</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
   <a class="src-link" href="https://tamarac.bidsandtenders.net/Module/Tenders/en/Tender/Detail/1d96cb20-05f9-4634-a0ee-ab77f2b0ecbd" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 7 &middot; Irrigation &amp; pump station bid</span><span class="pill open">Open bid</span></div>
+<article class="lead" data-cats="irrigation builders equipment" data-region="southeast" data-search="fort walton beach golf course (range tee) fort walton beach fl southeast irrigation itb 27-001: renovate irrigation at the golf course range tee, incl. earthwork/shaping, laser leveling, drainage and tee sod. ">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill open">Open bid</span></div>
+  <h3>Fort Walton Beach Golf Course (range tee)</h3>
+  <div class="loc">Fort Walton Beach, FL &middot; Southeast</div>
+  <p class="sum">ITB 27-001: renovate irrigation at the golf course range tee, incl. earthwork/shaping, laser leveling, drainage and tee sod.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 7, 2027, 2:00 PM CST</dd>
+    <dt>Contact</dt><dd>Diana Reimer, (850) 833-9925, <a href="mailto:dreimer@fwb.org">dreimer@fwb.org</a>; Jeffrey A. Hyde, Purchasing Manager</dd>
+    <dt>Source date</dt><dd>Nov 24, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://www.dms.myflorida.com/content/download/610802/14219849/Advertisement;%20Final;%202026%2012-03.pdf" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment" data-region="west-coast" data-search="ala wai golf course honolulu hi west coast irrigation rfb-ddc-2077010: irrigation system replacement, idiq contract. ">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill open">Open bid</span></div>
+  <h3>Ala Wai Golf Course</h3>
+  <div class="loc">Honolulu, HI &middot; West Coast</div>
+  <p class="sum">RFB-DDC-2077010: irrigation system replacement, IDIQ contract.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 8, 2027, 2:00 PM HST</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 2, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://rfpunited.com/rfp/irrigation-system-replacement-at-ala-wai-golf-course-JRY1wnxnBu" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="architects" data-region="northeast" data-search="north kingstown golf course clubhouse north kingstown ri northeast clubhouse clubhouse renovation: exterior envelope (dormer/cupola louvers, siding, trim, flashing, shingles) plus hvac duct reinsulation and insulation upgrades. ">
+  <div class="top"><span class="tag">Clubhouse</span><span class="pill open">Open bid</span></div>
+  <h3>North Kingstown golf course clubhouse</h3>
+  <div class="loc">North Kingstown, RI &middot; Northeast</div>
+  <p class="sum">Clubhouse renovation: exterior envelope (dormer/cupola louvers, siding, trim, flashing, shingles) plus HVAC duct reinsulation and insulation upgrades.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 8, 2027, 10:00 AM EST</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd class="ns">not stated</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://rfpunited.com/rfp/north-kingstown-golf-course-clubhouse-exterior-and-hvac-renovations-vENCKmA0sG" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment" data-region="northeast" data-search="widow&#x27;s walk golf course scituate ma northeast irrigation town of scituate ifb bd-27-1492: installation of a new irrigation system and pump station. ">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill open">Open bid</span></div>
   <h3>Widow&#x27;s Walk Golf Course</h3>
-  <div class="loc">Scituate, MA &middot; Northeast &middot; Irrigation</div>
+  <div class="loc">Scituate, MA &middot; Northeast</div>
   <p class="sum">Town of Scituate IFB BD-27-1492: installation of a new irrigation system and pump station.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
     <dt>Deadline</dt><dd>Jan 14, 2027, 11:00 AM (bid opening)</dd>
-    <dt>Contact</dt><dd>Nancy Holt, 600 Chief Justice Cushing Highway, Scituate MA 02066, nholt@scituatema.gov, (781) 545-8710</dd>
+    <dt>Contact</dt><dd>Nancy Holt, 600 Chief Justice Cushing Highway, Scituate MA 02066, <a href="mailto:nholt@scituatema.gov">nholt@scituatema.gov</a>, (781) 545-8710</dd>
     <dt>Source date</dt><dd>Dec 3, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
   <a class="src-link" href="https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1492-FA135-FA135-135903&amp;external=true" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 8 &middot; Bunker renovation bid</span><span class="pill open">Open bid</span></div>
+<article class="lead" data-cats="builders equipment" data-region="northeast" data-search="bass river golf course &amp; bayberry hills golf course (town of yarmouth) yarmouth ma northeast rfp/bid town of yarmouth rfp (bd-27-1355-prc-yprc-136119) for a cloud-based golf point of sale (pos) system serving municipal bass river and bayberry hills golf courses. ">
+  <div class="top"><span class="tag">RFP/bid</span><span class="pill open">Open bid</span></div>
+  <h3>Bass River Golf Course &amp; Bayberry Hills Golf Course (Town of Yarmouth)</h3>
+  <div class="loc">Yarmouth, MA &middot; Northeast</div>
+  <p class="sum">Town of Yarmouth RFP (BD-27-1355-PRC-YPRC-136119) for a cloud-based Golf Point of Sale (POS) system serving municipal Bass River and Bayberry Hills golf courses.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 12, 2027, 3:00 PM EST</dd>
+    <dt>Contact</dt><dd>Svetlana Salemme, <a href="mailto:ssalemme@yarmouth.ma.us">ssalemme@yarmouth.ma.us</a>, (508) 398-2231</dd>
+    <dt>Source date</dt><dd>2026-12-14</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://govtribe.com/opportunity/state-local-contract-opportunity/golf-point-of-sale-pos-system-bd271355prcyprc136119" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders" data-region="southeast" data-search="university of georgia golf course (hole #13 bridge)  ga southeast course infrastructure (bridge) uga itb 51800-erfq-002241-2027 (design-bid-build): competitive bids from contractors for improvements to the university golf course hole #13 bridge. ">
+  <div class="top"><span class="tag">Course infrastructure (bridge)</span><span class="pill open">Open bid</span></div>
+  <h3>University of Georgia Golf Course (hole #13 bridge)</h3>
+  <div class="loc">, GA &middot; Southeast</div>
+  <p class="sum">UGA ITB 51800-eRFQ-002241-2027 (design-bid-build): competitive bids from contractors for improvements to the University Golf Course hole #13 bridge.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 15, 2027</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 14, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens</div>
+  <a class="src-link" href="https://starbridge.ai/rfp/itb-dbb-uga-golf-course-hole-13-bridge-improvements-0" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment" data-region="southeast" data-search="ocala golf club (ocala municipal golf course) ocala fl southeast bunkers/greens itb rec/270115: bunker renovations (demolition, reshaping to original 2008 designs, drainage, liners, sodding surrounds per bidnet summary). ">
+  <div class="top"><span class="tag">Bunkers/greens</span><span class="pill open">Open bid</span></div>
   <h3>Ocala Golf Club (Ocala Municipal Golf Course)</h3>
-  <div class="loc">Ocala, FL &middot; Southeast &middot; Bunkers/greens</div>
+  <div class="loc">Ocala, FL &middot; Southeast</div>
   <p class="sum">ITB REC/270115: bunker renovations (demolition, reshaping to original 2008 designs, drainage, liners, sodding surrounds per BidNet summary).</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -248,12 +396,27 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Dec 9, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
   <a class="src-link" href="https://www.bidnetdirect.com/florida/solicitations/open-bids/statewide/Ocala-Golf-Club-Bunker-Renovations/444261388808" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 9 &middot; Bunkers, greens &amp;amp; tees bid</span><span class="pill open">Open bid</span></div>
+<article class="lead" data-cats="architects" data-region="southeast" data-search="william &amp; mary — kaplan golf suite renovations williamsburg va southeast clubhouse sealed ifb (deb project code 204-b6204-004) for 5,860-sq-ft renovation of kaplan arena locker level for william &amp; mary men&#x27;s and women&#x27;s golf teams; rfi due jan 4, 2027; construction start feb 19, 2027. $500,000">
+  <div class="top"><span class="tag">Clubhouse</span><span class="pill open">Open bid</span></div>
+  <h3>William &amp; Mary — Kaplan Golf Suite Renovations</h3>
+  <div class="loc">Williamsburg, VA &middot; Southeast</div>
+  <p class="sum">Sealed IFB (DEB Project Code 204-B6204-004) for 5,860-sq-ft renovation of Kaplan Arena locker level for William &amp; Mary Men&#x27;s and Women&#x27;s Golf teams; RFI due Jan 4, 2027; construction start Feb 19, 2027.</p>
+  <dl>
+    <dt>Budget</dt><dd>$500,000</dd>
+    <dt>Deadline</dt><dd>Jan 19, 2027</dd>
+    <dt>Contact</dt><dd>William &amp; Mary Procurement Portal (bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=WilliamMary)</dd>
+    <dt>Source date</dt><dd>2026-12-17</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://projects.constructconnect.com/details/7812245-kaplan-golf-suite-renovations&amp;find_loc=virginia-23185" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment" data-region="northeast" data-search="ocean county golf course at atlantis  nj northeast bunkers/greens/tees ocean county sealed bids (ocpks12027) for the atlantis golf course rebuild tees project; electronic submission via county procurement portal; non-mandatory pre-bid meeting dec 22, 2026 at the course. ">
+  <div class="top"><span class="tag">Bunkers/greens/tees</span><span class="pill open">Open bid</span></div>
   <h3>Ocean County Golf Course at Atlantis</h3>
-  <div class="loc">NJ &middot; Northeast &middot; Bunkers/greens/tees</div>
+  <div class="loc">, NJ &middot; Northeast</div>
   <p class="sum">Ocean County sealed bids (OCPKS12027) for the Atlantis Golf Course Rebuild Tees project; electronic submission via county procurement portal; non-mandatory pre-bid meeting Dec 22, 2026 at the course.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -261,56 +424,83 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Dec 16, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
   <a class="src-link" href="https://starbridge.ai/rfp/atlantis-golf-course-rebuild-tees-rfp" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 10 &middot; New clubhouse design RFQ</span><span class="pill open">Open bid</span></div>
+<article class="lead" data-cats="irrigation builders equipment" data-region="midwest" data-search="huron meadows metropark golf course  mi midwest irrigation bid for irrigation updates at huron meadows metropark golf course (michigan; listed via bidnet). ">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill open">Open bid</span></div>
+  <h3>Huron Meadows Metropark Golf Course</h3>
+  <div class="loc">, MI &middot; Midwest</div>
+  <p class="sum">Bid for irrigation updates at Huron Meadows Metropark Golf Course (Michigan; listed via BidNet).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 21, 2027</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 16, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://rfpdelivery.com/home/bid/1068004180/Golf+Course+Irrigation+Updates" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment" data-region="northeast" data-search="forge pond golf course (ocean county parks) brick township nj northeast irrigation/tees ocean county bid ocpks12627: new golf course irrigation system and pumping station, rebuild tees, plus bunker, drainage, earthwork and paving work; bidder must be a professional golf course builder; project labor agreement applies. ">
+  <div class="top"><span class="tag">Irrigation/tees</span><span class="pill open">Open bid</span></div>
+  <h3>Forge Pond Golf Course (Ocean County Parks)</h3>
+  <div class="loc">Brick Township, NJ &middot; Northeast</div>
+  <p class="sum">Ocean County bid OCPKS12627: new golf course irrigation system and pumping station, rebuild tees, plus bunker, drainage, earthwork and paving work; bidder must be a professional golf course builder; Project Labor Agreement applies.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 26, 2027, 11:00 AM EST</dd>
+    <dt>Contact</dt><dd>Point of contact: Evan Johnson, <a href="mailto:ejohnson@oceancountynj.gov">ejohnson@oceancountynj.gov</a>, (732) 929-2101</dd>
+    <dt>Source date</dt><dd>Dec 16, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://govtribe.com/opportunity/state-local-contract-opportunity/forge-pond-golf-course-new-irrigation-and-rebuild-tees-ocpks12627" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="architects" data-region="mountain-plains" data-search="kennedy golf course denver co mountain/plains clubhouse rfq 202686851: architectural &amp; engineering design services for a new clubhouse with restaurant and pro shop, plus sitework. ">
+  <div class="top"><span class="tag">Clubhouse</span><span class="pill open">Open bid</span></div>
   <h3>Kennedy Golf Course</h3>
-  <div class="loc">Denver, CO &middot; Mountain/Plains &middot; Clubhouse</div>
+  <div class="loc">Denver, CO &middot; Mountain/Plains</div>
   <p class="sum">RFQ 202686851: architectural &amp; engineering design services for a new clubhouse with restaurant and pro shop, plus sitework.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
     <dt>Deadline</dt><dd>Jan 29, 2027, 2:00 PM</dd>
-    <dt>Contact</dt><dd>Contract Administrator: Tricia Ortega, DOTI.Procurement@denvergov.org</dd>
+    <dt>Contact</dt><dd>Contract Administrator: Tricia Ortega, <a href="mailto:DOTI.Procurement@denvergov.org">DOTI.Procurement@denvergov.org</a></dd>
     <dt>Source date</dt><dd>Dec 8, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Architects &amp; Clubhouse</div>
   <a class="src-link" href="https://denvergov.org/Business/Contract-Administration/Bids/202686851" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-  </div>
-</div></section>
-<section id="s2"><div class="wrap">
-  <div class="sec-head"><h2>Renovations &amp; course projects</h2><p>Funded or approved projects that point to upcoming construction, turf and equipment work.</p></div>
-  <div class="grid g2">
-<article class="lead">
-  <div class="top"><span class="tag">Lead 11 &middot; Renovation</span><span class="pill">Active project</span></div>
-  <h3>The Broadmoor (East &amp; West courses)</h3>
-  <div class="loc">Colorado Springs, CO &middot; Mountain/Plains &middot; Renovation</div>
-  <p class="sum">Landscapes Unlimited halfway through 36-hole renovation: greens, bunkers, ponds, turf conversion, cart paths, practice areas, new Toro Lynx irrigation and Watertronics pump stations; new 12-hole par-3 course under construction.</p>
+<article class="lead" data-cats="irrigation builders equipment architects" data-region="southeast" data-search="quail creek country club — quail course naples fl southeast renovation/irrigation preparing for a $13m quail course renovation designed by ron forse beginning april 1, 2027 (redesigned greens, tees, bunkers, new toro irrigation system, water/land features) while hiring a golf course superintendent. $13,000,000">
+  <div class="top"><span class="tag">Renovation/irrigation</span><span class="pill">Active project</span></div>
+  <h3>Quail Creek Country Club — Quail Course</h3>
+  <div class="loc">Naples, FL &middot; Southeast</div>
+  <p class="sum">Preparing for a $13M Quail Course renovation designed by Ron Forse beginning April 1, 2027 (redesigned greens, tees, bunkers, new Toro irrigation system, water/land features) while hiring a Golf Course Superintendent.</p>
   <dl>
-    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Budget</dt><dd>$13,000,000</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd>Ryan McNally, Bloom Golf Partners, (717) 304-1945</dd>
+    <dt>Source date</dt><dd>2026-12-04</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://turfnet.com/directory/jobs/golf-course-superintendent-97/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment architects" data-region="mountain-plains" data-search="park city golf club (municipal) park city ut mountain/plains irrigation/renovation (planning) city council directed staff to keep studying renovation and financing options; irrigation system last updated in the 1990s. estimates: irrigation only about $5.4m; with greens, tees and drainage about $15m; with nationally known architect about $16.5m. estimated about $5.4m (irrigation only) to about $16.5m (full renovation)">
+  <div class="top"><span class="tag">Irrigation/renovation (planning)</span><span class="pill">Active project</span></div>
+  <h3>Park City Golf Club (municipal)</h3>
+  <div class="loc">Park City, UT &middot; Mountain/Plains</div>
+  <p class="sum">City Council directed staff to keep studying renovation and financing options; irrigation system last updated in the 1990s. Estimates: irrigation only about $5.4M; with greens, tees and drainage about $15M; with nationally known architect about $16.5M.</p>
+  <dl>
+    <dt>Budget</dt><dd>Estimated about $5.4M (irrigation only) to about $16.5M (full renovation)</dd>
     <dt>Deadline</dt><dd class="ns">not stated</dd>
     <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Dec 10, 2026</dd>
+    <dt>Source date</dt><dd>Dec 14, 2026</dd>
   </dl>
-  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/landscapes-unlimited-halfway-through-36-hole-renovation-at-the-broadmoor-in-colorado" target="_blank" rel="noopener">View public source &rarr;</a>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://www.parkrecord.com/2026/12/14/park-city-considers-renovation-options-for-golf-course/" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 12 &middot; Irrigation storage</span><span class="pill">Active project</span></div>
-  <h3>Raymond Memorial Golf Course (and Wilson Road GC)</h3>
-  <div class="loc">Columbus, OH &middot; Midwest &middot; Irrigation</div>
-  <p class="sum">City Council authorized emergency contract with Ironsite, Inc. to build an irrigation storage pond near hole 13 to supply a future replacement irrigation system for both courses.</p>
-  <dl>
-    <dt>Budget</dt><dd>$894,830.60 contract</dd>
-    <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Dec 8, 2026</dd>
-  </dl>
-  <a class="src-link" href="https://piquemedia.co/stories/pique-package-e3b8d66a-4fd1-431e-b7fc-fbef1c6bb641" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 13 &middot; $15M renovation</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="builders equipment architects" data-region="west-coast" data-search="phoenix country club phoenix az west coast renovation comprehensive golf course renovation beginning february 2027 led by andy staples (staples golf design) and total turf golf services, reconstructing all greens, bunkers, tees, fairways, and practice facilities. $15,000,000">
+  <div class="top"><span class="tag">Renovation</span><span class="pill">Active project</span></div>
   <h3>Phoenix Country Club</h3>
-  <div class="loc">Phoenix, AZ &middot; West Coast &middot; Renovation</div>
+  <div class="loc">Phoenix, AZ &middot; West Coast</div>
   <p class="sum">Comprehensive golf course renovation beginning February 2027 led by Andy Staples (Staples Golf Design) and Total Turf Golf Services, reconstructing all greens, bunkers, tees, fairways, and practice facilities.</p>
   <dl>
     <dt>Budget</dt><dd>$15,000,000</dd>
@@ -318,43 +508,139 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>2026-11-19</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
   <a class="src-link" href="https://golfcoursetrades.com/phoenix-country-club-2027-golf-course-renovation/" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 14 &middot; Hole renovation</span><span class="pill">Active project</span></div>
-  <h3>Ballantrae Golf Club</h3>
-  <div class="loc">Pelham, AL &middot; Southeast &middot; Other</div>
-  <p class="sum">Council approved Professional Turfgrass Services proposal to renovate Hole No. 4: underground runoff pipe, fill open ditch, restore turf.</p>
-  <dl>
-    <dt>Budget</dt><dd>Up to $64,350</dd>
-    <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Dec 7, 2026</dd>
-  </dl>
-  <a class="src-link" href="https://pelhamalabama.gov/m/newsflash" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
-  </div>
-</div></section>
-<section class="alt" id="s3"><div class="wrap">
-  <div class="sec-head"><h2>Superintendent &amp; GM changes and retirements</h2><p>New decision-makers, open leadership searches and retirements at courses and clubs.</p></div>
-  <div class="grid g2">
-<article class="lead">
-  <div class="top"><span class="tag">Lead 15 &middot; New GM/COO</span><span class="pill">Active project</span></div>
-  <h3>The Dunes Club</h3>
-  <div class="loc">Narragansett, RI &middot; Northeast &middot; New superintendent/GM hire</div>
-  <p class="sum">Named Eric Bradley as General Manager/COO; previously GM/COO of Country Club of Peoria (Illinois).</p>
+<article class="lead" data-cats="builders equipment architects" data-region="mountain-plains" data-search="the broadmoor (east &amp; west courses) colorado springs co mountain/plains renovation landscapes unlimited halfway through 36-hole renovation: greens, bunkers, ponds, turf conversion, cart paths, practice areas, new toro lynx irrigation and watertronics pump stations; new 12-hole par-3 course under construction. ">
+  <div class="top"><span class="tag">Renovation</span><span class="pill">Active project</span></div>
+  <h3>The Broadmoor (East &amp; West courses)</h3>
+  <div class="loc">Colorado Springs, CO &middot; Mountain/Plains</div>
+  <p class="sum">Landscapes Unlimited halfway through 36-hole renovation: greens, bunkers, ponds, turf conversion, cart paths, practice areas, new Toro Lynx irrigation and Watertronics pump stations; new 12-hole par-3 course under construction.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
     <dt>Deadline</dt><dd class="ns">not stated</dd>
     <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Dec 16, 2026</dd>
+    <dt>Source date</dt><dd>Dec 10, 2026</dd>
   </dl>
-  <a class="src-link" href="https://clubandresortbusiness.com/people-on-the-move-10-hires-6-promotions/" target="_blank" rel="noopener">View public source &rarr;</a>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/landscapes-unlimited-halfway-through-36-hole-renovation-at-the-broadmoor-in-colorado" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 16 &middot; Head superintendent change</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="irrigation builders equipment" data-region="midwest" data-search="raymond memorial golf course (and wilson road gc) columbus oh midwest irrigation city council authorized emergency contract with ironsite, inc. to build an irrigation storage pond near hole 13 to supply a future replacement irrigation system for both courses. $894,830.60 contract">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill">Active project</span></div>
+  <h3>Raymond Memorial Golf Course (and Wilson Road GC)</h3>
+  <div class="loc">Columbus, OH &middot; Midwest</div>
+  <p class="sum">City Council authorized emergency contract with Ironsite, Inc. to build an irrigation storage pond near hole 13 to supply a future replacement irrigation system for both courses.</p>
+  <dl>
+    <dt>Budget</dt><dd>$894,830.60 contract</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 8, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://piquemedia.co/stories/pique-package-e3b8d66a-4fd1-431e-b7fc-fbef1c6bb641" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment architects" data-region="west-coast" data-search="grants pass golf club grants pass or west coast bunkers/greens/clubhouse club plans 2027 project to renovate every sand bunker on its 18-hole course (redesigned bunkers, new liners and sand), reconstruct three green complexes and improve clubhouse facilities; bunker work financed by a shareholder contribution. ">
+  <div class="top"><span class="tag">Bunkers/greens/clubhouse</span><span class="pill">Active project</span></div>
+  <h3>Grants Pass Golf Club</h3>
+  <div class="loc">Grants Pass, OR &middot; West Coast</div>
+  <p class="sum">Club plans 2027 project to renovate every sand bunker on its 18-hole course (redesigned bunkers, new liners and sand), reconstruct three green complexes and improve clubhouse facilities; bunker work financed by a shareholder contribution.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 6, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://dailywise.com/city/medford-or/grants-pass-golf-club-looks-ahead-to-2027-with-major-course-renovations-and-growing-public-play/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment architects" data-region="southeast" data-search="hideaway beach club golf course marco island fl southeast renovation/drainage nine-hole course renovation completed after hurricane ian damage: expanded greens and hole layouts, enhanced teeing areas, overhauled drainage system; course reopened. $5.6 million">
+  <div class="top"><span class="tag">Renovation/drainage</span><span class="pill">Active project</span></div>
+  <h3>Hideaway Beach Club golf course</h3>
+  <div class="loc">Marco Island, FL &middot; Southeast</div>
+  <p class="sum">Nine-hole course renovation completed after Hurricane Ian damage: expanded greens and hole layouts, enhanced teeing areas, overhauled drainage system; course reopened.</p>
+  <dl>
+    <dt>Budget</dt><dd>$5.6 million</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Nov 11, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://www.coastalbreezenews.com/stories/hideaway-beach-club-unveils-renovated-golf-course,75128" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="irrigation builders equipment" data-region="mountain-plains" data-search="st. george golf club and dixie red hills golf course st. george ut mountain/plains irrigation city of st. george and washington county water conservancy district partnering on a $460,000 replacement of irrigation control equipment (25+ years old) at two municipal courses; new systems scheduled online by early 2027. $460,000 partnership (as reported)">
+  <div class="top"><span class="tag">Irrigation</span><span class="pill">Active project</span></div>
+  <h3>St. George Golf Club and Dixie Red Hills Golf Course</h3>
+  <div class="loc">St. George, UT &middot; Mountain/Plains</div>
+  <p class="sum">City of St. George and Washington County Water Conservancy District partnering on a $460,000 replacement of irrigation control equipment (25+ years old) at two municipal courses; new systems scheduled online by early 2027.</p>
+  <dl>
+    <dt>Budget</dt><dd>$460,000 partnership (as reported)</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 17, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Irrigation &amp; Drainage, Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://hoodline.com/2026/12/st-george-water-district-partner-on-460k-golf-course-upgrade-aimed-at-saving-30-million-gallons-a-year/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment" data-region="southeast" data-search="hog neck golf course talbot county (easton area) md southeast bunkers/greens county council voted 5-0 to award growing solutions llc the resodding of the back nine championship greens. $300,111 award; $320,000 project budget (article)">
+  <div class="top"><span class="tag">Bunkers/greens</span><span class="pill">Active project</span></div>
+  <h3>Hog Neck Golf Course</h3>
+  <div class="loc">Talbot County (Easton area), MD &middot; Southeast</div>
+  <p class="sum">County Council voted 5-0 to award Growing Solutions LLC the resodding of the back nine championship greens.</p>
+  <dl>
+    <dt>Budget</dt><dd>$300,111 award; $320,000 project budget (article)</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 10, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply</div>
+  <a class="src-link" href="https://talbotpatriot.com/story/talbot-council-hog-neck-greens-5-0-sewer-hearing-jan-12" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="builders equipment architects" data-region="southeast" data-search="the crossings golf club  va southeast renovation mcconnell golf&#x27;s largest renovation to date, led by architect kris spence: greens, tees, fairways, roughs, cart paths and irrigation infrastructure; course closed about two years, anticipated reopening fall 2027. ">
+  <div class="top"><span class="tag">Renovation</span><span class="pill">Active project</span></div>
+  <h3>The Crossings Golf Club</h3>
+  <div class="loc">, VA &middot; Southeast</div>
+  <p class="sum">McConnell Golf&#x27;s largest renovation to date, led by architect Kris Spence: greens, tees, fairways, roughs, cart paths and irrigation infrastructure; course closed about two years, anticipated reopening fall 2027.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 18, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://golfcoursetrades.com/slug-mcconnell-golf-crossings-golf-club-renovation/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="architects" data-region="southeast" data-search="kenton county golf course (clubhouse) kenton county ky southeast clubhouse dec 8 fiscal court consent agenda: request approval to accept the bid from radius construction for the golf course clubhouse renovation (scheduled action; outcome not confirmed on source). ">
+  <div class="top"><span class="tag">Clubhouse</span><span class="pill">Active project</span></div>
+  <h3>Kenton County Golf Course (clubhouse)</h3>
+  <div class="loc">Kenton County, KY &middot; Southeast</div>
+  <p class="sum">Dec 8 Fiscal Court consent agenda: request approval to accept the bid from Radius Construction for the Golf Course Clubhouse Renovation (scheduled action; outcome not confirmed on source).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 8, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://www.kentoncountyky.gov/AgendaCenter/ViewFile/Agenda/_12082026-361?html=true" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="architects" data-region="mountain-plains" data-search="northwood club dallas tx mountain/plains clubhouse dallas private club executing a $90m transformation featuring a demolished and newly rebuilt clubhouse and expanded dining operations under ceo adam pletcher. $90,000,000">
+  <div class="top"><span class="tag">Clubhouse</span><span class="pill">Active project</span></div>
+  <h3>Northwood Club</h3>
+  <div class="loc">Dallas, TX &middot; Mountain/Plains</div>
+  <p class="sum">Dallas private club executing a $90M transformation featuring a demolished and newly rebuilt clubhouse and expanded dining operations under CEO Adam Pletcher.</p>
+  <dl>
+    <dt>Budget</dt><dd>$90,000,000</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd>Adam Pletcher, CEO</dd>
+    <dt>Source date</dt><dd>2026-12-10</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://clubandresortbusiness.com/northwood-clubs-90-million-transformation-is-about-more-than-a-new-clubhouse/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="equipment staff" data-region="northeast" data-search="shinnecock hills golf club southampton ny northeast new superintendent/gm hire peter barnaby named next head superintendent, replacing retiring jonathan jennings. ">
+  <div class="top"><span class="tag">New superintendent/GM hire</span><span class="pill">Active project</span></div>
   <h3>Shinnecock Hills Golf Club</h3>
-  <div class="loc">Southampton, NY &middot; Northeast &middot; New superintendent/GM hire</div>
+  <div class="loc">Southampton, NY &middot; Northeast</div>
   <p class="sum">Peter Barnaby named next Head Superintendent, replacing retiring Jonathan Jennings.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -362,12 +648,27 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Oct 27, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Equipment &amp; Turf Supply, Superintendent / GM Changes</div>
   <a class="src-link" href="https://www.27east.com/southampton-press/community/community-news/article_3ef70291-d895-432a-8eda-2b8b7edf0b78.html" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 17 &middot; Director of Agronomy search</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="equipment staff" data-region="northeast" data-search="the dunes club narragansett ri northeast new superintendent/gm hire named eric bradley as general manager/coo; previously gm/coo of country club of peoria (illinois). ">
+  <div class="top"><span class="tag">New superintendent/GM hire</span><span class="pill">Active project</span></div>
+  <h3>The Dunes Club</h3>
+  <div class="loc">Narragansett, RI &middot; Northeast</div>
+  <p class="sum">Named Eric Bradley as General Manager/COO; previously GM/COO of Country Club of Peoria (Illinois).</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 16, 2026</dd>
+  </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Equipment &amp; Turf Supply, Superintendent / GM Changes</div>
+  <a class="src-link" href="https://clubandresortbusiness.com/people-on-the-move-10-hires-6-promotions/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+<article class="lead" data-cats="equipment staff" data-region="mountain-plains" data-search="horseshoe bay resort horseshoe bay tx mountain/plains new superintendent/gm hire recruiting a director of agronomy via gsi executive search to oversee four championship golf courses (slick rock, apple rock, ram rock, summit rock) and an 18-hole natural-grass putting course. ">
+  <div class="top"><span class="tag">New superintendent/GM hire</span><span class="pill">Active project</span></div>
   <h3>Horseshoe Bay Resort</h3>
-  <div class="loc">Horseshoe Bay, TX &middot; Mountain/Plains &middot; New superintendent/GM hire</div>
+  <div class="loc">Horseshoe Bay, TX &middot; Mountain/Plains</div>
   <p class="sum">Recruiting a Director of Agronomy via GSI Executive Search to oversee four championship golf courses (Slick Rock, Apple Rock, Ram Rock, Summit Rock) and an 18-hole natural-grass putting course.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -375,25 +676,27 @@
     <dt>Contact</dt><dd>Mark Woodward, CGCS, GSI Executive Search, (480) 381-8831</dd>
     <dt>Source date</dt><dd>2026-12-18</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Equipment &amp; Turf Supply, Superintendent / GM Changes</div>
   <a class="src-link" href="https://turfnet.com/directory/jobs/director-of-agronomy-horseshoe-bay-resort/" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 18 &middot; GM/COO promotion</span><span class="pill">Active project</span></div>
-  <h3>Ames Golf and Country Club</h3>
-  <div class="loc">Ames, IA &middot; Midwest &middot; New superintendent/GM hire</div>
-  <p class="sum">Promoted Matthew Nelson from interim GM to General Manager/COO overseeing club operations, hospitality, and culinary leadership.</p>
+<article class="lead" data-cats="equipment staff" data-region="southeast" data-search="wild dunes resort isle of palms sc southeast new superintendent/gm hire promoted longtime links course superintendent paul coupland to director of agronomy overseeing all 36 holes across the links course and harbor course. ">
+  <div class="top"><span class="tag">New superintendent/GM hire</span><span class="pill">Active project</span></div>
+  <h3>Wild Dunes Resort</h3>
+  <div class="loc">Isle of Palms, SC &middot; Southeast</div>
+  <p class="sum">Promoted longtime Links Course superintendent Paul Coupland to Director of Agronomy overseeing all 36 holes across the Links Course and Harbor Course.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
     <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd>Matthew Nelson, GM/COO</dd>
-    <dt>Source date</dt><dd>2026-11-12</dd>
+    <dt>Contact</dt><dd>Paul Coupland, Director of Agronomy</dd>
+    <dt>Source date</dt><dd>2026-12-01</dd>
   </dl>
-  <a class="src-link" href="https://www.boardroommagazine.com/matthew-nelson-promoted-to-general-manager-coo-at-ames-golf-and-country-club/" target="_blank" rel="noopener">View public source &rarr;</a>
+  <div class="loc" style="font-size:12.5px">Relevant for: Equipment &amp; Turf Supply, Superintendent / GM Changes</div>
+  <a class="src-link" href="https://www.golfcourseindustry.com/news/wild-dunes-promotes-coupland-director-agronomy/" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 19 &middot; Golf &amp; grounds retirement</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="equipment staff" data-region="midwest" data-search="grand traverse resort and spa acme (traverse city area) mi midwest golf &amp; grounds leadership retirement paul galligan, the resort&#x27;s director of golf and grounds, retired the week of dec 12, 2026 after 43.5 years of full-time service. ">
+  <div class="top"><span class="tag">Golf &amp; grounds leadership retirement</span><span class="pill">Active project</span></div>
   <h3>Grand Traverse Resort and Spa</h3>
-  <div class="loc">Acme (Traverse City area), MI &middot; Midwest &middot; Golf &amp; grounds leadership retirement</div>
+  <div class="loc">Acme (Traverse City area), MI &middot; Midwest</div>
   <p class="sum">Paul Galligan, the resort&#x27;s director of golf and grounds, retired the week of Dec 12, 2026 after 43.5 years of full-time service.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -401,30 +704,27 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Dec 12, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Equipment &amp; Turf Supply, Superintendent / GM Changes</div>
   <a class="src-link" href="https://www.traverseticker.com/news/this-was-the-place-two-long-time-grand-traverse-resort-leaders-retiring-after-decades" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 20 &middot; Superintendent retirement</span><span class="pill">Active project</span></div>
-  <h3>Oak Hills Golf Center (Jefferson City Parks)</h3>
-  <div class="loc">Jefferson City, MO &middot; Midwest &middot; Superintendent retirement</div>
-  <p class="sum">Superintendent Kenny (Ken) Brauner retired after 15 years with Jefferson City Parks, Recreation and Forestry; superintendent since March 2024, nearly 50 years in the golf business. Course recently added a new green on the 18th hole.</p>
+<article class="lead" data-cats="equipment staff" data-region="midwest" data-search="ohio state university golf club columbus oh midwest new superintendent/gm hire noah pier named golf course superintendent, replacing retiring dennis bowsher; starts january 2027; oversees capital projects across the 36-hole facility. ">
+  <div class="top"><span class="tag">New superintendent/GM hire</span><span class="pill">Active project</span></div>
+  <h3>Ohio State University Golf Club</h3>
+  <div class="loc">Columbus, OH &middot; Midwest</div>
+  <p class="sum">Noah Pier named Golf Course Superintendent, replacing retiring Dennis Bowsher; starts January 2027; oversees capital projects across the 36-hole facility.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
     <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd>Bryan Braun, JC Parks assistant director of parks and golf (quoted)</dd>
-    <dt>Source date</dt><dd>Aug 7, 2026</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 7, 2026</dd>
   </dl>
-  <a class="src-link" href="https://www.newstribune.com/news/2026/aug/07/oak-hills-golf-center-superintendent-retires/" target="_blank" rel="noopener">View public source &rarr;</a>
+  <div class="loc" style="font-size:12.5px">Relevant for: Equipment &amp; Turf Supply, Superintendent / GM Changes</div>
+  <a class="src-link" href="https://ohiostatebuckeyes.com/news/2026/12/7/ohio-state-university-golf-club-noah-pier-named-superintendent-at-osu-golf-club" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-  </div>
-</div></section>
-<section id="s4"><div class="wrap">
-  <div class="sec-head"><h2>New course builds &middot; U.S.</h2><p>New courses under construction or recently started across the U.S.</p></div>
-  <div class="grid g2">
-<article class="lead">
-  <div class="top"><span class="tag">Lead 21 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="builders equipment architects" data-region="mountain-plains" data-search="pine ranch (new course, chet williams / scottie scheffler) lindale tx mountain/plains new course (construction) new golf course at pine ranch east of dallas, designed by chet williams with pga tour player scottie scheffler; construction firm sanders golf; clubhouse design by firm &#x27;three&#x27;. fescue tracker lists status construction, target 2028 (updated dec 19, 2026). ">
+  <div class="top"><span class="tag">New course (construction)</span><span class="pill">Active project</span></div>
   <h3>Pine Ranch (new course, Chet Williams / Scottie Scheffler)</h3>
-  <div class="loc">Lindale, TX &middot; Mountain/Plains &middot; New course (construction)</div>
+  <div class="loc">Lindale, TX &middot; Mountain/Plains</div>
   <p class="sum">New golf course at Pine Ranch east of Dallas, designed by Chet Williams with PGA Tour player Scottie Scheffler; construction firm Sanders Golf; clubhouse design by firm &#x27;three&#x27;. Fescue tracker lists status Construction, target 2028 (updated Dec 19, 2026).</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -432,12 +732,13 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Dec 19, 2026 (Fescue tracker update)</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
   <a class="src-link" href="https://fescue.github.io/Pine-Ranch-Golf/" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 22 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="builders equipment architects" data-region="midwest" data-search="french lick resort — the monon ridge course french lick in midwest new course (construction) third championship course at french lick resort (chris lutzke design) progressing toward debut of its first nine holes in august 2027 and full 18-hole opening in august 2028. ">
+  <div class="top"><span class="tag">New course (construction)</span><span class="pill">Active project</span></div>
   <h3>French Lick Resort — The Monon Ridge Course</h3>
-  <div class="loc">French Lick, IN &middot; Midwest &middot; New course (construction)</div>
+  <div class="loc">French Lick, IN &middot; Midwest</div>
   <p class="sum">Third championship course at French Lick Resort (Chris Lutzke design) progressing toward debut of its first nine holes in August 2027 and full 18-hole opening in August 2028.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -445,25 +746,27 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>2026-12-07</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
   <a class="src-link" href="https://www.golfcourseindustry.com/news/french-lick-resort-new-golf-course/" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 23 &middot; New course (construction)</span><span class="pill">Active project</span></div>
-  <h3>Grand Teton Club (new 18-hole course)</h3>
-  <div class="loc">Tetonia, ID &middot; Mountain/Plains &middot; New course (construction)</div>
-  <p class="sum">New limited-membership gated golf community on 1,700 acres with 325 homesites and an 18-hole course, officially under construction; golf construction overseen by Oliphant Golf Course Management; course completion estimated spring or summer 2028.</p>
+<article class="lead" data-cats="builders equipment architects" data-region="southeast" data-search="high side golf club (new short courses) kannapolis nc southeast new course (construction) broke ground oct 20, 2026 on a new golf destination with two 9-hole courses (short course par 32 and lit par-3 course), range and putting course; december field notes report clearing and earthwork and progress on the irrigation pond. site lists opening 2027. ">
+  <div class="top"><span class="tag">New course (construction)</span><span class="pill">Active project</span></div>
+  <h3>High Side Golf Club (new short courses)</h3>
+  <div class="loc">Kannapolis, NC &middot; Southeast</div>
+  <p class="sum">Broke ground Oct 20, 2026 on a new golf destination with two 9-hole courses (short course par 32 and lit par-3 course), range and putting course; December field notes report clearing and earthwork and progress on the irrigation pond. Site lists opening 2027.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
     <dt>Deadline</dt><dd class="ns">not stated</dd>
     <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Aug 12, 2026</dd>
+    <dt>Source date</dt><dd>Oct 20, 2026 (groundbreaking)</dd>
   </dl>
-  <a class="src-link" href="https://www.tetonvalleynews.net/news/new-grand-teton-club-to-combine-luxury-and-human-longevity/article_f9ecf7f4-76bd-4caa-802f-440df528d1e2.html" target="_blank" rel="noopener">View public source &rarr;</a>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
+  <a class="src-link" href="https://hsgc.golf/pages/follow-the-build" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 24 &middot; New course (construction)</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="builders equipment architects" data-region="west-coast" data-search="river ranch golf &amp; resort (new course) franklin county (snake river near levey park) wa west coast new course (construction) new 18-hole course on former farmland above the snake river; developers began growing grass on the front nine earlier in 2026 and planned the back nine for late august/september; interseeding with fescues and bluegrasses in fall and next spring; preview play tentatively summer 2027. land bought for $9.2 million (300+ acres). ">
+  <div class="top"><span class="tag">New course (construction)</span><span class="pill">Active project</span></div>
   <h3>River Ranch Golf &amp; Resort (new course)</h3>
-  <div class="loc">Franklin County (Snake River near Levey Park), WA &middot; West Coast &middot; New course (construction)</div>
+  <div class="loc">Franklin County (Snake River near Levey Park), WA &middot; West Coast</div>
   <p class="sum">New 18-hole course on former farmland above the Snake River; developers began growing grass on the front nine earlier in 2026 and planned the back nine for late August/September; interseeding with fescues and bluegrasses in fall and next spring; preview play tentatively summer 2027. Land bought for $9.2 million (300+ acres).</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -471,31 +774,13 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Sep 10, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse</div>
   <a class="src-link" href="https://www.tricitiesbusinessnews.com/articles/8327-golf-course-on-former-farmland-targets-summer-2027-opening" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 25 &middot; New course (construction)</span><span class="pill">Active project</span></div>
-  <h3>Salt Lick Golf and Hunting Resort (new 45-hole development)</h3>
-  <div class="loc">Hutchinson (east of), KS &middot; Midwest &middot; New course (construction)</div>
-  <p class="sum">620-acre, 45-hole golf and resort destination on the former Cottonwood Hills site: two 18-hole courses and a nine-hole short layout by CE Golf Design (Todd Clark, Brent Hugo) with consultant Ron Whitten. Pearson Golf Construction built the Dunes course and grassing is complete; Fescue lists the Prairie course under construction for 2028.</p>
-  <dl>
-    <dt>Budget</dt><dd>$80M (per Fescue tracker)</dd>
-    <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Nov 12, 2026</dd>
-  </dl>
-  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/grassing-complete-on-first-course-at-the-new-45-hole-salt-lick-club-in-kansas" target="_blank" rel="noopener">View public source &rarr;</a>
-</article>
-  </div>
-</div></section>
-
-<section class="alt" id="s5"><div class="wrap">
-  <div class="sec-head"><h2>Worldwide new course builds <span class="pill" style="vertical-align:middle">All-Access preview</span></h2><p>A look at international new course construction, which is included in the All-Access plan.</p></div>
-  <div class="grid g2">
-<article class="lead">
-  <div class="top"><span class="tag">Lead 26 &middot; New course build</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="builders equipment architects intl" data-region="international" data-search="camiral (new 2031 ryder cup course, mcilroy / hanse) costa brava spain international new course build international (spain): rory mcilroy and gil hanse to design camiral&#x27;s new championship course for the 2031 ryder cup; routing and design work underway; scheduled to open late 2029. ">
+  <div class="top"><span class="tag">New Course Build</span><span class="pill">Active project</span></div>
   <h3>Camiral (new 2031 Ryder Cup course, McIlroy / Hanse)</h3>
-  <div class="loc">International &middot; Costa Brava, Spain &middot; International &middot; New Course Build</div>
+  <div class="loc">Costa Brava, Spain &middot; International</div>
   <p class="sum">International (Spain): Rory McIlroy and Gil Hanse to design Camiral&#x27;s new championship course for the 2031 Ryder Cup; routing and design work underway; scheduled to open late 2029.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -503,12 +788,13 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Dec 16, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse, International New Builds</div>
   <a class="src-link" href="https://www.golfcoursearchitecture.net/content/rory-mcilroy-and-gil-hanse-to-design-2031-ryder-cup-course-at-camiral" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 27 &middot; New course build</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="builders equipment architects intl" data-region="international" data-search="jumeirah golf estates (new third course, peter harradine) dubai united arab emirates international new course build international (uae): construction started on a new 18-hole peter harradine course at jumeirah golf estates, part of wasl group&#x27;s &#x27;the next chapter&#x27; expansion alongside the earth and fire courses. ">
+  <div class="top"><span class="tag">New Course Build</span><span class="pill">Active project</span></div>
   <h3>Jumeirah Golf Estates (new third course, Peter Harradine)</h3>
-  <div class="loc">International &middot; Dubai, United Arab Emirates &middot; International &middot; New Course Build</div>
+  <div class="loc">Dubai, United Arab Emirates &middot; International</div>
   <p class="sum">International (UAE): construction started on a new 18-hole Peter Harradine course at Jumeirah Golf Estates, part of Wasl Group&#x27;s &#x27;The Next Chapter&#x27; expansion alongside the Earth and Fire courses.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -516,12 +802,13 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Nov 26, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse, International New Builds</div>
   <a class="src-link" href="https://www.golfcoursearchitecture.net/content/construction-begins-on-new-peter-harradine-course-at-jumeirah-golf-estates" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 28 &middot; New course build</span><span class="pill">Active project</span></div>
+<article class="lead" data-cats="builders equipment architects intl" data-region="international" data-search="cabot wilds (new jeff mingay course) nova scotia (cobequid mountains foothills) canada international new course build international (canada): cabot unveiled plans for cabot wilds, a 2,500-acre resort and residential destination with an 18-hole jeff mingay course; fescue lists status construction, target 2028. ">
+  <div class="top"><span class="tag">New Course Build</span><span class="pill">Active project</span></div>
   <h3>Cabot Wilds (new Jeff Mingay course)</h3>
-  <div class="loc">International &middot; Nova Scotia (Cobequid Mountains foothills), Canada &middot; International &middot; New Course Build</div>
+  <div class="loc">Nova Scotia (Cobequid Mountains foothills), Canada &middot; International</div>
   <p class="sum">International (Canada): Cabot unveiled plans for Cabot Wilds, a 2,500-acre resort and residential destination with an 18-hole Jeff Mingay course; Fescue lists status Construction, target 2028.</p>
   <dl>
     <dt>Budget</dt><dd class="ns">not stated</dd>
@@ -529,25 +816,35 @@
     <dt>Contact</dt><dd class="ns">not stated</dd>
     <dt>Source date</dt><dd>Sep 16, 2026</dd>
   </dl>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse, International New Builds</div>
   <a class="src-link" href="https://www.golfcoursearchitecture.net/content/cabot-wilds-in-nova-scotia-will-debut-in-late-2027" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
-<article class="lead">
-  <div class="top"><span class="tag">Lead 29 &middot; New course build</span><span class="pill">Active project</span></div>
-  <h3>FLC Golf Club Pleiku (new Brian Curley course)</h3>
-  <div class="loc">International &middot; Pleiku (Gia Lai), Vietnam &middot; International &middot; New Course Build</div>
-  <p class="sum">International (Vietnam): construction started on the first 18 holes of FLC Golf Club Pleiku, a Brian Curley design through pine forest; holes being cleared, construction overseen by Flagstick Golf Course Construction Management.</p>
+<article class="lead" data-cats="builders equipment architects intl" data-region="international" data-search="country club tasmania (new championship course, robin gibson) launceston (near) australia international new course build international (australia): new championship golf course designed by robin gibson set to open dec 12, 2026; construction began october 2022. au$30 million (approx. us$14 million)">
+  <div class="top"><span class="tag">New Course Build</span><span class="pill">Active project</span></div>
+  <h3>Country Club Tasmania (new championship course, Robin Gibson)</h3>
+  <div class="loc">Launceston (near), Australia &middot; International</div>
+  <p class="sum">International (Australia): new championship golf course designed by Robin Gibson set to open Dec 12, 2026; construction began October 2022.</p>
   <dl>
-    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Budget</dt><dd>AU$30 million (approx. US$14 million)</dd>
     <dt>Deadline</dt><dd class="ns">not stated</dd>
-    <dt>Contact</dt><dd class="ns">not stated</dd>
-    <dt>Source date</dt><dd>Jun 4, 2026</dd>
+    <dt>Contact</dt><dd>Ross Hannah, general manager (quoted)</dd>
+    <dt>Source date</dt><dd>Nov 25, 2026</dd>
   </dl>
-  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/brian-curley-breaks-ground-on-new-flc-pleiku-course-in-vietnam" target="_blank" rel="noopener">View public source &rarr;</a>
+  <div class="loc" style="font-size:12.5px">Relevant for: Builders / Bunkers / Greens, Equipment &amp; Turf Supply, Architects &amp; Clubhouse, International New Builds</div>
+  <a class="src-link" href="https://www.golfcoursearchitecture.net/content/country-club-tasmania-to-open-its-new-championship-golf-course-in-december-2026" target="_blank" rel="noopener">View public source &rarr;</a>
 </article>
   </div>
+  <p class="noresults" id="noresults" hidden>No sample leads match those filters. Try "All" or another keyword, or email <a href="mailto:greensidesignal@gmail.com?subject=Free%203-lead%20preview%20for%20my%20trade">greensidesignal@gmail.com</a> for a free 3-lead preview for your trade.</p>
   <div class="locked">
     <h3>This is a sample, not the full database</h3>
-    <p>Our master leads database holds 153 verified leads: 142 in the U.S. and 11 international new course builds. Pro subscribers get the full U.S. database with same-day RFP alerts, and All-Access adds the worldwide new course builds.</p>
+    <p>Our master leads database holds 140 active verified leads: 129 in the U.S. and 11 international new course builds. Pro subscribers get the full U.S. database with same-day RFP alerts, and All-Access adds the worldwide new course builds.</p>
+  </div>
+  <div class="checkout-strip">
+    <span>Ready for the full weekly feed?</span>
+    <a class="btn" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Weekly Feed &mdash; $5/mo</a>
+    <a class="btn alt" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Pro &mdash; $15/mo</a>
+    <a class="btn alt" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">All-Access &mdash; $20/mo</a>
+    <p>Secure checkout through Stripe &middot; <a href="cancellation.html">Cancel anytime</a> &middot; Want a free 3-lead preview for your trade? Email <a href="mailto:greensidesignal@gmail.com?subject=Free%203-lead%20preview%20for%20my%20trade">greensidesignal@gmail.com</a></p>
   </div>
   <p class="old">Looking for our earlier regional edition? See <a href="issue.html">Sample Issue #1 &middot; Southeast Edition</a> (week of December 14, 2026) or download the <a href="issue.pdf">PDF</a>.</p>
 </div></section>
@@ -589,5 +886,30 @@
   </div>
   <div class="fine">&copy; 2026 Greenside Signal. An independent publication. Project details are summarized from public sources; confirm deadlines with the issuing agency.</div>
 </div></footer>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('#leadgrid .lead'));
+  var pills=[].slice.call(document.querySelectorAll('.fpill'));
+  var kw=document.getElementById('kw'), out=document.getElementById('matchcount'), none=document.getElementById('noresults');
+  var state={cat:'all',region:'all',q:''};
+  function apply(){
+    var shown=0, q=state.q.trim().toLowerCase(), terms=q?q.split(/\s+/):[];
+    cards.forEach(function(c){
+      var okCat=state.cat==='all'||(' '+c.getAttribute('data-cats')+' ').indexOf(' '+state.cat+' ')>-1;
+      var okReg=state.region==='all'||c.getAttribute('data-region')===state.region;
+      var hay=c.getAttribute('data-search');
+      var okQ=terms.every(function(t){return hay.indexOf(t)>-1;});
+      var show=okCat&&okReg&&okQ; c.hidden=!show; if(show) shown++;
+    });
+    out.textContent='Showing '+shown+' of '+cards.length+' leads';
+    none.hidden=shown!==0;
+    pills.forEach(function(p){p.setAttribute('aria-pressed', String(state[p.getAttribute('data-filter')]===p.getAttribute('data-value')));});
+  }
+  pills.forEach(function(p){p.addEventListener('click',function(){state[p.getAttribute('data-filter')]=p.getAttribute('data-value');apply();});});
+  kw.addEventListener('input',function(){state.q=kw.value;apply();});
+  document.getElementById('clearfilters').addEventListener('click',function(){state={cat:'all',region:'all',q:''};kw.value='';apply();});
+  apply();
+})();
+</script>
 </body>
 </html>
