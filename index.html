@@ -294,7 +294,7 @@
   <path d="M52 12 A12 12 0 0 1 40 24" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
   <path d="M66 12 A26 26 0 0 1 40 38" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
   <path d="M80 12 A40 40 0 0 1 40 52" fill="none" stroke="#C8A24B" stroke-width="6" stroke-linecap="round"/></g></svg>Greenside <span>Signal</span></a>
-  <nav aria-label="Main"><a class="keep" href="sample-issue.html">Sample issue</a><a href="#leads">Sample leads</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="navbtn" href="#pricing">Subscribe</a></nav>
+  <nav aria-label="Main"><a class="keep" href="sample-issue.html">Sample issue</a><a href="#leads">Sample leads</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><!-- revenue-nav:start --><a href="pricing.html">Plans</a><!-- revenue-nav:end --><a class="navbtn" href="#pricing">Subscribe</a></nav>
 </div></header>
 
 <main id="top">
@@ -714,11 +714,34 @@
   <p class="cmp-cta"><a href="#pricing">See plans &amp; pricing &darr;</a></p>
 </div></section>
 
-<section id="pricing" class="white"><div class="wrap">
+<section id="pricing" class="white" data-billing-scope><div class="wrap">
   <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
     <h2>Simple pricing</h2>
-    <p>Three monthly plans, from $5 a month. Cancel anytime.</p>
+    <p>Three plans, from $5 a month or $50 a year. Cancel anytime.</p>
   </div>
+  <!-- revenue-products:start -->
+  <style id="revenue-pricing-style">
+  #pricing .bill-toggle{display:inline-flex;background:#fff;border:1px solid var(--line,#E3DFD3);border-radius:999px;padding:4px;gap:4px;margin:0 0 22px}
+  #pricing .bill-toggle button{border:0;background:transparent;color:var(--green,#0F3D2E);font:inherit;font-weight:bold;padding:8px 18px;border-radius:999px;cursor:pointer}
+  #pricing .bill-toggle button[aria-pressed="true"]{background:var(--green,#0F3D2E);color:#fff}
+  #pricing .bill-toggle .save{display:inline-block;background:var(--gold,#C8A24B);color:var(--green,#0F3D2E);font-size:11.5px;border-radius:999px;padding:1px 7px;margin-left:6px}
+  #pricing .team{margin:22px auto 0;max-width:1080px;background:#fff;border:2px solid var(--green,#0F3D2E);border-radius:10px;padding:24px 26px;display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center}
+  #pricing .team .amt{font-size:40px}
+  #pricing .team .eyebrow{display:inline-block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold,#C8A24B);font-weight:bold;margin-bottom:6px}
+  #pricing .team .cancel{font-size:13px;color:var(--slate,#5B6660)}
+  #pricing [hidden]{display:none !important}
+  #pricing .price > .amt, #pricing .price > .cancel{display:none !important}
+  #pricing .price > a.btn[data-plan]{display:none !important}
+  #pricing .price [data-bill-show] .btn{margin-top:0}
+  #pricing .price [data-bill-show]{margin-top:auto}
+  #pricing .price [data-bill-show] + [data-bill-show]{margin-top:0}
+  @media (max-width:760px){#pricing .team{grid-template-columns:1fr;padding:22px 20px}}
+</style>
+  <div style="text-align:center"><div class="bill-toggle" role="group" aria-label="Billing period">
+    <button type="button" data-bill="monthly" aria-pressed="true">Monthly</button>
+    <button type="button" data-bill="annual" aria-pressed="false">Annual <span class="save">2 months free</span></button>
+  </div></div>
+  <!-- revenue-products:end -->
 
   <div class="roi-card" id="roi-calc" aria-label="Sales ROI Calculator">
     <div>
@@ -750,23 +773,26 @@
   <div class="prices">
     <div class="price">
       <h3>Weekly Feed</h3>
-      <div class="amt">$5<small>/month</small></div>
-      <div class="cancel">Cancel anytime</div>
+      <!--amt-orig:start--><div class="amt">$5<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div><!--amt-orig:end--><!--amt-new:start--><div data-bill-show="monthly"><div class="amt">$5<small>/month</small></div><div class="cancel">Cancel anytime</div></div>
+      <div data-bill-show="annual" hidden><div class="amt">$50<small>/year</small></div><div class="cancel">$10 saved vs. monthly &middot; 2 months free</div></div><!--amt-new:end-->
       <ul>
         <li>Weekly U.S. email of verified golf course RFPs, renovations, irrigation, bunker and clubhouse leads, plus superintendent and GM changes and new course builds</li>
         <li>Every lead links directly to its public source</li>
         <li>Budget, deadline and public contact when posted</li>
         <!-- pricing-categories --><li><strong>Categories:</strong> the weekly issue covers all 14 U.S. lead categories, from open bids and irrigation to staff hires and course sales, with a By Category summary</li>
       </ul>
-      <a class="btn outline" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Subscribe to Weekly Feed</a>
+      <!--btn-orig:start--><a class="btn outline" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Subscribe to Weekly Feed</a><!--btn-orig:end--><!--btn-new:start--><div data-bill-show="monthly"><a class="btn outline" data-plan="weekly-5" href="https://buy.stripe.com/dRm14p6Up2l70kqbn37kc00" target="_blank" rel="noopener">Subscribe to Weekly Feed</a></div>
+      <div data-bill-show="annual" hidden><a class="btn outline" data-buy="weekly_annual" data-buy-mode="mailto" href="mailto:greensidesignal@gmail.com?subject=Weekly%20Feed%20annual%20plan%20%28%2450%2Fyear%29">Email us to buy</a></div><!--btn-new:end-->
       <p class="mail-note">Secure checkout through Stripe.</p>
     </div>
 
     <div class="price best">
       <span class="badge">Most Popular &middot; Best Value</span>
       <h3>Pro</h3>
-      <div class="amt">$15<small>/month</small></div>
-      <div class="cancel">Cancel anytime</div>
+      <!--amt-orig:start--><div class="amt">$15<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div><!--amt-orig:end--><!--amt-new:start--><div data-bill-show="monthly"><div class="amt">$15<small>/month</small></div><div class="cancel">Cancel anytime</div></div>
+      <div data-bill-show="annual" hidden><div class="amt">$150<small>/year</small></div><div class="cancel">$30 saved vs. monthly &middot; 2 months free</div></div><!--amt-new:end-->
       <ul>
         <li>Everything in Weekly Feed</li>
         <li>Live access to the full <strong>U.S. Master Database</strong>: 275 active U.S. leads covering projects, RFPs, new builds, and superintendent changes and retirements, filterable by state, region, project type, budget and deadline</li>
@@ -774,15 +800,17 @@
         <li><strong>Same-day RFP deadline alerts</strong> when new municipal bids drop</li>
         <!-- pricing-categories --><li><strong>Categories:</strong> the full U.S. database across all 14 U.S. lead categories, with one-click Category filters</li>
       </ul>
-      <a class="btn" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Subscribe to Pro</a>
+      <!--btn-orig:start--><a class="btn" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Subscribe to Pro</a><!--btn-orig:end--><!--btn-new:start--><div data-bill-show="monthly"><a class="btn" data-plan="pro-15" href="https://buy.stripe.com/aFabJ3guZ8Jv4AG4YF7kc01" target="_blank" rel="noopener">Subscribe to Pro</a></div>
+      <div data-bill-show="annual" hidden><a class="btn" data-buy="pro_annual" data-buy-mode="mailto" href="mailto:greensidesignal@gmail.com?subject=Pro%20annual%20plan%20%28%24150%2Fyear%29">Email us to buy</a></div><!--btn-new:end-->
       <p class="mail-note">Secure checkout through Stripe.</p>
     </div>
 
     <div class="price global">
       <span class="badge alt">Global</span>
       <h3>All-Access</h3>
-      <div class="amt">$20<small>/month</small></div>
-      <div class="cancel">Cancel anytime</div>
+      <!--amt-orig:start--><div class="amt">$20<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div><!--amt-orig:end--><!--amt-new:start--><div data-bill-show="monthly"><div class="amt">$20<small>/month</small></div><div class="cancel">Cancel anytime</div></div>
+      <div data-bill-show="annual" hidden><div class="amt">$200<small>/year</small></div><div class="cancel">$40 saved vs. monthly &middot; 2 months free</div></div><!--amt-new:end-->
       <ul>
         <li>Everything in Pro</li>
         <li>Worldwide new golf course construction and international developments: 11 new course builds in 10 countries right now</li>
@@ -790,10 +818,26 @@
         <li><strong>Live worldwide searchable web database</strong> + international new-construction tracker + 1-click CSV export</li>
         <!-- pricing-categories --><li><strong>Categories:</strong> everything in Pro, plus the International category and new course construction worldwide</li>
       </ul>
-      <a class="btn" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">Subscribe to All-Access</a>
+      <!--btn-orig:start--><a class="btn" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">Subscribe to All-Access</a><!--btn-orig:end--><!--btn-new:start--><div data-bill-show="monthly"><a class="btn" data-plan="all-access-20" href="https://buy.stripe.com/fZueVf2E98Jv2sy9eV7kc02" target="_blank" rel="noopener">Subscribe to All-Access</a></div>
+      <div data-bill-show="annual" hidden><a class="btn" data-buy="all_access_annual" data-buy-mode="mailto" href="mailto:greensidesignal@gmail.com?subject=All-Access%20annual%20plan%20%28%24200%2Fyear%29">Email us to buy</a></div><!--btn-new:end-->
       <p class="mail-note">Secure checkout through Stripe.</p>
     </div>
   </div>
+  <!-- revenue-products:start -->
+  <div class="team" id="team">
+    <div>
+      <span class="eyebrow">For dealer and rep teams</span>
+      <h3 style="margin:0 0 6px">Team plan &mdash; All-Access for up to 5 seats</h3>
+      <p style="margin:0">Everything in All-Access for up to 5 people at your company: the weekly issue, the U.S. and worldwide databases, and same-day RFP alerts. Each seat gets its own welcome email. Month to month, cancel anytime.</p>
+    </div>
+    <div>
+      <div class="amt">$49<small>/month</small></div>
+      <div class="cancel">Up to 5 seats &middot; billed monthly</div>
+      <p style="margin:10px 0 0"><a class="btn" data-buy="team_monthly" data-buy-mode="mailto" href="mailto:greensidesignal@gmail.com?subject=Team%20plan%20%28%2449%2Fmonth%2C%20up%20to%205%20seats%29&amp;body=We%20would%20like%20the%20Greenside%20Signal%20Team%20plan%20%28%2449%2Fmonth%2C%20up%20to%205%20seats%29.%0A%0ACompany%3A%0ASeat%20emails%20%28up%20to%205%29%3A%0A">Email us to buy</a></p>
+    </div>
+  </div>
+  <p class="pricing-note" style="margin-top:14px">Annual plans are billed once a year (Weekly $50, Pro $150, All-Access $200) and renew yearly until you cancel. See <a href="terms.html">terms</a> and <a href="cancellation.html">cancellation &amp; refunds</a>. One-time options: <a href="state-lead-packs.html">State Lead Packs ($19)</a> and the <a href="golf-construction-market-report.html">Q1 2027 Market Report ($29)</a>.</p>
+  <!-- revenue-products:end -->
   <div class="preview-band" style="max-width:900px;margin-left:auto;margin-right:auto">
     <p><strong>Want a free 3-lead preview for your trade?</strong> Email <a href="mailto:greensidesignal@gmail.com?subject=Free%203-lead%20preview%20for%20my%20trade">greensidesignal@gmail.com</a>.</p>
     <a class="btn outline" href="sample-issue.html">Or preview the sample issue (access code required) &rarr;</a>
@@ -801,6 +845,31 @@
   <p class="checkout-assure" id="checkout-assure"><b>Instant confirmation:</b> after Stripe checkout, your welcome packet &amp; access code arrive from <b>greensidesignal@gmail.com</b>&mdash;cancel anytime in one click.</p>
   <p class="pricing-note">Questions about any plan? Email <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>. Month to month; see <a href="cancellation.html">cancellation &amp; refunds</a>.</p>
 </div></section>
+
+<!-- more-ways:start -->
+<style id="more-ways-style">
+  .moreways{padding:44px 0;background:#fff}
+  .moreways h2{text-align:center;margin:0 0 6px}
+  .moreways .mw-sub{text-align:center;color:var(--slate,#5B6660);margin:0 auto 22px;max-width:720px}
+  .mw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .mw-card{background:var(--sand,#F7F5EF);border:1px solid var(--line,#E3DFD3);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:8px}
+  .mw-card h3{margin:0;font-size:19px}
+  .mw-card .mw-price{font-family:Georgia,serif;font-size:28px;color:var(--green,#0F3D2E)}
+  .mw-card .mw-price small{font-size:14px;color:var(--slate,#5B6660);font-family:Inter,Arial,sans-serif}
+  .mw-card p{margin:0;font-size:14.5px}
+  .mw-card .btn{margin-top:auto;align-self:flex-start}
+  @media (max-width:860px){.mw-grid{grid-template-columns:1fr}}
+</style>
+<section class="moreways" id="more-ways" aria-labelledby="mw-title"><div class="wrap">
+  <h2 id="mw-title">More ways to buy</h2>
+  <p class="mw-sub">Not ready for a monthly plan? Buy one state, get the quarterly market report, or cover your whole team.</p>
+  <div class="mw-grid">
+    <div class="mw-card"><h3>State Lead Packs</h3><div class="mw-price">$19 <small>one-time, per state</small></div><p>Every active lead in one state with full details and source links. 50 packs available, including Florida with 45 active leads.</p><a class="btn outline" href="state-lead-packs.html">See State Lead Packs &rarr;</a></div>
+    <div class="mw-card"><h3>Q1 2027 Market Report</h3><div class="mw-price">$29 <small>one-time</small></div><p>Golf construction spending and project counts by region, state and category, the open-bid pipeline by month, staff-change trends and an international snapshot.</p><a class="btn outline" href="golf-construction-market-report.html">See the free preview &rarr;</a></div>
+    <div class="mw-card"><h3>Team plan</h3><div class="mw-price">$49 <small>/month, up to 5 seats</small></div><p>All-Access for up to 5 people at your company. Annual billing is available on every plan, with 2 months free.</p><a class="btn outline" href="pricing.html#team">See Team &amp; annual plans &rarr;</a></div>
+  </div>
+</div></section>
+<!-- more-ways:end -->
 
 <section id="how"><div class="wrap">
   <div class="sec-head"><h2>How it works</h2></div>
@@ -877,6 +946,45 @@
   </div>
 </div></section>
 <!-- region-strip:end -->
+<!-- top5-signup:start -->
+<style id="top5-style">
+  .top5{background:var(--green,#0F3D2E);color:#F7F5EF;padding:40px 0}
+  .top5 h2{color:#fff;margin:0 0 6px}
+  .top5 .top5-sub{color:#E6E1D3;margin:0 0 16px;max-width:760px}
+  .top5-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:start}
+  .top5 form{background:#fff;color:#1E2421;border-radius:10px;padding:18px 18px 16px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+  .top5 label{display:flex;flex-direction:column;font-size:13px;font-weight:bold;color:#0F3D2E;gap:4px}
+  .top5 input,.top5 select{font:inherit;font-weight:normal;padding:9px 10px;border:1px solid #C9C3B3;border-radius:6px;width:100%;background:#fff;color:#1E2421}
+  .top5 .full{grid-column:1/-1}
+  .top5 button.btn{border:2px solid var(--gold,#C8A24B);justify-self:start}
+  .top5 .top5-alt{font-size:14px;color:#E6E1D3}
+  .top5 .top5-alt a{color:#C8A24B}
+  .top5 .top5-fine{font-size:12.5px;color:#CFC8B6;margin:10px 0 0}
+  .top5 .top5-msg{grid-column:1/-1;font-size:13.5px;margin:0;color:#0F3D2E}
+  @media (max-width:760px){.top5-grid{grid-template-columns:1fr}.top5 form{grid-template-columns:1fr}}
+</style>
+<section class="top5" id="top5" aria-labelledby="top5-title"><div class="wrap">
+  <div class="top5-grid">
+    <div>
+      <span class="eyebrow">Free weekly email</span>
+      <h2 id="top5-title">Top 5 Leads This Week &mdash; free</h2>
+      <p class="top5-sub">Get five headline golf course project leads every week: location, category, budget and deadline. Free, no card needed. Unsubscribe anytime.</p>
+      <p><a class="btn" href="mailto:greensidesignal@gmail.com?subject=Subscribe%20Top%205&amp;body=Please%20add%20me%20to%20the%20free%20Top%205%20Leads%20This%20Week%20email.%0A%0AName%3A%0ACompany%3A%0AEmail%3A%0AState%3A%0ATrade%3A%0A">Sign up by email</a></p>
+      <p class="top5-alt">Or fill in the short form and it will open your email app with your signup ready to send to <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p>
+      <p class="top5-fine">We use your details only to send the free Top 5 email. Course names, contacts and source links are part of the paid plans.</p>
+    </div>
+    <form class="top5-form" action="mailto:greensidesignal@gmail.com" method="get" aria-label="Free Top 5 Leads signup">
+      <label>Name<input name="name" autocomplete="name" maxlength="80"></label>
+      <label>Company<input name="company" autocomplete="organization" maxlength="100"></label>
+      <label class="full">Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+      <label>State<select name="state"><option value="">Choose a state</option><option value="Alabama">Alabama</option><option value="Alaska">Alaska</option><option value="Arizona">Arizona</option><option value="Arkansas">Arkansas</option><option value="California">California</option><option value="Colorado">Colorado</option><option value="Connecticut">Connecticut</option><option value="Delaware">Delaware</option><option value="Florida">Florida</option><option value="Georgia">Georgia</option><option value="Hawaii">Hawaii</option><option value="Idaho">Idaho</option><option value="Illinois">Illinois</option><option value="Indiana">Indiana</option><option value="Iowa">Iowa</option><option value="Kansas">Kansas</option><option value="Kentucky">Kentucky</option><option value="Louisiana">Louisiana</option><option value="Maine">Maine</option><option value="Maryland">Maryland</option><option value="Massachusetts">Massachusetts</option><option value="Michigan">Michigan</option><option value="Minnesota">Minnesota</option><option value="Mississippi">Mississippi</option><option value="Missouri">Missouri</option><option value="Montana">Montana</option><option value="Nebraska">Nebraska</option><option value="Nevada">Nevada</option><option value="New Hampshire">New Hampshire</option><option value="New Jersey">New Jersey</option><option value="New Mexico">New Mexico</option><option value="New York">New York</option><option value="North Carolina">North Carolina</option><option value="North Dakota">North Dakota</option><option value="Ohio">Ohio</option><option value="Oklahoma">Oklahoma</option><option value="Oregon">Oregon</option><option value="Pennsylvania">Pennsylvania</option><option value="Rhode Island">Rhode Island</option><option value="South Carolina">South Carolina</option><option value="South Dakota">South Dakota</option><option value="Tennessee">Tennessee</option><option value="Texas">Texas</option><option value="Utah">Utah</option><option value="Vermont">Vermont</option><option value="Virginia">Virginia</option><option value="Washington">Washington</option><option value="West Virginia">West Virginia</option><option value="Wisconsin">Wisconsin</option><option value="Wyoming">Wyoming</option><option value="District of Columbia">District of Columbia</option><option value="Outside the U.S.">Outside the U.S.</option></select></label>
+      <label>Trade<select name="trade"><option value="">Choose your trade</option><option>Irrigation</option><option>Golf course builder / renovation</option><option>Bunkers &amp; greens</option><option>Equipment</option><option>Turf, seed &amp; chemical</option><option>Architect / design</option><option>Clubhouse construction</option><option>Carts &amp; fleet</option><option>Management company</option><option>Other</option></select></label>
+      <button class="btn" type="submit">Get the free Top 5</button>
+      <p class="top5-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div></section>
+<!-- top5-signup:end -->
 <footer><div class="wrap">
   <div class="cols">
     <div>Greenside Signal<br><a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a></div>
@@ -889,7 +997,10 @@
 <!-- category-strip:start -->
   <nav class="foot-links footcat" aria-label="Lead categories" style="margin-top:10px"><span style="color:var(--gold,#C8A24B);font-weight:bold">Lead Categories:</span><a href="irrigation-golf-projects.html">Irrigation &amp; Pumps (45)</a><a href="golf-course-renovation-bids.html">Renovations, Greens &amp; Bunkers (137)</a><a href="new-golf-course-construction-permits.html">New Course Construction (46)</a><a href="golf-clubhouse-construction-bids.html">Clubhouse &amp; Facilities (43)</a><a href="golf-maintenance-buildings-washpads.html">Maintenance Buildings &amp; Washpads (9)</a><a href="golf-cart-fleet-rfps.html">Equipment &amp; Golf Cars (7)</a><a href="golf-turf-chemical-seed-budgets.html">Turf, Seed &amp; Chemical (22)</a><a href="golf-pond-agronomy-projects.html">Water, Ponds &amp; Drainage (29)</a><a href="golf-course-management-concession-rfps.html">Management &amp; Concessions (24)</a><a href="golf-course-capital-budgets-bond-votes.html">Capital Budgets &amp; Bonds (18)</a><a href="golf-course-sales-closures-redevelopment.html">Sales, Closures &amp; Redevelopment (17)</a><a href="new-golf-superintendents.html">Staff Hires (63)</a><a href="international-golf-construction.html">International (11)</a></nav>
 <!-- category-strip:end -->
-</footer>
+
+  <!-- revenue-foot:start -->
+  <nav class="foot-links footrev" aria-label="More ways to buy" style="margin-top:10px"><span style="color:var(--gold,#C8A24B);font-weight:bold">More ways to buy:</span><a href="pricing.html">All plans</a><a href="state-lead-packs.html">State Lead Packs</a><a href="golf-construction-market-report.html">Market Report</a><a href="#top5">Free Top 5 email</a></nav>
+  <!-- revenue-foot:end --></footer>
 <script>
 (function(){
   var slider=document.getElementById('roi-deal');
@@ -982,6 +1093,37 @@
     render();
   });
   render();
+})();
+</script>
+<script id="gs-billing-toggle">
+(function(){
+  var groups=document.querySelectorAll('[data-billing-scope]');
+  if(!groups.length) return;
+  function set(scope, mode){
+    scope.querySelectorAll('[data-bill]').forEach(function(b){b.setAttribute('aria-pressed', b.getAttribute('data-bill')===mode?'true':'false');});
+    scope.querySelectorAll('[data-bill-show]').forEach(function(el){el.hidden = el.getAttribute('data-bill-show')!==mode;});
+  }
+  groups.forEach(function(scope){
+    scope.querySelectorAll('[data-bill]').forEach(function(b){ b.addEventListener('click', function(){ set(scope, b.getAttribute('data-bill')); }); });
+    set(scope, location.hash==='#annual' ? 'annual' : 'monthly');
+  });
+})();
+</script>
+<script id="gs-top5-signup">
+(function(){
+  document.querySelectorAll('form.top5-form').forEach(function(f){
+    f.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var g=function(n){var el=f.elements[n]; return el ? (el.value||'').trim() : '';};
+      var email=g('email');
+      var msg=f.querySelector('.top5-msg');
+      if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ if(msg){msg.textContent='Please enter a valid email address.';} f.elements['email'].focus(); return; }
+      var body='Please add me to the free Top 5 Leads This Week email.\n\n'+
+        'Name: '+g('name')+'\nCompany: '+g('company')+'\nEmail: '+email+'\nState: '+g('state')+'\nTrade: '+g('trade')+'\n';
+      if(msg){msg.textContent='Opening your email app with your signup ready to send. If nothing opens, email greensidesignal@gmail.com with the subject "Subscribe Top 5".';}
+      window.location.href='mailto:greensidesignal@gmail.com?subject='+encodeURIComponent('Subscribe Top 5')+'&body='+encodeURIComponent(body);
+    });
+  });
 })();
 </script>
 </body>
