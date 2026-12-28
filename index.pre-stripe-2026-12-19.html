@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenside Signal | Golf course project leads for vendors, from $5/month</title>
+<meta name="description" content="A weekly plain-text email of verified golf course bids, RFPs, renovations, irrigation and bunker projects, and superintendent/GM hires across the U.S. Every lead links to its public source. $5/month, or Pro at $15/month.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{--green:#0F3D2E;--pine:#0A2A20;--gold:#C8A24B;--sand:#F7F5EF;--ink:#1E2421;--slate:#5B6660;--line:#E3DFD3;--clay:#B4472F;}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55;-webkit-text-size-adjust:100%}
+  h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:var(--green);margin:0 0 .5em;line-height:1.2}
+  a{color:var(--green)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .mono{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+  header{background:var(--green);color:var(--sand);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(247,245,239,.12)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:12px}
+  .brand{font-family:Georgia,serif;font-size:24px;color:var(--sand);display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+  .brand span{color:var(--gold);font-style:italic}
+  nav a{color:var(--sand);margin-left:20px;text-decoration:none;font-size:15px}
+  nav a.navbtn{background:var(--gold);color:var(--green);font-weight:bold;padding:8px 14px;border-radius:6px}
+
+  .hero{background:var(--green);color:var(--sand);padding:56px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:bold;margin-bottom:14px}
+  .hero h1{color:var(--sand);font-size:44px;line-height:1.12;margin-bottom:16px}
+  .hero p.sub{font-size:19px;color:#E6E1D3;margin:0 0 8px}
+  .hero .price-line{font-size:16px;color:#D9D2BE;margin-top:14px}
+  .hero .price-line strong{color:var(--gold)}
+  .btn{display:inline-block;background:var(--gold);color:var(--green);font-weight:bold;padding:13px 22px;border-radius:6px;text-decoration:none;border:2px solid var(--gold);font-size:16px;cursor:pointer;text-align:center}
+  .btn.alt{background:transparent;color:var(--sand);border:2px solid var(--gold)}
+  .btn.outline{background:transparent;color:var(--green);border:2px solid var(--green)}
+  .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+  .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px;font-size:14px;color:#D9D2BE;padding:0;list-style:none}
+  .trust li::before{content:"\2713";color:var(--gold);font-weight:bold;margin-right:6px}
+
+  .email{background:#fff;color:var(--ink);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.28);overflow:hidden;font-size:14px}
+  .email .bar{background:#EFECE3;padding:10px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--slate)}
+  .email .bar strong{color:var(--ink)}
+  .email .body{padding:16px 18px}
+  .email .body p{margin:0 0 10px}
+  .email ol{margin:0 0 10px;padding-left:20px}
+  .email li{margin-bottom:8px}
+  .email .src{color:var(--slate);font-size:12px;word-break:break-all}
+
+  .stats{background:var(--pine);color:var(--sand)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding-top:22px;padding-bottom:22px;text-align:center}
+  .stat .n{font-family:Georgia,serif;font-size:32px;color:var(--gold);line-height:1.1}
+  .stat .l{font-size:13px;color:#D9D2BE}
+  .stats-note{background:var(--pine);color:#B9B29F;font-size:12px;text-align:center;padding:0 20px 16px;margin:0}
+
+  section{padding:56px 0}
+  section.white{background:#fff}
+  .sec-head{max-width:720px;margin-bottom:26px}
+  .sec-head h2{font-size:32px}
+  .sec-head p{color:var(--slate);font-size:17px;margin:0}
+  .grid{display:grid;gap:18px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card,.lead{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px}
+  .white .card{background:var(--sand)}
+  .card h3{font-size:19px}
+  .card p{margin:0;color:var(--ink)}
+  ul.clean{padding-left:20px;margin:0}
+  ul.clean li{margin-bottom:6px}
+
+  .lead{display:flex;flex-direction:column}
+  .lead .top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+  .lead .tag{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A6D22;font-weight:bold}
+  .pill{font-size:11px;font-weight:bold;letter-spacing:.5px;text-transform:uppercase;padding:2px 8px;border-radius:10px;border:1px solid var(--line);color:var(--slate);white-space:nowrap}
+  .pill.open{background:#F3E9CF;border-color:#E4D3A3;color:#6B5316}
+  .lead h3{margin:8px 0 2px;font-size:20px}
+  .lead .loc{color:var(--slate);font-size:14px;margin-bottom:8px}
+  .lead p.sum{margin:0 0 10px;font-size:15px}
+  .lead dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px;margin:auto 0 12px;padding-top:10px;border-top:1px solid var(--line)}
+  .lead dt{color:var(--slate)} .lead dd{margin:0;overflow-wrap:anywhere}
+  .lead dd.ns{color:var(--slate);font-style:italic}
+  .lead .src-link{font-weight:bold;font-size:14px}
+  .lead-foot{margin-top:18px;color:var(--slate);font-size:14px}
+
+  .prices{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:860px;margin:0 auto}
+  .price{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 26px;display:flex;flex-direction:column;position:relative}
+  .price.best{border:2px solid var(--gold);box-shadow:0 10px 30px rgba(15,61,46,.10)}
+  .price .badge{position:absolute;top:-13px;left:24px;background:var(--gold);color:var(--green);font-size:12px;font-weight:bold;letter-spacing:.5px;text-transform:uppercase;padding:4px 10px;border-radius:12px}
+  .price h3{font-size:24px;margin-bottom:4px}
+  .price .amt{font-family:Georgia,serif;font-size:46px;color:var(--green);line-height:1.1}
+  .price .amt small{font-size:17px;color:var(--slate)}
+  .price .cancel{color:var(--slate);font-size:14px;margin:4px 0 14px}
+  .price ul{list-style:none;padding:0;margin:0 0 22px}
+  .price li{padding:7px 0 7px 26px;position:relative;border-top:1px solid var(--line)}
+  .price li::before{content:"\2713";position:absolute;left:2px;color:var(--green);font-weight:bold}
+  .price .btn{margin-top:auto}
+  .price .mail-note{font-size:12.5px;color:var(--slate);text-align:center;margin:10px 0 0}
+  .pricing-note{text-align:center;color:var(--slate);font-size:14px;margin:22px auto 0;max-width:680px}
+
+  .steps{counter-reset:step}
+  .step{position:relative;padding-left:52px}
+  .step::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--green);color:var(--gold);font-family:Georgia,serif;font-weight:bold;display:flex;align-items:center;justify-content:center;font-size:18px}
+
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{cursor:pointer;font-weight:bold;color:var(--green);font-size:16px}
+  details p{margin:10px 0 2px}
+
+  .final{background:var(--green);color:var(--sand);text-align:center}
+  .final h2{color:var(--sand);font-size:32px}
+  .final p{color:#E6E1D3;max-width:640px;margin:0 auto 6px}
+  .final .cta-row{justify-content:center}
+
+  footer{background:var(--pine);color:#D9D2BE;padding:30px 0;font-size:14px}
+  footer a{color:#D9D2BE}
+  footer .cols{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer .fine{margin-top:14px;color:#A9A28F;font-size:12.5px}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr}
+    .stats .wrap{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (max-width:760px){
+    .g3,.g2,.prices{grid-template-columns:1fr}
+    .hero{padding:36px 0 44px}
+    .hero h1{font-size:32px}
+    .hero p.sub{font-size:17px}
+    nav a:not(.navbtn){display:none}
+    .brand{font-size:21px}
+    section{padding:42px 0}
+    .sec-head h2,.final h2{font-size:27px}
+    .price{padding:26px 20px}
+  }
+  @media (max-width:420px){
+    .stats .wrap{grid-template-columns:repeat(2,1fr)}
+    .cta-row .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="Greenside Signal home"><svg width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(10,10)">
+  <ellipse cx="40" cy="86" rx="34" ry="8" fill="#F7F5EF"/>
+  <line x1="40" y1="86" x2="40" y2="12" stroke="#F7F5EF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 12 A12 12 0 0 1 40 24" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M66 12 A26 26 0 0 1 40 38" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 12 A40 40 0 0 1 40 52" fill="none" stroke="#C8A24B" stroke-width="6" stroke-linecap="round"/></g></svg>Greenside <span>Signal</span></a>
+  <nav aria-label="Main"><a href="#leads">Sample leads</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="navbtn" href="#pricing">Subscribe</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">For golf course vendors &middot; Nationwide</span>
+    <h1>Golf course projects, before everyone else hears about them.</h1>
+    <p class="sub">Greenside Signal is a weekly plain-text email of verified open golf course bids, RFPs, renovations, irrigation and bunker projects, and superintendent and GM hires across the U.S. Every lead links directly to its public source.</p>
+    <p class="price-line">Weekly Feed <strong>$5/month</strong> &middot; Pro with the live leads database <strong>$15/month</strong> &middot; Cancel anytime</p>
+    <div class="cta-row">
+      <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace the mailto href below with the Stripe Payment Link URL once it is created. Keep data-plan="weekly-5". -->
+      <a class="btn" data-plan="weekly-5" href="mailto:greensidesignal@gmail.com?subject=Subscribe%20-%20Weekly%20Feed%20($5/mo)">Get the Weekly Feed &mdash; $5/mo</a>
+      <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace the mailto href below with the Stripe Payment Link URL once it is created. Keep data-plan="pro-15". -->
+      <a class="btn alt" data-plan="pro-15" href="mailto:greensidesignal@gmail.com?subject=Subscribe%20-%20Pro%20($15/mo)">Go Pro &mdash; $15/mo</a>
+    </div>
+    <ul class="trust">
+      <li>Public sources only</li>
+      <li>Source link on every lead</li>
+      <li>No guessed budgets or deadlines</li>
+    </ul>
+  </div>
+  <div class="email" aria-label="Example of the weekly plain-text email">
+    <div class="bar">From: <strong>Paige Holloway &lt;greensidesignal@gmail.com&gt;</strong><br>Subject: <strong>Golf course projects this week (NJ, UT, AZ)</strong></div>
+    <div class="body">
+      <p>Hi there,</p>
+      <p>Three projects from this week's feed:</p>
+      <ol>
+        <li><strong>Forge Pond Golf Course (Brick Township, NJ)</strong> &mdash; Ocean County bid OCPKS12627: new golf course irrigation system and pumping station, rebuild tees, plus bunker, drainage, earthwork and paving work. Due Jan 26, 2027, 11:00 AM EST.<br><span class="src">Source: govtribe.com</span></li>
+        <li><strong>Park City Golf Club (Park City, UT)</strong> &mdash; City Council directed staff to keep studying renovation and financing options; irrigation system last updated in the 1990s.<br><span class="src">Source: parkrecord.com</span></li>
+        <li><strong>Phoenix Country Club (Phoenix, AZ)</strong> &mdash; Comprehensive renovation beginning February 2027, reconstructing all greens, bunkers, tees, fairways, and practice facilities. Budget $15,000,000.<br><span class="src">Source: golfcoursetrades.com</span></li>
+      </ol>
+      <p>Paige Holloway<br>Greenside Signal</p>
+    </div>
+  </div>
+</div></div>
+
+<div class="stats" aria-label="Leads database statistics">
+  <div class="wrap">
+    <div class="stat"><div class="n">113</div><div class="l">verified projects in the database</div></div>
+    <div class="stat"><div class="n">34</div><div class="l">open bids</div></div>
+    <div class="stat"><div class="n">70</div><div class="l">active projects</div></div>
+    <div class="stat"><div class="n">34</div><div class="l">states covered</div></div>
+    <div class="stat"><div class="n">17</div><div class="l">West Coast projects</div></div>
+  </div>
+  <p class="stats-note">Counts from the Greenside Signal master leads database as of Dec 19, 2026: 40 Southeast, 21 Northeast, 21 Midwest, 17 West Coast and 14 Mountain/Plains projects. 9 closed bids are kept for history.</p>
+</div>
+
+<section id="who"><div class="wrap">
+  <div class="sec-head">
+    <h2>Built for the vendors who chase golf course work</h2>
+    <p>Bids and renovation plans are posted on hundreds of city, county and university sites and in local news. We read them so you don't have to.</p>
+  </div>
+  <div class="grid g3">
+    <div class="card"><h3>Irrigation dealers &amp; pump stations</h3><p>Find irrigation replacements, pump station projects and design-build irrigation work while bids are still open.</p></div>
+    <div class="card"><h3>Builders, architects &amp; bunker liner companies</h3><p>Spot renovations, greens and bunker rebuilds, and new course plans early, from council discussions to open bids.</p></div>
+    <div class="card"><h3>Equipment reps &amp; seed, sod and chemical distributors</h3><p>See new superintendent and GM hires, renovation starts, and course projects that lead to equipment and product purchases.</p></div>
+  </div>
+</div></section>
+
+<section id="inside" class="white"><div class="wrap g2 grid">
+  <div>
+    <h2>What we track</h2>
+    <ul class="clean">
+      <li>Municipal course RFPs and open bids, with deadlines</li>
+      <li>Renovations, including greens, bunkers and tees</li>
+      <li>Irrigation replacements and pump station projects</li>
+      <li>Clubhouse builds and renovations</li>
+      <li>Bond votes and funding approvals</li>
+      <li>New superintendent and GM hires</li>
+      <li>Course sales and new courses</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Every lead includes</h2>
+    <ul class="clean">
+      <li>Course, city, state and region</li>
+      <li>Project type and a short summary</li>
+      <li>Budget, if posted</li>
+      <li>Bid deadline, if posted</li>
+      <li>Public contact, if named</li>
+      <li>A link to the public source</li>
+    </ul>
+    <p class="lead-foot">We only report what the source says. If a field isn't posted, we mark it "not stated" rather than guess.</p>
+  </div>
+</div></section>
+
+<section id="leads"><div class="wrap">
+  <div class="sec-head">
+    <h2>Six real leads from the database</h2>
+    <p>Open bids and active projects from New Jersey, Utah, Arizona, Oregon, Florida and Virginia. Details are shown exactly as recorded from each public source.</p>
+  </div>
+  <div class="grid g3">
+
+<article class="lead">
+  <div class="top"><span class="tag">Irrigation/tees</span><span class="pill open">Open bid</span></div>
+  <h3>Forge Pond Golf Course (Ocean County Parks)</h3>
+  <div class="loc">Brick Township, NJ &middot; Northeast</div>
+  <p class="sum">Ocean County bid OCPKS12627: new golf course irrigation system and pumping station, rebuild tees, plus bunker, drainage, earthwork and paving work; bidder must be a professional golf course builder; Project Labor Agreement applies.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd>Jan 26, 2027, 11:00 AM EST</dd>
+    <dt>Contact</dt><dd>Point of contact: Evan Johnson, <a href="mailto:ejohnson@oceancountynj.gov">ejohnson@oceancountynj.gov</a>, (732) 929-2101</dd>
+    <dt>Source date</dt><dd>Dec 16, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://govtribe.com/opportunity/state-local-contract-opportunity/forge-pond-golf-course-new-irrigation-and-rebuild-tees-ocpks12627" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
+<article class="lead">
+  <div class="top"><span class="tag">Irrigation/renovation (planning)</span><span class="pill">Active project</span></div>
+  <h3>Park City Golf Club (municipal)</h3>
+  <div class="loc">Park City, UT &middot; Mountain/Plains</div>
+  <p class="sum">City Council directed staff to keep studying renovation and financing options; irrigation system last updated in the 1990s. Estimates: irrigation only about $5.4M; with greens, tees and drainage about $15M; with nationally known architect about $16.5M.</p>
+  <dl>
+    <dt>Budget</dt><dd>Estimated about $5.4M (irrigation only) to about $16.5M (full renovation)</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 14, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://www.parkrecord.com/2026/12/14/park-city-considers-renovation-options-for-golf-course/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
+<article class="lead">
+  <div class="top"><span class="tag">Renovation</span><span class="pill">Active project</span></div>
+  <h3>Phoenix Country Club</h3>
+  <div class="loc">Phoenix, AZ &middot; West Coast</div>
+  <p class="sum">Comprehensive golf course renovation beginning February 2027 led by Andy Staples (Staples Golf Design) and Total Turf Golf Services, reconstructing all greens, bunkers, tees, fairways, and practice facilities.</p>
+  <dl>
+    <dt>Budget</dt><dd>$15,000,000</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>2026-11-19</dd>
+  </dl>
+  <a class="src-link" href="https://golfcoursetrades.com/phoenix-country-club-2027-golf-course-renovation/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
+<article class="lead">
+  <div class="top"><span class="tag">Bunkers/greens/clubhouse</span><span class="pill">Active project</span></div>
+  <h3>Grants Pass Golf Club</h3>
+  <div class="loc">Grants Pass, OR &middot; West Coast</div>
+  <p class="sum">Club plans 2027 project to renovate every sand bunker on its 18-hole course (redesigned bunkers, new liners and sand), reconstruct three green complexes and improve clubhouse facilities; bunker work financed by a shareholder contribution.</p>
+  <dl>
+    <dt>Budget</dt><dd class="ns">not stated</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd class="ns">not stated</dd>
+    <dt>Source date</dt><dd>Dec 6, 2026</dd>
+  </dl>
+  <a class="src-link" href="https://dailywise.com/city/medford-or/grants-pass-golf-club-looks-ahead-to-2027-with-major-course-renovations-and-growing-public-play/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
+<article class="lead">
+  <div class="top"><span class="tag">Renovation/irrigation</span><span class="pill">Active project</span></div>
+  <h3>Quail Creek Country Club &mdash; Quail Course</h3>
+  <div class="loc">Naples, FL &middot; Southeast</div>
+  <p class="sum">Preparing for a $13M Quail Course renovation designed by Ron Forse beginning April 1, 2027 (redesigned greens, tees, bunkers, new Toro irrigation system, water/land features) while hiring a Golf Course Superintendent.</p>
+  <dl>
+    <dt>Budget</dt><dd>$13,000,000</dd>
+    <dt>Deadline</dt><dd class="ns">not stated</dd>
+    <dt>Contact</dt><dd>Ryan McNally, Bloom Golf Partners, (717) 304-1945</dd>
+    <dt>Source date</dt><dd>2026-12-04</dd>
+  </dl>
+  <a class="src-link" href="https://turfnet.com/directory/jobs/golf-course-superintendent-97/" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
+<article class="lead">
+  <div class="top"><span class="tag">Clubhouse</span><span class="pill open">Open bid</span></div>
+  <h3>William &amp; Mary &mdash; Kaplan Golf Suite Renovations</h3>
+  <div class="loc">Williamsburg, VA &middot; Southeast</div>
+  <p class="sum">Sealed IFB (DEB Project Code 204-B6204-004) for 5,860-sq-ft renovation of Kaplan Arena locker level for William &amp; Mary Men's and Women's Golf teams; RFI due Jan 4, 2027; construction start Feb 19, 2027.</p>
+  <dl>
+    <dt>Budget</dt><dd>$500,000</dd>
+    <dt>Deadline</dt><dd>Jan 19, 2027</dd>
+    <dt>Contact</dt><dd>William &amp; Mary Procurement Portal (bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=WilliamMary)</dd>
+    <dt>Source date</dt><dd>2026-12-17</dd>
+  </dl>
+  <a class="src-link" href="https://projects.constructconnect.com/details/7812245-kaplan-golf-suite-renovations&amp;find_loc=virginia-23185" target="_blank" rel="noopener">View public source &rarr;</a>
+</article>
+
+  </div>
+  <p class="lead-foot">Pro subscribers get view-only access to the full database, including all 34 open bids sorted by deadline.</p>
+</div></section>
+
+<section id="pricing" class="white"><div class="wrap">
+  <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+    <h2>Simple pricing</h2>
+    <p>Two plans, both monthly, both cancel anytime.</p>
+  </div>
+
+  <!--
+    ============================================================
+    STRIPE PAYMENT LINKS GO HERE
+    Once the two recurring Stripe Payment Links are created:
+      1. Weekly Feed ($5/month):  replace the href of every element with
+         data-plan="weekly-5"  with the Weekly Feed Payment Link URL.
+      2. Pro ($15/month):         replace the href of every element with
+         data-plan="pro-15"     with the Pro Payment Link URL.
+    Until then, every subscribe button opens an email to
+    greensidesignal@gmail.com with the plan in the subject line.
+    ============================================================
+  -->
+  <div class="prices">
+    <div class="price">
+      <h3>Weekly Feed</h3>
+      <div class="amt">$5<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div>
+      <ul>
+        <li>Weekly plain-text email of verified open golf course bids, RFPs, renovations, irrigation and bunker projects, and superintendent and GM hires across the U.S.</li>
+        <li>Every lead links directly to its public source</li>
+        <li>Budget, deadline and public contact when posted</li>
+      </ul>
+      <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace this mailto href with the Stripe Payment Link URL. -->
+      <a class="btn outline" data-plan="weekly-5" href="mailto:greensidesignal@gmail.com?subject=Subscribe%20-%20Weekly%20Feed%20($5/mo)">Subscribe to Weekly Feed</a>
+      <p class="mail-note">Opens an email to subscribe until online checkout is live.</p>
+    </div>
+
+    <div class="price best">
+      <span class="badge">Best Value</span>
+      <h3>Pro</h3>
+      <div class="amt">$15<small>/month</small></div>
+      <div class="cancel">Cancel anytime</div>
+      <ul>
+        <li>Everything in Weekly Feed</li>
+        <li>View-only access to the <strong>Live Master Leads Database</strong>: 113+ verified projects and growing weekly, filterable by state, region, project type, budget and deadline</li>
+        <li><strong>Same-day RFP alerts</strong> when new municipal bids drop</li>
+      </ul>
+      <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace this mailto href with the Stripe Payment Link URL. -->
+      <a class="btn" data-plan="pro-15" href="mailto:greensidesignal@gmail.com?subject=Subscribe%20-%20Pro%20($15/mo)">Subscribe to Pro</a>
+      <p class="mail-note">Opens an email to subscribe until online checkout is live.</p>
+    </div>
+  </div>
+  <p class="pricing-note">Questions about either plan? Email <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-head"><h2>How it works</h2></div>
+  <div class="grid g3 steps">
+    <div class="card step"><h3>Pick a plan</h3><p>Email us to subscribe to the Weekly Feed ($5/month) or Pro ($15/month).</p></div>
+    <div class="card step"><h3>Get the weekly email</h3><p>A plain-text email with that week's verified projects, each linked to its public source.</p></div>
+    <div class="card step"><h3>Go after the work</h3><p>Open the source, check the deadline and contact the agency directly. Pro adds the live database and same-day RFP alerts.</p></div>
+  </div>
+</div></section>
+
+<section id="faq" class="white"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>Where do the leads come from?</summary><p>Public sources only: city, county, state and university bid listings, council and park board records, and golf industry and local news. Every lead links to its source.</p></details>
+  <details><summary>Which areas do you cover?</summary><p>The whole U.S. The current database includes projects in 34 states across the Southeast, Northeast, Midwest, West Coast and Mountain/Plains.</p></details>
+  <details><summary>What does Pro add?</summary><p>Pro includes everything in the Weekly Feed, plus view-only access to the Live Master Leads Database (113+ verified projects, growing weekly, filterable by state, region, project type, budget and deadline) and same-day RFP alerts when new municipal bids drop.</p></details>
+  <details><summary>Can I cancel?</summary><p>Yes. Both plans are month to month. Cancel anytime by replying to any email or writing to <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a>.</p></details>
+  <details><summary>Do you guarantee I'll win work?</summary><p>No. We find and organize public project leads so you can decide which ones to pursue. Bidding and sales are up to you. Always confirm deadlines and requirements with the issuing agency.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2>Find your next golf course project this week</h2>
+  <p>Start with the Weekly Feed at $5/month, or get the live database and same-day alerts with Pro at $15/month.</p>
+  <div class="cta-row">
+    <!-- STRIPE PAYMENT LINK (Weekly Feed, $5/month): replace the mailto href below with the Stripe Payment Link URL once it is created. -->
+    <a class="btn" data-plan="weekly-5" href="mailto:greensidesignal@gmail.com?subject=Subscribe%20-%20Weekly%20Feed%20($5/mo)">Weekly Feed &mdash; $5/mo</a>
+    <!-- STRIPE PAYMENT LINK (Pro, $15/month): replace the mailto href below with the Stripe Payment Link URL once it is created. -->
+    <a class="btn alt" data-plan="pro-15" href="mailto:greensidesignal@gmail.com?subject=Subscribe%20-%20Pro%20($15/mo)">Pro &mdash; $15/mo</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div>Greenside Signal<br>Paige Holloway &middot; <a href="mailto:greensidesignal@gmail.com">greensidesignal@gmail.com</a><br>218 Flat Rock Trace, Bluffton, SC 29910</div>
+    <div><a href="#pricing">Pricing</a> &middot; <a href="#leads">Sample leads</a> &middot; <a href="#faq">FAQ</a></div>
+  </div>
+  <div class="fine">&copy; 2026 Greenside Signal. An independent publication. Project details are summarized from public sources; confirm deadlines with the issuing agency.</div>
+</div></footer>
+</body>
+</html>
