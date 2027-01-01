@@ -1,0 +1,38 @@
+{
+  "bunkers": {
+    "height": 864,
+    "large": 1152,
+    "small": 800,
+    "width": 1152
+  },
+  "clubhouse": {
+    "height": 864,
+    "large": 1152,
+    "small": 800,
+    "width": 1152
+  },
+  "greens": {
+    "height": 864,
+    "large": 1152,
+    "small": 800,
+    "width": 1152
+  },
+  "hero-renovation": {
+    "height": 720,
+    "large": 1280,
+    "small": 800,
+    "width": 1280
+  },
+  "irrigation": {
+    "height": 864,
+    "large": 1152,
+    "small": 800,
+    "width": 1152
+  },
+  "sales-rep": {
+    "height": 864,
+    "large": 1152,
+    "small": 800,
+    "width": 1152
+  }
+}

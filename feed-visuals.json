@@ -15225,6 +15225,10 @@
   "budget_months": "Suggested pitch months come from the Budget Season Calendar; event counts are owners with a dated budget event that month.",
   "trades": "U.S. active leads that fit each trade, using the same trade rules as the subscriber digest. A lead can fit more than one trade."
  },
+ "project_categories": {
+  "bunkers": 34,
+  "greens": 45
+ },
  "states": {
   "AK": {
    "active": 0,
